@@ -15,8 +15,6 @@
   },
   "thrivin": {
    "found": 464,
-   "changed": 39,
-   "price_changed": 39,
    "missing": 27
   },
   "lzloff": {
@@ -175,8 +173,8 @@
   "new_colours": 0,
   "new_measurements": 0,
   "new_variants": 0,
-  "changed": 39,
-  "price_changed": 39,
+  "changed": 0,
+  "price_changed": 0,
   "missing": 1907,
   "discontinued": 0
  }
