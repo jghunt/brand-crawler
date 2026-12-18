@@ -371,5 +371,4 @@ def run(g, dry=False, out=OUT, state=STATE):
 if __name__ == '__main__':
     try: g = Google()
     except PermissionError: sys.exit('NO ACCESS: share collections_list_v3, product_list_v3 and brand_list_v3 (Editor) with the service account, then re-run with skip_scrape')
-    if os.path.exists(HERE + '/oneoff.py'): import oneoff; oneoff.run(g)
     run(g, dry='--dry-run' in sys.argv)
