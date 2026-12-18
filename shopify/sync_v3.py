@@ -73,9 +73,9 @@ class Google:
         return r['valueRanges'][0].get('values', [])
     def grid(self, book, tab):
         w = self.sh[book].worksheet(tab); return w.id, w.row_count
-    def write(self, book, data):
+    def write(self, book, data, formulas=False):
         for i in range(0, len(data), 1500):
-            self.sh[book].values_batch_update({'valueInputOption': 'RAW', 'data': [{'range': r, 'values': v} for r, v in data[i:i + 1500]]})
+            self.sh[book].values_batch_update({'valueInputOption': 'USER_ENTERED' if formulas else 'RAW', 'data': [{'range': r, 'values': v} for r, v in data[i:i + 1500]]})
     def batch(self, book, reqs):
         if reqs: self.sh[book].batch_update({'requests': reqs})
 
@@ -104,26 +104,41 @@ class Tab:
                     run = idx[s:e]; data.append((f'{self.tab}!{L}{run[0] + 2}:{L}{run[-1] + 2}', [[cells[i]] for i in run])); s = e
         self.g.write(self.book, data); self.dirty.clear()
     def append(self):
-        if not self.new: return
-        sid, rows = self.g.grid(self.book, self.tab)
         f = (self.g.get(self.book, f'{self.tab}!2:2', formula=True) or [[]])[0]
-        fx = {i for i, v in enumerate(f) if str(v).startswith('=')}
-        a, b = self.n + 2, self.n + 1 + len(self.new)            # sheet rows, 1-based inclusive
-        if b > rows: self.g.batch(self.book, [{'appendDimension': {'sheetId': sid, 'dimension': 'ROWS', 'length': b - rows + 200}}])
-        vals = [i for i in range(len(self.head)) if i not in fx]; segs = []
-        for i in vals:
-            if segs and segs[-1][1] == i - 1: segs[-1][1] = i
-            else: segs.append([i, i])
-        data = []
-        for p in range(0, len(self.new), 2000):
-            block = self.new[p:p + 2000]
-            for x, y in segs:
-                data.append((f'{self.tab}!{a1(x + 1)}{a + p}:{a1(y + 1)}{a + p + len(block) - 1}', [[r.get(self.head[i], '') for i in range(x, y + 1)] for r in block]))
-        for d in data: self.g.write(self.book, [d])
-        self.g.batch(self.book, [{'copyPaste': {
-            'source': {'sheetId': sid, 'startRowIndex': 1, 'endRowIndex': 2, 'startColumnIndex': i, 'endColumnIndex': i + 1},
-            'destination': {'sheetId': sid, 'startRowIndex': a - 1, 'endRowIndex': b, 'startColumnIndex': i, 'endColumnIndex': i + 1},
-            'pasteType': 'PASTE_FORMULA'}} for i in sorted(fx)])
+        fx = {i: str(v) for i, v in enumerate(f) if str(v).startswith('=')}
+        if self.new:
+            sid, rows = self.g.grid(self.book, self.tab)
+            a, b = self.n + 2, self.n + 1 + len(self.new)            # sheet rows, 1-based inclusive
+            if b > rows: self.g.batch(self.book, [{'appendDimension': {'sheetId': sid, 'dimension': 'ROWS', 'length': b - rows}}])
+            segs = []
+            for i in (i for i in range(len(self.head)) if i not in fx):
+                if segs and segs[-1][1] == i - 1: segs[-1][1] = i
+                else: segs.append([i, i])
+            for p in range(0, len(self.new), 2000):
+                block = self.new[p:p + 2000]
+                for x, y in segs:
+                    self.g.write(self.book, [(f'{self.tab}!{a1(x + 1)}{a + p}:{a1(y + 1)}{a + p + len(block) - 1}', [[r.get(self.head[i], '') for i in range(x, y + 1)] for r in block])])
+        if fx: self.fill_formulas(fx, self.n + len(self.new))
+    def fill_formulas(self, fx, n):
+        """give every data row without formulas the ones from row 2 (new rows, or rows left by an interrupted run)"""
+        L = a1(min(fx) + 1)
+        have = self.g.get(self.book, f'{self.tab}!{L}2:{L}', formula=True)
+        todo = [i + 2 for i in range(n) if i >= len(have) or not have[i] or have[i][0] == '']
+        runs = []
+        for r in todo:
+            if runs and runs[-1][1] == r - 1 and r - runs[-1][0] < 1000: runs[-1][1] = r
+            else: runs.append([r, r])
+        cols = []
+        for i in sorted(fx):
+            if cols and cols[-1][-1] == i - 1: cols[-1].append(i)
+            else: cols.append([i])
+        for x, y in runs:
+            self.g.write(self.book, [(f'{self.tab}!{a1(c[0] + 1)}{x}:{a1(c[-1] + 1)}{y}', [[at_row(fx[i], r) for i in c] for r in range(x, y + 1)]) for c in cols], formulas=True)
+
+
+def at_row(formula, r):
+    """row-2 formula moved to row r: relative references only, text in quotes untouched"""
+    return '"'.join(p if k % 2 else re.sub(r'(?<![A-Za-z0-9_$!:.])([A-Z]{1,3})2(?![0-9A-Za-z_(:])', rf'\g<1>{r}', p) for k, p in enumerate(formula.split('"')))
 
 
 def read_items(path):
