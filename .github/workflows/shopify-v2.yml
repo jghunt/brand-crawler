@@ -1,0 +1,76 @@
+name: shopify-v2
+
+# Nightly refresh of the v3 activewear catalogue (free: public repo, GitHub-hosted runner).
+#  1. scrape the public product feed of every Shopify brand in shopify/brands.json
+#  2. read feeds saved by hand in Drive > feed_imports > <brand_id> (DFYNE, Alphalete)
+#  3. sync_v3.py updates collections_list_v3, product_list_v3 and brand_list_v3
+# Code and data live on branch shopify-v2. This file is also on main, because GitHub only runs schedules from there.
+on:
+  schedule:
+    - cron: '23 1 * * *'   # 02:23 Zurich in winter, 03:23 in summer
+  workflow_dispatch:
+    inputs:
+      brands:
+        description: 'Space-separated brand_ids (empty = all)'
+        required: false
+        default: ''
+      skip_scrape:
+        description: 'Only update the sheets from the last scrape'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shopify-v2
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: shopify-v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scrape
+        if: ${{ !inputs.skip_scrape }}
+        working-directory: shopify
+        env:
+          BRANDS: ${{ inputs.brands }}
+        run: |
+          rm -f out/log_*.json
+          node scrape.mjs $BRANDS | tee out/run.log
+      - name: Install Google libraries
+        run: pip install -q gspread==6.1.4 google-auth==2.36.0
+      - name: Read hand-saved feeds from Drive
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python3 shopify/drive_imports.py
+      - name: Tidy colours, French garment words and case
+        run: |
+          python3 shopify/fix_quote_colour.py shopify/out/items_teveo.tsv || true
+          python3 shopify/fix_github_items.py shopify/out/items_*.tsv
+          python3 shopify/lowercase.py shopify/out/*.tsv
+      - name: Save the scrape
+        run: |
+          git config user.name "brand-crawler bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add shopify/out
+          git commit -m "Shopify scrape $(date -u +%F) [skip ci]" || echo "nothing to commit"
+          git push
+      - name: Update the v3 sheets
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python3 shopify/sync_v3.py
+      - name: Save the sync state
+        run: |
+          git add shopify/out shopify/state
+          git commit -m "v3 sync $(date -u +%F) [skip ci]" || echo "nothing to commit"
+          git push
