@@ -5,7 +5,7 @@ Incremental and non-destructive. It never rebuilds or deletes rows:
     written, so hand corrections in the sheets stay. last_seen is refreshed.
   - new items: appended, with their collection / colour / measurement / variant rows when missing.
     Formula columns are copied from row 2. Construction columns stay blank (needs_assessment = true).
-  - items gone from a shop: marked 'discontinued' after being missing in 2 runs in a row.
+  - items gone from a shop: marked 'discontinued' once missing in 2 checks in a row (weekly checks count).
   - products scraped before but absent from the sheet were removed on purpose (men's, unisex, shoes): kept out.
   - a brand whose feed failed, or returned under 60% of its usual products, is skipped and noted in last_error.
 Usage: sync_v3.py [--dry-run]
@@ -135,6 +135,19 @@ def load_json(p, default):
     return json.load(open(p)) if os.path.exists(p) else default
 
 
+def wanted(it):
+    """golden rules: women's only, no shoes, no gift cards"""
+    t2 = it['product_title'] + ' ' + it['scope_category']
+    return not (SHOE.search(t2) or JUNK.search(t2) or GENDER.search(re.sub(r'wom[ae]n\S*|damen', ' ', (t2 + ' ' + it['brand_tags']).lower())))
+
+
+def chf_rate(cur):
+    """only for a currency the sheet has never used"""
+    import urllib.request
+    try: return round(json.load(urllib.request.urlopen(f'https://api.frankfurter.dev/v1/latest?base={cur.upper()}&symbols=CHF', timeout=20))['rates']['CHF'], 4)
+    except Exception as e: print('no chf rate for', cur, e); return None
+
+
 def line_of(it, known):
     """product line without its colour; reuse the brand's existing line name when the title starts with one"""
     s = re.sub(r'\s*[‘’“”"\'][^‘’“”"\']+[‘’“”"\']\s*$', '', it['product_line']).strip()
@@ -236,12 +249,13 @@ def run(g, dry=False, out=OUT, state=STATE):
             if (b, pid) not in row and i is not None and str(I['source_product_id'][i]) not in scr:
                 del row[(b, str(I['source_product_id'][i]))]; row[(b, pid)] = i; items.set('source_product_id', i, pid)
         st = C.Counter(found=0)
+        for cur in {x['currency'].lower() for x in scr.values()} - set(rate): rate[cur] = chf_rate(cur)
         for pid, it in scr.items():
             it = {k: (v if k in ('product_url', 'image_urls') else v.lower()) for k, v in it.items()}
             k = f'{b}|{pid}'; i = row.get((b, pid))
             if i is not None:
                 st['found'] += 1; old = base.get(pid); changed = []
-                for f in TRACKED:
+                for f in (TRACKED if old is not None else ['price_current', 'price_full', 'on_sale', 'sizes', 'size_range']):
                     nv = it.get(f, '')
                     if nv == '' or (old is not None and str(old.get(f, '')).lower() == nv): continue
                     if str(num(nv) if f in NUM else nv) == str(I[f][i]): continue
@@ -254,8 +268,7 @@ def run(g, dry=False, out=OUT, state=STATE):
                     ensure(I['collection_id'][i], {**it, 'colours': I['colours'][i], 'product_type': I['product_type'][i]}, b)
                 continue
             if k in kept_out: continue
-            text = ' '.join((it['product_title'], it['scope_category'], it['brand_tags'])); t2 = it['product_title'] + ' ' + it['scope_category']
-            if SHOE.search(t2) or JUNK.search(t2) or (GENDER.search(re.sub(r'wom[ae]n\S*|damen', ' ', text))): kept_out.add(k); st['kept_out'] += 1; continue
+            if not wanted(it): kept_out.add(k); st['kept_out'] += 1; continue
             m = re.search(TITLE_COLOUR.get(b, '$^'), it['product_title'])
             if m and not it['colours']: it['colours'], it['colour_count'] = m.group(1).strip(), '1'
             line, cid = line_of(it, known)
@@ -316,6 +329,7 @@ def run(g, dry=False, out=OUT, state=STATE):
         os.makedirs(state + '/baseline', exist_ok=True)
         for slug, _, _ in done: shutil.copy(f'{out}/items_{slug}.tsv', state + '/baseline/')
         if os.path.exists(out + '/imports_state.json'): shutil.move(out + '/imports_state.json', state + '/imports.json')
+        json.dump([], open(out + '/imports.json', 'w'))
         json.dump(rep, open(out + '/sync_report.json', 'w'), indent=1, ensure_ascii=False)
     return rep, dict(items=items, colls=colls, cols=cols, meas=meas, var=var, brands=brands)
 

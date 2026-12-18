@@ -13,7 +13,8 @@ NOT_BEFORE = '2026-11-25T23:59:59'                   # v3 already holds data fro
 
 
 def main():
-    json.dump([], open(OUT, 'w'))
+    waiting = json.load(open(OUT)) if os.path.exists(PENDING) and os.path.exists(OUT) else []     # read earlier, not in the sheets yet
+    json.dump(waiting, open(OUT, 'w'))
     import google.auth.transport.requests as tr
     from google.oauth2.service_account import Credentials
     cred = Credentials.from_service_account_info(json.loads(os.environ['GOOGLE_SERVICE_ACCOUNT_JSON']), scopes=['https://www.googleapis.com/auth/drive.readonly'])
@@ -21,7 +22,8 @@ def main():
     def ls(q):
         r = s.get(api, params={'q': q + ' and trashed=false', 'fields': 'files(id,name,mimeType,modifiedTime,createdTime)', 'pageSize': 1000}); r.raise_for_status(); return r.json()['files']
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
-    loaded = []
+    if waiting: state.update(json.load(open(PENDING)))
+    loaded = list(waiting)
     for d in ls(f"'{ROOT}' in parents and mimeType='application/vnd.google-apps.folder'"):
         files = [f for f in ls(f"'{d['id']}' in parents") if f['name'].lower().endswith(('.json', '.txt'))]
         if not files: continue
@@ -36,7 +38,7 @@ def main():
                 r = s.get(f"{api}/{f['id']}", params={'alt': 'media'}); r.raise_for_status()
                 paths.append(f"{t}/{f['id']}.json"); open(paths[-1], 'wb').write(r.content)
             subprocess.run(['node', HERE + '/scrape.mjs', '--file', d['name'], *paths], check=True)
-        loaded.append(d['name']); state[d['name']] = new
+        loaded += [d['name']] if d['name'] not in loaded else []; state[d['name']] = new
     json.dump(loaded, open(OUT, 'w')); json.dump(state, open(PENDING, 'w'), indent=0)
     print('imported', loaded)
 
