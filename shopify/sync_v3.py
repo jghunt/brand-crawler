@@ -68,16 +68,25 @@ class Google:
         info = json.loads(os.environ['GOOGLE_SERVICE_ACCOUNT_JSON'])
         self.gc = gspread.authorize(Credentials.from_service_account_info(info, scopes=['https://www.googleapis.com/auth/spreadsheets']))
         self.sh = {k: self.gc.open_by_key(v) for k, v in BOOKS.items()}
-    def get(self, book, rng, formula=False):
-        r = self.sh[book].values_batch_get([rng], params={'valueRenderOption': 'FORMULA' if formula else 'UNFORMATTED_VALUE'})
-        return r['valueRanges'][0].get('values', [])
+    @staticmethod
+    def retry(fn):
+        import time, gspread
+        for k in range(7):
+            try: return fn()
+            except gspread.exceptions.APIError as e:
+                if e.response.status_code not in (429, 500, 502, 503) or k == 6: raise
+                time.sleep(20 + 10 * k)
+    def get(self, book, rng, formula=False): return self.many(book, [rng], formula)[0]
+    def many(self, book, rngs, formula=False):
+        r = self.retry(lambda: self.sh[book].values_batch_get(rngs, params={'valueRenderOption': 'FORMULA' if formula else 'UNFORMATTED_VALUE'}))
+        return [x.get('values', []) for x in r['valueRanges']]
     def grid(self, book, tab):
-        w = self.sh[book].worksheet(tab); return w.id, w.row_count
+        w = self.retry(lambda: self.sh[book].worksheet(tab)); return w.id, w.row_count
     def write(self, book, data, formulas=False):
         for i in range(0, len(data), 1500):
-            self.sh[book].values_batch_update({'valueInputOption': 'USER_ENTERED' if formulas else 'RAW', 'data': [{'range': r, 'values': v} for r, v in data[i:i + 1500]]})
+            self.retry(lambda i=i: self.sh[book].values_batch_update({'valueInputOption': 'USER_ENTERED' if formulas else 'RAW', 'data': [{'range': r, 'values': v} for r, v in data[i:i + 1500]]}))
     def batch(self, book, reqs):
-        if reqs: self.sh[book].batch_update({'requests': reqs})
+        if reqs: self.retry(lambda: self.sh[book].batch_update({'requests': reqs}))
 
 
 class Tab:
@@ -87,8 +96,8 @@ class Tab:
         self.head = [str(x) for x in g.get(book, f'{tab}!1:1')[0]]
         self.ix = {h: i for i, h in enumerate(self.head)}
         self.col = {}
-        for h in cols or self.head:
-            v = g.get(book, f'{tab}!{a1(self.ix[h] + 1)}2:{a1(self.ix[h] + 1)}')
+        cols = list(cols or self.head)
+        for h, v in zip(cols, g.many(book, [f'{tab}!{a1(self.ix[h] + 1)}2:{a1(self.ix[h] + 1)}' for h in cols])):
             self.col[h] = [(r[0] if r else '') for r in v]
         self.n = max((len(v) for v in self.col.values()), default=0)
         for v in self.col.values(): v += [''] * (self.n - len(v))
