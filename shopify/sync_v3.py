@@ -26,6 +26,7 @@ NUM = {'price_current', 'price_full', 'price_full_chf', 'colour_count', 'elastan
 GENDER = re.compile(r"\bunisexe?\b|\bbr:unisex\b|\bmen'?s?\b|\bmale\b|\bhommes?\b|\bherren\b|bvcategory:men\b|\w+men\b(?<!women)(?<!specimen)|size-chart-men\b", re.I)
 SHOE = re.compile(r'\b(shoes?|sneakers?|trainers|boots?|slides|sandals?|slippers?)\b', re.I)
 LOUNGE = re.compile(r'loung|sweat(shirt|pant|short)|jogger|hoodie|fleece|pyjama|\bpj\b|cosy|cozy|knit|cardigan', re.I)
+ACCESSORY = re.compile(r'\baccessor|\bcarte cadeau|\bclaw clips?\b|\bhair\b|\bscar(f|ves)\b|\bmittens?\b|\bgloves?\b|\bear\s*(warmers?|muffs?)\b|\bbalaclavas?\b|\bflag\b|\bduffle\b|\bpouch\b|\bcosmetic\b|\bcrossbody\b|\bkey\s*chain|\bknee sleeves?\b|advent calendar|\bbody care\b|\bgift bundle\b', re.I)
 JUNK = re.compile(r'\breward\b|\bpoints\b|gift\s*card|\bsample\b', re.I)
 TITLE_COLOUR = {'bo tee': r' in ([a-z0-9][a-z0-9 /&-]+)$', 'born primitive': r'\(([^()]+)\)$'}      # shops that name the colour only in the title
 LIMITED = re.compile(r'limited|capsule|collab|\bedition\b|\bx [a-z]', re.I)
@@ -159,10 +160,15 @@ def load_json(p, default):
     return json.load(open(p)) if os.path.exists(p) else default
 
 
+EPOCH = dt.date(1899, 12, 30)
+def serial(d): return (dt.date.fromisoformat(d) - EPOCH).days                      # sheets date number
+def iso(v): return (EPOCH + dt.timedelta(days=int(v))).isoformat() if isinstance(v, (int, float)) else str(v)
+
+
 def wanted(it):
-    """golden rules: women's only, no shoes, no gift cards"""
+    """golden rules: women's only, no shoes; no accessories or gift cards"""
     t2 = it['product_title'] + ' ' + it['scope_category']
-    return not (SHOE.search(t2) or JUNK.search(t2) or GENDER.search(re.sub(r'wom[ae]n\S*|damen', ' ', (t2 + ' ' + it['brand_tags']).lower())))
+    return not (SHOE.search(t2) or JUNK.search(t2) or ACCESSORY.search(t2) or it['scope_category'].lower() == 'internal' or GENDER.search(re.sub(r'wom[ae]n\S*|damen', ' ', (t2 + ' ' + it['brand_tags']).lower())))
 
 
 def chf_rate(cur):
@@ -284,6 +290,10 @@ def run(g, dry=False, out=OUT, state=STATE):
                     if nv == '' or (old is not None and str(old.get(f, '')).lower() == nv): continue
                     if str(num(nv) if f in NUM else nv) == str(I[f][i]): continue
                     items.set(f, i, num(nv) if f in NUM else nv); changed.append(f)
+                if I['currency'][i] != it['currency']:                 # row was priced in another store's currency
+                    items.set('currency', i, it['currency'])
+                    for f in ('price_current', 'price_full'): items.set(f, i, num(it[f]))
+                    changed += ['currency', 'price_full']
                 if 'price_full' in changed and rate.get(it['currency']): items.set('price_full_chf', i, round(float(it['price_full']) * rate[it['currency']], 2))
                 if changed: st['changed'] += 1; st['price_changed'] += any(f.startswith('price') for f in changed); items.set('brand_updated_at', i, it['brand_updated_at'])
                 if I['status'][i] == 'discontinued': items.set('status', i, 'live'); st['back'] += 1; touched.add(I['collection_id'][i])
@@ -304,7 +314,7 @@ def run(g, dry=False, out=OUT, state=STATE):
                     'line_type': 'limited' if LIMITED.search(it['product_title']) else 'core', 'usp': re.split(r'(?<=[.!?])\s', it['description'])[0][:200],
                     'fabric_name': it['fabric_name'] or 'not named by brand', 'fabric_blend': it['fabric_blend'], 'elastane_source': 'brand page' if it['fabric_blend'] else '',
                     'stated_features': it['stated_features'], 'squat_proof_claim': it['squat_proof_claim'] or 'false', 'source_url': it['product_url'],
-                    'source_note': f'added by the nightly shopify sync on {TODAY}; construction columns still to be assessed'})
+                    'source_note': f'added by the shopify sync on {TODAY}; construction columns still to be assessed'})
             iid = T.item(it['product_key'])
             if iid in by_page: continue
             by_page[iid] = -1
@@ -333,13 +343,13 @@ def run(g, dry=False, out=OUT, state=STATE):
 
     bi = {v: i for i, v in enumerate(brands.col['brand_id']) if v}
     def note(i, msg):
-        keep = [s for s in str(brands.col['last_error'][i]).split('; ') if s and not re.match(r'\d{4}-\d\d-\d\d |rows are from ', s)]
+        keep = [s for s in str(brands.col['last_error'][i]).split('; ') if s and not re.match(r'\d{4}-\d\d-\d\d |rows are from |nothing in the catalogue', s)]
         brands.set('last_error', i, '; '.join(keep + ([msg] if msg else [])))
     newc = C.Counter(r['brand_id'] for r in items.new)
     for slug, b, st in done:
-        if b in bi: brands.set('last_scraped', bi[b], TODAY); brands.set('products_found', bi[b], st['found'] + newc[b]); note(bi[b], '')
+        if b in bi: brands.set('last_scraped', bi[b], serial(TODAY)); brands.set('products_found', bi[b], st['found'] + newc[b]); note(bi[b], '')
     for b, e in errors.items():
-        if b in bi: note(bi[b], f"{TODAY} run failed ({e.lower()}); rows are from the {brands.col['last_scraped'][bi[b]]} scrape")
+        if b in bi: note(bi[b], f"{TODAY} run failed ({e.lower()}); " + (f"rows are from the {iso(brands.col['last_scraped'][bi[b]])} scrape" if per_brand[b] else 'nothing in the catalogue yet'))
 
     rep['totals'] = {'brands_ok': len(done), 'new_products': len(items.new), 'new_collections': len(colls.new), 'new_colours': len(cols.new),
                      'new_measurements': len(meas.new), 'new_variants': len(var.new), 'changed': sum(s['changed'] for _, _, s in done),
@@ -361,4 +371,5 @@ def run(g, dry=False, out=OUT, state=STATE):
 if __name__ == '__main__':
     try: g = Google()
     except PermissionError: sys.exit('NO ACCESS: share collections_list_v3, product_list_v3 and brand_list_v3 (Editor) with the service account, then re-run with skip_scrape')
+    if os.path.exists(HERE + '/oneoff.py'): import oneoff; oneoff.run(g)
     run(g, dry='--dry-run' in sys.argv)

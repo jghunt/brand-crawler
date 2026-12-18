@@ -1,6 +1,12 @@
-# Nightly v3 catalogue refresh
+# v3 catalogue refresh
 
-`.github/workflows/shopify-v2.yml` runs at 01:23 UTC. The copy on `main` is the one GitHub schedules; code and data live on `shopify-v2`.
+`.github/workflows/shopify-v2.yml` has three jobs (the copy on `main` is the one GitHub schedules; code and data live on `shopify-v2`):
+
+| Job | When (Zurich, winter) | What |
+|---|---|---|
+| new-brands | daily 06:11 | brand ticked in brand_list_v3 > scope without products: full load (`new_brands.py`). Needs the website in the brands tab |
+| weekly | Monday 02:23 | checks every shop, writes `out/weekly_report.md` (`weekly_check.py`). Changes no sheet |
+| monthly | 1st, 03:47 | delta update of the three v3 sheets (`sync_v3.py`) |
 
 1. `scrape.mjs` reads the public product feed of each shop in `brands.json` into `out/items_<brand>.tsv`.
 2. `drive_imports.py` reads feeds saved by hand in Drive > feed_imports > `dfyne` / `alphalete` (shops that refuse the crawler).
