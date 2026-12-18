@@ -1,0 +1,8000 @@
+{
+ "date": "2026-12-18",
+ "brands": {
+  "crzyoga": {
+   "found": 866,
+   "new": 19,
+   "changed": 185,
+   "price_changed": 6,
+   "missing": 39
+  },
+  "aybl": {
+   "found": 1128,
+   "new": 26,
+   "changed": 1128,
+   "price_changed": 1128,
+   "missing": 329
+  },
+  "heroismo": {
+   "found": 120,
+   "new": 15,
+   "changed": 2,
+   "price_changed": 0,
+   "missing": 6
+  },
+  "thrivin": {
+   "found": 433,
+   "new": 32,
+   "changed": 433,
+   "price_changed": 433,
+   "missing": 27
+  },
+  "lzloff": {
+   "found": 95,
+   "new": 3,
+   "changed": 20,
+   "price_changed": 19
+  },
+  "dragonfly": {
+   "found": 80,
+   "new": 2,
+   "changed": 80,
+   "price_changed": 80
+  },
+  "fleo": {
+   "found": 627,
+   "changed": 568,
+   "price_changed": 568,
+   "new": 36,
+   "missing": 55
+  },
+  "born primitive": {
+   "found": 614,
+   "new": 16,
+   "changed": 613,
+   "price_changed": 613,
+   "missing": 8
+  },
+  "pursue fitness": {
+   "found": 652,
+   "kept_out": 4,
+   "changed": 652,
+   "price_changed": 652,
+   "missing": 35
+  },
+  "bombshell": {
+   "found": 431,
+   "new": 14,
+   "missing": 203
+  },
+  "aurola": {
+   "found": 88,
+   "changed": 83,
+   "price_changed": 82,
+   "new": 1,
+   "missing": 3
+  },
+  "buffbunny": {
+   "found": 979,
+   "new": 38,
+   "changed": 948,
+   "price_changed": 948,
+   "missing": 141
+  },
+  "doyoueven": {
+   "found": 115,
+   "changed": 115,
+   "price_changed": 115
+  },
+  "oner active": {
+   "found": 2187,
+   "new": 91,
+   "changed": 954,
+   "price_changed": 954,
+   "missing": 265
+  },
+  "ryderwear": {
+   "found": 1367,
+   "new": 26,
+   "changed": 1100,
+   "price_changed": 1100,
+   "missing": 35
+  },
+  "csb": {
+   "found": 572,
+   "new": 38,
+   "changed": 307,
+   "price_changed": 307,
+   "missing": 20
+  },
+  "kamo": {
+   "found": 233,
+   "changed": 229,
+   "price_changed": 228
+  },
+  "lndr": {
+   "found": 345,
+   "new": 31,
+   "changed": 291,
+   "price_changed": 291,
+   "missing": 1
+  },
+  "teveo": {
+   "found": 2255,
+   "new": 52,
+   "changed": 2253,
+   "price_changed": 2253,
+   "kept_out": 19,
+   "missing": 1
+  },
+  "alo": {
+   "found": 2289,
+   "new": 329,
+   "changed": 1997,
+   "price_changed": 1997,
+   "kept_out": 70,
+   "missing": 308
+  },
+  "bellerive": {
+   "found": 96,
+   "new": 11,
+   "changed": 12,
+   "price_changed": 12,
+   "missing": 2
+  },
+  "solbrace": {
+   "found": 116,
+   "new": 10,
+   "changed": 98,
+   "price_changed": 98,
+   "missing": 19
+  },
+  "luveon": {
+   "found": 14,
+   "new": 1,
+   "changed": 3,
+   "price_changed": 0
+  },
+  "aeon": {
+   "found": 508,
+   "new": 6,
+   "changed": 423,
+   "price_changed": 423,
+   "missing": 33
+  },
+  "adanola": {
+   "found": 764,
+   "new": 167,
+   "changed": 4,
+   "price_changed": 2,
+   "missing": 28
+  },
+  "set active": {
+   "found": 565,
+   "new": 179,
+   "changed": 98,
+   "price_changed": 98,
+   "missing": 68
+  },
+  "splits59": {
+   "found": 640,
+   "changed": 338,
+   "price_changed": 113,
+   "new": 50,
+   "missing": 126
+  },
+  "girlfriend": {
+   "found": 156
+  },
+  "vitality": {
+   "found": 744,
+   "new": 26,
+   "changed": 708,
+   "price_changed": 708,
+   "missing": 17
+  },
+  "boombooty": {
+   "found": 44
+  },
+  "tala": {
+   "found": 1201,
+   "changed": 849,
+   "price_changed": 844,
+   "new": 12,
+   "missing": 1
+  },
+  "optive": {
+   "found": 91,
+   "changed": 86,
+   "price_changed": 86
+  },
+  "yeoreo": {
+   "found": 200,
+   "new": 9,
+   "changed": 17,
+   "price_changed": 8,
+   "missing": 14
+  },
+  "bo tee": {
+   "found": 841,
+   "new": 125,
+   "changed": 205,
+   "price_changed": 204,
+   "missing": 11
+  },
+  "powerlete": {
+   "found": 159
+  },
+  "phuture": {
+   "found": 194,
+   "new": 31,
+   "changed": 7,
+   "price_changed": 7
+  },
+  "sfigure": {
+   "found": 943,
+   "new": 63,
+   "changed": 13,
+   "price_changed": 0,
+   "missing": 98
+  },
+  "lympa": {
+   "found": 50,
+   "changed": 6,
+   "price_changed": 6
+  },
+  "mlp": {
+   "found": 129,
+   "new": 13,
+   "kept_out": 1,
+   "changed": 106,
+   "price_changed": 106,
+   "missing": 1
+  },
+  "fernfitness": {
+   "found": 190,
+   "changed": 129,
+   "price_changed": 129
+  },
+  "ironfit": {
+   "found": 14
+  },
+  "bombafit": {
+   "found": 554,
+   "new": 43,
+   "changed": 502,
+   "price_changed": 502,
+   "missing": 13
+  },
+  "rfrm": {
+   "found": 31
+  },
+  "dfyne": {
+   "found": 616,
+   "changed": 616,
+   "price_changed": 616,
+   "new": 24,
+   "kept_out": 1,
+   "missing": 98
+  },
+  "alphalete": {
+   "found": 669,
+   "changed": 669,
+   "price_changed": 669,
+   "kept_out": 57,
+   "missing": 245
+  }
+ },
+ "failed": {
+  "nvgtn": "HTTP 401"
+ },
+ "new_products": [
+  [
+   "crzyoga",
+   "secretsculpt minor no front seam legging 28\"",
+   "crzyoga-secretsculpt minor no front seam-leggings"
+  ],
+  [
+   "crzyoga",
+   "sculptair u neck wide strap y back sports bra",
+   "crzyoga-sculptair u neck wide strap y back-sports bra"
+  ],
+  [
+   "crzyoga",
+   "nakedfeel scoop neck strappy back bra",
+   "crzyoga-nakedfeel scoop neck strappy back-sports bra"
+  ],
+  [
+   "crzyoga",
+   "sunshine cut out a line twist one piece swimsuit",
+   "crzyoga-sunshine cut out a line twist one piece swimsuit-other"
+  ],
+  [
+   "crzyoga",
+   "secretsculpt™ minor no front seam legging 25\"",
+   "crzyoga-secretsculpt minor no front seam-leggings"
+  ],
+  [
+   "crzyoga",
+   "secretsculpt™ no front seam pocket legging 25''",
+   "crzyoga-secretsculpt no front seam pocket-leggings"
+  ],
+  [
+   "crzyoga",
+   "softembrace fitted short sleeve",
+   "crzyoga-softembrace fitted short sleeve-top"
+  ],
+  [
+   "crzyoga",
+   "pima cotton racerback ruched side tank",
+   "crzyoga-pima cotton racerback ruched side tank-top"
+  ],
+  [
+   "crzyoga",
+   "softaura half zip pullover sweatshirt",
+   "crzyoga-softaura half zip pullover sweatshirt-top"
+  ],
+  [
+   "crzyoga",
+   "butterluxe v neck built in bra crop tank",
+   "crzyoga-butterluxe v neck built in crop tank-sports bra"
+  ],
+  [
+   "crzyoga",
+   "butterluxe softness double strappy mold bra",
+   "crzyoga-butterluxe softness double strappy mold-sports bra"
+  ],
+  [
+   "crzyoga",
+   "fleece lined wide leg sweatpant 30\"",
+   "crzyoga-fleece lined wide leg-pants"
+  ],
+  [
+   "crzyoga",
+   "butterlift® origin legging 25''",
+   "crzyoga-butterlift origin-leggings"
+  ],
+  [
+   "crzyoga",
+   "butterluxe adjustable spaghetti strap bra",
+   "crzyoga-butterluxe adjustable spaghetti strap-sports bra"
+  ],
+  [
+   "crzyoga",
+   "butterluxe pocket legging 25''",
+   "crzyoga-butterluxe pocket-leggings"
+  ],
+  [
+   "crzyoga",
+   "pima cotton drop shoulder top",
+   "crzyoga-pima cotton drop shoulder-top"
+  ],
+  [
+   "crzyoga",
+   "soft spacer zip pocket pullover hoodie",
+   "crzyoga-soft spacer zip pocket pullover hoodie-top"
+  ],
+  [
+   "crzyoga",
+   "sleeveless built in shorts pocket romper",
+   "crzyoga-sleeveless built in pocket-bodysuit"
+  ],
+  [
+   "crzyoga",
+   "nexfeel high rise double lined bikini bottom",
+   "crzyoga-nexfeel high rise double lined bikini bottom-bikini bottom"
+  ],
+  [
+   "aybl",
+   "varsity 2.0 boxy oversized t shirt - taupe",
+   "aybl-varsity 2 0 boxy oversized t-top"
+  ],
+  [
+   "aybl",
+   "varsity 2.0 boxy oversized t shirt - off white",
+   "aybl-varsity 2 0 boxy oversized t-top"
+  ],
+  [
+   "aybl",
+   "varsity 2.0 boxy oversized t shirt - ice pink",
+   "aybl-varsity 2 0 boxy oversized t-top"
+  ],
+  [
+   "aybl",
+   "varsity 2.0 boxy oversized t shirt - black",
+   "aybl-varsity 2 0 boxy oversized t-top"
+  ],
+  [
+   "aybl",
+   "gothic applique oversized zip up hoodie - grey",
+   "aybl-gothic applique oversized zip up hoodie-top"
+  ],
+  [
+   "aybl",
+   "gothic applique oversized zip up hoodie - black",
+   "aybl-gothic applique oversized zip up hoodie-top"
+  ],
+  [
+   "aybl",
+   "gothic applique oversized cargo straight leg jogger - grey",
+   "aybl-gothic applique oversized cargo straight leg-pants"
+  ],
+  [
+   "aybl",
+   "gothic applique oversized cargo straight leg jogger - black",
+   "aybl-gothic applique oversized cargo straight leg-pants"
+  ],
+  [
+   "aybl",
+   "goddess of gains oversized t shirt - light pink",
+   "aybl-goddess of gains oversized t-top"
+  ],
+  [
+   "aybl",
+   "enhance seamless sports bra - ice pink",
+   "aybl-enhance seamless-sports bra"
+  ],
+  [
+   "aybl",
+   "enhance seamless shorts | 3.5\" - ice pink",
+   "aybl-enhance seamless-shorts"
+  ],
+  [
+   "aybl",
+   "enhance seamless leggings - ice pink",
+   "aybl-enhance seamless-leggings"
+  ],
+  [
+   "aybl",
+   "enhance seamless jacket - ice pink",
+   "aybl-enhance seamless jacket-top"
+  ],
+  [
+   "aybl",
+   "enhance seamless halterneck top - ice pink",
+   "aybl-enhance seamless halterneck-top"
+  ],
+  [
+   "aybl",
+   "empower seamless tank top - deep teal",
+   "aybl-empower seamless tank-top"
+  ],
+  [
+   "aybl",
+   "empower seamless full zip jacket - deep teal",
+   "aybl-empower seamless full zip jacket-top"
+  ],
+  [
+   "aybl",
+   "effortless straight leg joggers - seafoam",
+   "aybl-effortless straight leg-pants"
+  ],
+  [
+   "aybl",
+   "effortless straight leg joggers - navy",
+   "aybl-effortless straight leg-pants"
+  ],
+  [
+   "aybl",
+   "effortless straight leg joggers - mocha",
+   "aybl-effortless straight leg-pants"
+  ],
+  [
+   "aybl",
+   "effortless straight leg joggers - black",
+   "aybl-effortless straight leg-pants"
+  ],
+  [
+   "aybl",
+   "effortless sports bra - seafoam",
+   "aybl-effortless-sports bra"
+  ],
+  [
+   "aybl",
+   "effortless sports bra - navy",
+   "aybl-effortless-sports bra"
+  ],
+  [
+   "aybl",
+   "effortless sports bra - mocha",
+   "aybl-effortless-sports bra"
+  ],
+  [
+   "aybl",
+   "effortless sports bra - black",
+   "aybl-effortless-sports bra"
+  ],
+  [
+   "aybl",
+   "ease off the shoulder top - ice pink",
+   "aybl-ease off shoulder-top"
+  ],
+  [
+   "aybl",
+   "ease off the shoulder top - berry red",
+   "aybl-ease off shoulder-top"
+  ],
+  [
+   "heroismo",
+   "alizée sports bra - espresso (fusion)",
+   "heroismo-alizee-sports bra"
+  ],
+  [
+   "heroismo",
+   "fusion leggings with pockets - black",
+   "heroismo-fusion pockets-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings with pockets - navy",
+   "heroismo-fusion pockets-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings with pockets - espresso",
+   "heroismo-fusion pockets-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings with pockets - forest green",
+   "heroismo-fusion pockets-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - forest green",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - navy",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - berry",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - espresso",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - plum",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "fusion leggings - black",
+   "heroismo-fusion-leggings"
+  ],
+  [
+   "heroismo",
+   "laurène sports bra - navy & white",
+   "heroismo-laurène-sports bra"
+  ],
+  [
+   "heroismo",
+   "laurène sports bra - forest green & navy",
+   "heroismo-laurène-sports bra"
+  ],
+  [
+   "heroismo",
+   "laurène sports bra - plum & white",
+   "heroismo-laurène-sports bra"
+  ],
+  [
+   "heroismo",
+   "laurène sports bra - black & white",
+   "heroismo-laurène-sports bra"
+  ],
+  [
+   "thrivin",
+   "the short pj set",
+   "thrivin-pj set-shorts"
+  ],
+  [
+   "thrivin",
+   "the cami and trouser pj set",
+   "thrivin-cami pj set-pants"
+  ],
+  [
+   "thrivin",
+   "the long pj set",
+   "thrivin-long pj set-other"
+  ],
+  [
+   "thrivin",
+   "the tennis club set",
+   "thrivin-tennis club set-other"
+  ],
+  [
+   "thrivin",
+   "the morning pilates set",
+   "thrivin-morning pilates set-other"
+  ],
+  [
+   "thrivin",
+   "the catch up set",
+   "thrivin-catch up set-other"
+  ],
+  [
+   "thrivin",
+   "the weekend walk set",
+   "thrivin-weekend walk set-other"
+  ],
+  [
+   "thrivin",
+   "the complete night in set",
+   "thrivin-complete night in set-other"
+  ],
+  [
+   "thrivin",
+   "the sculpt set",
+   "thrivin-sculpt set-other"
+  ],
+  [
+   "thrivin",
+   "the sculpt flare set",
+   "thrivin-sculpt flare set-flares"
+  ],
+  [
+   "thrivin",
+   "the cami sleep set",
+   "thrivin-cami sleep set-top"
+  ],
+  [
+   "thrivin",
+   "the long sleeve pyjama set",
+   "thrivin-long sleeve pyjama set-top"
+  ],
+  [
+   "thrivin",
+   "the long sleeve short set",
+   "thrivin-long sleeve set-shorts"
+  ],
+  [
+   "thrivin",
+   "the knit set gift",
+   "thrivin-knit set gift-other"
+  ],
+  [
+   "thrivin",
+   "the studio wide-leg set",
+   "thrivin-studio wide leg set-other"
+  ],
+  [
+   "thrivin",
+   "the airport set",
+   "thrivin-airport set-other"
+  ],
+  [
+   "thrivin",
+   "the studio to street set",
+   "thrivin-studio to street set-other"
+  ],
+  [
+   "thrivin",
+   "the sunday set",
+   "thrivin-sunday set-other"
+  ],
+  [
+   "thrivin",
+   "the cosy gift set",
+   "thrivin-cosy gift set-other"
+  ],
+  [
+   "thrivin",
+   "the coffee date set",
+   "thrivin-coffee date set-other"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting halterneck all in one | golden butter",
+   "thrivin-elevate sculpting halterneck all in one-bodysuit"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting seamless high apex bra | pistachio green",
+   "thrivin-elevate sculpting seamless high apex-sports bra"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting high waist scrunch leggings | pistachio green",
+   "thrivin-elevate sculpting high waist scrunch-leggings"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting seamless high apex bra | bubble pink",
+   "thrivin-elevate sculpting seamless high apex-sports bra"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting seamless scoop neck cami | orchid mauve",
+   "thrivin-elevate sculpting seamless scoop neck cami-top"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting seamless adjustable halter bra | dark mauve",
+   "thrivin-elevate sculpting seamless adjustable halter-sports bra"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting medium impact multiway bra | golden butter",
+   "thrivin-elevate sculpting medium impact multiway-sports bra"
+  ],
+  [
+   "thrivin",
+   "elevate™ multiway sculpt seamless bra | cranberry",
+   "thrivin-elevate multiway sculpt seamless-sports bra"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting mid v-waist flare leggings | candy pink",
+   "thrivin-elevate sculpting mid v waist flare-flares"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting mid waist scrunch leggings | candy pink",
+   "thrivin-elevate sculpting mid waist scrunch-leggings"
+  ],
+  [
+   "thrivin",
+   "elevate™ sculpting seamless scoop neck cami | dark mauve",
+   "thrivin-elevate sculpting seamless scoop neck cami-top"
+  ],
+  [
+   "thrivin",
+   "elevate™ compression t-shirt | dark mauve",
+   "thrivin-elevate compression-top"
+  ],
+  [
+   "lzloff",
+   "t-shirt \"jersey\"",
+   "lzloff-top-top"
+  ],
+  [
+   "lzloff",
+   "crop top \"jersey\"",
+   "lzloff-crop-top"
+  ],
+  [
+   "lzloff",
+   "carte cadeau lzl off",
+   "lzloff-carte cadeau lzl off-other"
+  ],
+  [
+   "dragonfly",
+   "mesh pole dance shorts mit samtmuster - zoe",
+   "dragonfly-mesh pole dance mit samtmuster-shorts"
+  ],
+  [
+   "dragonfly",
+   "langarm mesh crop top mit samtmuster - pavi",
+   "dragonfly-langarm mesh crop mit samtmuster-top"
+  ],
+  [
+   "fleo",
+   "isla sports bra - medium support",
+   "fleo-isla-sports bra"
+  ],
+  [
+   "fleo",
+   "austin sports bra - medium support",
+   "fleo-austin-sports bra"
+  ],
+  [
+   "fleo",
+   "austin sports bra - medium support",
+   "fleo-austin-sports bra"
+  ],
+  [
+   "fleo",
+   "smoothsculpt paige sports bra - medium support",
+   "fleo-smoothsculpt paige-sports bra"
+  ],
+  [
+   "fleo",
+   "smoothsculpt paige sports bra - medium support",
+   "fleo-smoothsculpt paige-sports bra"
+  ],
+  [
+   "fleo",
+   "smoothsculpt uplift v back legging 25\"",
+   "fleo-smoothsculpt uplift v back-leggings"
+  ],
+  [
+   "fleo",
+   "smoothsculpt uplift v back legging 25\"",
+   "fleo-smoothsculpt uplift v back-leggings"
+  ],
+  [
+   "fleo",
+   "piping wide leg pant",
+   "fleo-piping wide leg-pants"
+  ],
+  [
+   "fleo",
+   "piping wide leg pant",
+   "fleo-piping wide leg-pants"
+  ],
+  [
+   "fleo",
+   "camila sports bra - medium support",
+   "fleo-camila-sports bra"
+  ],
+  [
+   "fleo",
+   "isla sports bra - medium support",
+   "fleo-isla-sports bra"
+  ],
+  [
+   "fleo",
+   "el toro legging 25\" - high rise",
+   "fleo-el toro high rise-leggings"
+  ],
+  [
+   "fleo",
+   "boost legging 25\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-leggings"
+  ],
+  [
+   "fleo",
+   "camila sports bra - medium support",
+   "fleo-camila-sports bra"
+  ],
+  [
+   "fleo",
+   "camila sports bra - medium support",
+   "fleo-camila-sports bra"
+  ],
+  [
+   "fleo",
+   "camila sports bra - medium support",
+   "fleo-camila-sports bra"
+  ],
+  [
+   "fleo",
+   "camila sports bra - medium support",
+   "fleo-camila-sports bra"
+  ],
+  [
+   "fleo",
+   "emily sports bra - medium support",
+   "fleo-emily-sports bra"
+  ],
+  [
+   "fleo",
+   "emily sports bra - medium support",
+   "fleo-emily-sports bra"
+  ],
+  [
+   "fleo",
+   "emily sports bra - medium support",
+   "fleo-emily-sports bra"
+  ],
+  [
+   "fleo",
+   "boost legging 25\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-leggings"
+  ],
+  [
+   "fleo",
+   "boost legging 25\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-leggings"
+  ],
+  [
+   "fleo",
+   "boost legging 25\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-leggings"
+  ],
+  [
+   "fleo",
+   "boost short 4\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-shorts"
+  ],
+  [
+   "fleo",
+   "boost short 4\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-shorts"
+  ],
+  [
+   "fleo",
+   "madi sports bra - medium support",
+   "fleo-madi-sports bra"
+  ],
+  [
+   "fleo",
+   "lane sports bra - medium support",
+   "fleo-lane-sports bra"
+  ],
+  [
+   "fleo",
+   "tate racerback sports bra - light support",
+   "fleo-tate racerback-sports bra"
+  ],
+  [
+   "fleo",
+   "wide leg foldover pant",
+   "fleo-wide leg foldover-pants"
+  ],
+  [
+   "fleo",
+   "boost legging 25\" - no front seam - high rise",
+   "fleo-boost no front seam high rise-leggings"
+  ],
+  [
+   "fleo",
+   "hailey sports bra - light support",
+   "fleo-hailey-sports bra"
+  ],
+  [
+   "fleo",
+   "andy layered bralette - medium support",
+   "fleo-andy layered-sports bra"
+  ],
+  [
+   "fleo",
+   "andy layered bralette - medium support",
+   "fleo-andy layered-sports bra"
+  ],
+  [
+   "fleo",
+   "lane sports bra - medium support",
+   "fleo-lane-sports bra"
+  ],
+  [
+   "fleo",
+   "lane sports bra - medium support",
+   "fleo-lane-sports bra"
+  ],
+  [
+   "fleo",
+   "lane sports bra - medium support",
+   "fleo-lane-sports bra"
+  ],
+  [
+   "born primitive",
+   "born primitive gym flag (no excuses)",
+   "born primitive-gym flag-other"
+  ],
+  [
+   "born primitive",
+   "everyday set (indigo)",
+   "born primitive-everyday set-sports bra"
+  ],
+  [
+   "born primitive",
+   "everyday set (black)",
+   "born primitive-everyday set-sports bra"
+  ],
+  [
+   "born primitive",
+   "daybreak set (etherea)",
+   "born primitive-daybreak set-other"
+  ],
+  [
+   "born primitive",
+   "daybreak set (cannoli cream)",
+   "born primitive-daybreak set-other"
+  ],
+  [
+   "born primitive",
+   "daybreak set (black)",
+   "born primitive-daybreak set-other"
+  ],
+  [
+   "born primitive",
+   "daybreak short (etherea)",
+   "born primitive-daybreak-shorts"
+  ],
+  [
+   "born primitive",
+   "daybreak short (cannoli cream)",
+   "born primitive-daybreak-shorts"
+  ],
+  [
+   "born primitive",
+   "daybreak short (black)",
+   "born primitive-daybreak-shorts"
+  ],
+  [
+   "born primitive",
+   "branded daybreak sweatshirt (etherea)",
+   "born primitive-branded daybreak sweatshirt-top"
+  ],
+  [
+   "born primitive",
+   "branded daybreak sweatshirt (cannoli cream)",
+   "born primitive-branded daybreak sweatshirt-top"
+  ],
+  [
+   "born primitive",
+   "everyday wide leg pant (indigo)",
+   "born primitive-everyday wide leg-pants"
+  ],
+  [
+   "born primitive",
+   "branded daybreak sweatshirt (black)",
+   "born primitive-branded daybreak sweatshirt-top"
+  ],
+  [
+   "born primitive",
+   "everyday bralette (indigo)",
+   "born primitive-everyday-sports bra"
+  ],
+  [
+   "born primitive",
+   "everyday wide leg pant (black)",
+   "born primitive-everyday wide leg-pants"
+  ],
+  [
+   "born primitive",
+   "everyday bralette (black)",
+   "born primitive-everyday-sports bra"
+  ],
+  [
+   "bombshell",
+   "locked and loaded bra",
+   "bombshell-locked loaded-sports bra"
+  ],
+  [
+   "bombshell",
+   "locked and loaded bra",
+   "bombshell-locked loaded-sports bra"
+  ],
+  [
+   "bombshell",
+   "locked and loaded bra",
+   "bombshell-locked loaded-sports bra"
+  ],
+  [
+   "bombshell",
+   "locked and loaded bra",
+   "bombshell-locked loaded-sports bra"
+  ],
+  [
+   "bombshell",
+   "locked and loaded bra",
+   "bombshell-locked loaded-sports bra"
+  ],
+  [
+   "bombshell",
+   "physique v back leggings",
+   "bombshell-physique v back-leggings"
+  ],
+  [
+   "bombshell",
+   "physique v back leggings",
+   "bombshell-physique v back-leggings"
+  ],
+  [
+   "bombshell",
+   "physique v back leggings",
+   "bombshell-physique v back-leggings"
+  ],
+  [
+   "bombshell",
+   "physique v back leggings",
+   "bombshell-physique v back-leggings"
+  ],
+  [
+   "bombshell",
+   "physique v back leggings",
+   "bombshell-physique v back-leggings"
+  ],
+  [
+   "bombshell",
+   "curves crew leggings",
+   "bombshell-curves crew-leggings"
+  ],
+  [
+   "bombshell",
+   "club lounge pants",
+   "bombshell-club lounge-pants"
+  ],
+  [
+   "bombshell",
+   "flatter bodysuit",
+   "bombshell-flatter-bodysuit"
+  ],
+  [
+   "bombshell",
+   "resilient sports bra",
+   "bombshell-resilient-sports bra"
+  ],
+  [
+   "aurola",
+   "aurola leopard strappy halter sports bra",
+   "aurola-leopard strappy halter-sports bra"
+  ],
+  [
+   "buffbunny",
+   "seamless pocket legging - heather chocolate",
+   "buffbunny-seamless pocket-leggings"
+  ],
+  [
+   "buffbunny",
+   "seamless pocket legging - heather charcoal",
+   "buffbunny-seamless pocket-leggings"
+  ],
+  [
+   "buffbunny",
+   "seamless pocket legging - heather cabernet",
+   "buffbunny-seamless pocket-leggings"
+  ],
+  [
+   "buffbunny",
+   "seamless pocket legging - heather mystique",
+   "buffbunny-seamless pocket-leggings"
+  ],
+  [
+   "buffbunny",
+   "sculpt seamless hip tank - heather cabernet ombre",
+   "buffbunny-sculpt seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "sculpt seamless hip tank - heather chocolate ombre",
+   "buffbunny-sculpt seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "sculpt seamless hip tank - heather mystique ombre",
+   "buffbunny-sculpt seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "shape seamless hip tank - heather cabernet",
+   "buffbunny-shape seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "shape seamless hip tank - heather mystique",
+   "buffbunny-shape seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "shape seamless hip tank - heather chocolate",
+   "buffbunny-shape seamless hip tank-top"
+  ],
+  [
+   "buffbunny",
+   "power seamless sports bra - heather cabernet ombre",
+   "buffbunny-power seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "power seamless sports bra - heather mystique ombre",
+   "buffbunny-power seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "power seamless sports bra - heather chocolate ombre",
+   "buffbunny-power seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise short 4.5\" - heather cabernet ombre",
+   "buffbunny-miracle seamless mid rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise short 4.5\" - heather mystique ombre",
+   "buffbunny-miracle seamless mid rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise short 4.5\" - heather chocolate ombre",
+   "buffbunny-miracle seamless mid rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise short 4.5\" - heather cabernet ombre",
+   "buffbunny-miracle seamless high rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise short 4.5\" - heather mystique ombre",
+   "buffbunny-miracle seamless high rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise short 4.5\" - heather chocolate ombre",
+   "buffbunny-miracle seamless high rise-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise legging - heather cabernet ombre",
+   "buffbunny-miracle seamless mid rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise legging - heather mystique ombre",
+   "buffbunny-miracle seamless mid rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless mid rise legging - heather chocolate ombre",
+   "buffbunny-miracle seamless mid rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise legging - heather cabernet ombre",
+   "buffbunny-miracle seamless high rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise legging - heather mystique ombre",
+   "buffbunny-miracle seamless high rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise legging - heather chocolate ombre",
+   "buffbunny-miracle seamless high rise-leggings"
+  ],
+  [
+   "buffbunny",
+   "vip seamless sports bra - white",
+   "buffbunny-vip seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "vida seamless sports bra - white",
+   "buffbunny-vida seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "vida seamless sports bra - heather limon pepino",
+   "buffbunny-vida seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "vida seamless sports bra - heather baked blue",
+   "buffbunny-vida seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "power seamless sports bra - heather charcoal",
+   "buffbunny-power seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "power seamless sports bra - heather limon pepino",
+   "buffbunny-power seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "vip seamless sports bra - heather charcoal",
+   "buffbunny-vip seamless-sports bra"
+  ],
+  [
+   "buffbunny",
+   "wide leg cargo pant - vintage black",
+   "buffbunny-wide leg cargo-pants"
+  ],
+  [
+   "buffbunny",
+   "strong sports bra - mystique",
+   "buffbunny-strong-sports bra"
+  ],
+  [
+   "buffbunny",
+   "corset bodysuit - onyx black",
+   "buffbunny-corset-bodysuit"
+  ],
+  [
+   "buffbunny",
+   "alpha sports bra - onyx black",
+   "buffbunny-alpha-sports bra"
+  ],
+  [
+   "buffbunny",
+   "micro legacy short 6\" - onyx black",
+   "buffbunny-micro legacy-shorts"
+  ],
+  [
+   "buffbunny",
+   "miracle seamless high rise short 4.5\" - heather charcoal",
+   "buffbunny-miracle seamless high rise-shorts"
+  ],
+  [
+   "oner active",
+   "go to seamless fitted top | alpine green",
+   "oner active-go to seamless fitted-top"
+  ],
+  [
+   "oner active",
+   "cargo 36o pants | tan",
+   "oner active-cargo 36o-pants"
+  ],
+  [
+   "oner active",
+   "softmotion™ 3/4 length leggings | black",
+   "oner active-softmotion 3 4 length-leggings"
+  ],
+  [
+   "oner active",
+   "softmotion™ 3/4 length leggings | cherry lacquer purple",
+   "oner active-softmotion 3 4 length-leggings"
+  ],
+  [
+   "oner active",
+   "softmotion™ 3/4 length leggings | oatmeal",
+   "oner active-softmotion 3 4 length-leggings"
+  ],
+  [
+   "oner active",
+   "softmotion™ strappy scoop bralette | deep chocolate",
+   "oner active-softmotion strappy scoop-sports bra"
+  ],
+  [
+   "oner active",
+   "softmotion™ mid jacket | deep chocolate",
+   "oner active-softmotion mid jacket-top"
+  ],
+  [
+   "oner active",
+   "softmotion™ fold over mid rise straight leg pants | deep chocolate",
+   "oner active-softmotion fold over mid rise straight leg-pants"
+  ],
+  [
+   "oner active",
+   "softmotion™ fold over mid rise shorts 6\" | deep chocolate",
+   "oner active-softmotion fold over mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "softmotion™ flared pants | deep chocolate",
+   "oner active-softmotion flared-flares"
+  ],
+  [
+   "oner active",
+   "softmotion™ adjustable v neck mid tank top with built in bra shelf | deep chocolate",
+   "oner active-softmotion adjustable v neck mid tank built in shelf-sports bra"
+  ],
+  [
+   "oner active",
+   "oner at home night strappy mid tank top | ripe fig",
+   "oner active-oner at home night strappy mid tank-top"
+  ],
+  [
+   "oner active",
+   "oner at home night strappy mid tank top | deep chocolate",
+   "oner active-oner at home night strappy mid tank-top"
+  ],
+  [
+   "oner active",
+   "oner at home night shorts | ripe fig",
+   "oner active-oner at home night-shorts"
+  ],
+  [
+   "oner active",
+   "oner at home night shorts | deep chocolate",
+   "oner active-oner at home night-shorts"
+  ],
+  [
+   "oner active",
+   "oner at home night button down long sleeve top | ripe fig",
+   "oner active-oner at home night button down long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner at home night button down long sleeve top | deep chocolate",
+   "oner active-oner at home night button down long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner at home night bottoms | ripe fig",
+   "oner active-oner at home night bottoms-other"
+  ],
+  [
+   "oner active",
+   "oner at home night bottoms | deep chocolate",
+   "oner active-oner at home night bottoms-other"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ v front mid rise shorts 6\" | vintage purple",
+   "oner active-unifiedmove v front mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ v front mid rise leggings | vintage purple",
+   "oner active-unifiedmove v front mid rise-leggings"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ v front mid rise flared pants | vintage purple",
+   "oner active-unifiedmove v front mid rise flared-flares"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ t back minimal bralette | vintage purple",
+   "oner active-unifiedmove t back minimal-sports bra"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ jacket | vintage purple",
+   "oner active-unifiedmove jacket-top"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless minimal bralette | midnight purple",
+   "oner active-enhancelift seamless minimal-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise shorts | midnight purple",
+   "oner active-enhancelift seamless mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise leggings | midnight purple",
+   "oner active-enhancelift seamless mid rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless micro flared mid rise trousers | midnight purple",
+   "oner active-enhancelift seamless micro flared mid rise-flares"
+  ],
+  [
+   "oner active",
+   "softmotion™ racer back maxi dress | ruby red",
+   "oner active-softmotion racer back maxi dress-shorts"
+  ],
+  [
+   "oner active",
+   "softmotion™ racer back maxi dress | black",
+   "oner active-softmotion racer back maxi dress-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy sports bra | peony pink",
+   "oner active-enhancelift seamless strappy-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy racer tank top with built in bra shelf | peony pink",
+   "oner active-enhancelift seamless strappy racer tank built in shelf-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless minimal halter neck bralette | peony pink",
+   "oner active-enhancelift seamless minimal halter neck-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise shorts | peony pink",
+   "oner active-enhancelift seamless mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise shorts | peony pink",
+   "oner active-enhancelift seamless high rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise leggings | peony pink",
+   "oner active-enhancelift seamless mid rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise leggings | peony pink",
+   "oner active-enhancelift seamless high rise-leggings"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ high waist shorts 6\" | dark fig",
+   "oner active-unifiedmove high waist-shorts"
+  ],
+  [
+   "oner active",
+   "precisionmove™ long sleeve top | dark fig",
+   "oner active-precisionmove long sleeve-top"
+  ],
+  [
+   "oner active",
+   "effortlesslift™ seamless high rise shorts | deep violet",
+   "oner active-effortlesslift seamless high rise-shorts"
+  ],
+  [
+   "oner active",
+   "effortlesslift™ seamless high rise leggings | deep violet",
+   "oner active-effortlesslift seamless high rise-leggings"
+  ],
+  [
+   "oner active",
+   "effortlesslift™ seamless halter neck sports bra | deep violet",
+   "oner active-effortlesslift seamless halter neck-sports bra"
+  ],
+  [
+   "oner active",
+   "easylift™ strappy sports bra | dark fig",
+   "oner active-easylift strappy-sports bra"
+  ],
+  [
+   "oner active",
+   "airmove™ straight leg drawcord trousers | dark fig",
+   "oner active-airmove straight leg drawcord-pants"
+  ],
+  [
+   "oner active",
+   "airmove™ lined pocket shorts 4\" | dark fig",
+   "oner active-airmove lined pocket-shorts"
+  ],
+  [
+   "oner active",
+   "airmove™ lined pocket shorts 2\" | dark fig",
+   "oner active-airmove lined pocket-shorts"
+  ],
+  [
+   "oner active",
+   "airmove™ jacket with bonding | dark fig",
+   "oner active-airmove jacket bonding-top"
+  ],
+  [
+   "oner active",
+   "softmotion™ straight leg pants | soft burgundy",
+   "oner active-softmotion straight leg-pants"
+  ],
+  [
+   "oner active",
+   "softmotion™ soft square neck sports bra | soft burgundy",
+   "oner active-softmotion soft square neck-sports bra"
+  ],
+  [
+   "oner active",
+   "softmotion™ mid rise micro shorts 4\" | soft burgundy",
+   "oner active-softmotion mid rise micro-shorts"
+  ],
+  [
+   "oner active",
+   "softmotion™ flared pants | soft burgundy",
+   "oner active-softmotion flared-flares"
+  ],
+  [
+   "oner active",
+   "seamless thong | soft blush",
+   "oner active-seamless thong-other"
+  ],
+  [
+   "oner active",
+   "seamless scoop neck tank top | soft blush",
+   "oner active-seamless scoop neck tank-top"
+  ],
+  [
+   "oner active",
+   "seamless scoop neck bralette | soft blush",
+   "oner active-seamless scoop neck-sports bra"
+  ],
+  [
+   "oner active",
+   "rib knit leg warmers | sand",
+   "oner active-rib knit leg warmers-other"
+  ],
+  [
+   "oner active",
+   "rib knit leg warmers | black",
+   "oner active-rib knit leg warmers-other"
+  ],
+  [
+   "oner active",
+   "mid weight cotton knit trouser | soft blush",
+   "oner active-mid weight cotton knit-pants"
+  ],
+  [
+   "oner active",
+   "mid weight cotton knit cardigan | soft blush",
+   "oner active-mid weight cotton knit cardigan-other"
+  ],
+  [
+   "oner active",
+   "formesoft™ relaxed slash neck long sleeve top | soft burgundy",
+   "oner active-formesoft relaxed slash neck long sleeve-top"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ v front mid rise shorts 6\" | orchid pink",
+   "oner active-unifiedmove v front mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ v front mid rise flared pants | orchid pink",
+   "oner active-unifiedmove v front mid rise flared-flares"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ t back minimal bralette | orchid pink",
+   "oner active-unifiedmove t back minimal-sports bra"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ jacket | orchid pink",
+   "oner active-unifiedmove jacket-top"
+  ],
+  [
+   "oner active",
+   "unifiedmove™ cross back sports bra | orchid pink",
+   "oner active-unifiedmove cross back-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy racer tank top with built in bra shelf | ripe fig",
+   "oner active-enhancelift seamless strappy racer tank built in shelf-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise shorts | ripe fig",
+   "oner active-enhancelift seamless mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise leggings | ripe fig",
+   "oner active-enhancelift seamless high rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless micro flared mid rise trousers | ripe fig",
+   "oner active-enhancelift seamless micro flared mid rise-flares"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless micro flared mid rise trousers | black",
+   "oner active-enhancelift seamless micro flared mid rise-flares"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise leggings | glaucous blue",
+   "oner active-enhancelift seamless high rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise leggings | vintage purple",
+   "oner active-enhancelift seamless high rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise shorts | glaucous blue",
+   "oner active-enhancelift seamless high rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless high rise shorts | vintage purple",
+   "oner active-enhancelift seamless high rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise leggings | glaucous blue",
+   "oner active-enhancelift seamless mid rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise leggings | vintage purple",
+   "oner active-enhancelift seamless mid rise-leggings"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise shorts | glaucous blue",
+   "oner active-enhancelift seamless mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless mid rise shorts | vintage purple",
+   "oner active-enhancelift seamless mid rise-shorts"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless minimal halter neck bralette | glaucous blue",
+   "oner active-enhancelift seamless minimal halter neck-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless minimal halter neck bralette | vintage purple",
+   "oner active-enhancelift seamless minimal halter neck-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy racer tank top with built in bra shelf | glaucous blue",
+   "oner active-enhancelift seamless strappy racer tank built in shelf-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy racer tank top with built in bra shelf | vintage purple",
+   "oner active-enhancelift seamless strappy racer tank built in shelf-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy sports bra | glaucous blue",
+   "oner active-enhancelift seamless strappy-sports bra"
+  ],
+  [
+   "oner active",
+   "enhancelift™ seamless strappy sports bra | vintage purple",
+   "oner active-enhancelift seamless strappy-sports bra"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip tank | white",
+   "oner active-oner seamless mid weight fitted 1 2 zip tank-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip tank | true blue",
+   "oner active-oner seamless mid weight fitted 1 2 zip tank-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip tank | 70% cocoa",
+   "oner active-oner seamless mid weight fitted 1 2 zip tank-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip long sleeve top | white",
+   "oner active-oner seamless mid weight fitted 1 2 zip long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip long sleeve top | true blue",
+   "oner active-oner seamless mid weight fitted 1 2 zip long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip long sleeve top | 70% cocoa",
+   "oner active-oner seamless mid weight fitted 1 2 zip long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip long sleeve top | washed oil blue",
+   "oner active-oner seamless mid weight fitted 1 2 zip long sleeve-top"
+  ],
+  [
+   "oner active",
+   "oner seamless mid weight fitted 1/2 zip tank | washed oil blue",
+   "oner active-oner seamless mid weight fitted 1 2 zip tank-top"
+  ],
+  [
+   "ryderwear",
+   "lift scrunch leggings - plum",
+   "ryderwear-lift scrunch-leggings"
+  ],
+  [
+   "ryderwear",
+   "honeycomb scrunch seamless leggings - hot pink",
+   "ryderwear-honeycomb scrunch seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "honeycomb scrunch seamless shorts - taupe",
+   "ryderwear-honeycomb scrunch seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "nkd v scrunch shorts - lime",
+   "ryderwear-nkd v scrunch-shorts"
+  ],
+  [
+   "ryderwear",
+   "contour seamless leggings - indigo marl",
+   "ryderwear-contour seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "lift 2.0 bbl seamless shorts - petrol",
+   "ryderwear-lift 2 0 bbl seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "stonewash scrunch seamless shorts - denim blue stonewash",
+   "ryderwear-stonewash scrunch seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "rib scrunch seamless shorts - cobalt",
+   "ryderwear-rib scrunch seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "ryderwear track jacket - vanilla",
+   "ryderwear-track jacket-top"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless halter bra - jade",
+   "ryderwear-sculpt seamless halter-sports bra"
+  ],
+  [
+   "ryderwear",
+   "rib scrunch seamless shorts - hot pink",
+   "ryderwear-rib scrunch seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "nkd high waisted scrunch leggings - fuchsia",
+   "ryderwear-nkd high waisted scrunch-leggings"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless shorts - pineapple",
+   "ryderwear-sculpt seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless shorts - dragonfruit",
+   "ryderwear-sculpt seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless shorts - peach",
+   "ryderwear-sculpt seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless shorts - blueberry",
+   "ryderwear-sculpt seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless leggings - pineapple",
+   "ryderwear-sculpt seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless shorts - lime",
+   "ryderwear-sculpt seamless-shorts"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless leggings - peach",
+   "ryderwear-sculpt seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless leggings - blueberry",
+   "ryderwear-sculpt seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless leggings - dragonfruit",
+   "ryderwear-sculpt seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "sculpt seamless leggings - lime",
+   "ryderwear-sculpt seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "stonewash scrunch seamless leggings - pink stonewash",
+   "ryderwear-stonewash scrunch seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "stonewash scrunch seamless leggings - denim blue stonewash",
+   "ryderwear-stonewash scrunch seamless-leggings"
+  ],
+  [
+   "ryderwear",
+   "nkd stonewash v scrunch leggings - emerald stonewash",
+   "ryderwear-nkd stonewash v scrunch-leggings"
+  ],
+  [
+   "ryderwear",
+   "soft tech shorts - grey marl",
+   "ryderwear-soft tech-shorts"
+  ],
+  [
+   "csb",
+   "form invisible scrunch capri leggings 16\" | deep navy",
+   "csb-form invisible scrunch capri-leggings"
+  ],
+  [
+   "csb",
+   "form wide strap scoop tank | black",
+   "csb-form wide strap scoop tank-top"
+  ],
+  [
+   "csb",
+   "serenity soft spliced racerback tank | black",
+   "csb-serenity soft spliced racerback tank-top"
+  ],
+  [
+   "csb",
+   "serenity soft mid rise straight leg capri 17.5\" | black",
+   "csb-serenity soft mid rise straight leg capri-leggings"
+  ],
+  [
+   "csb",
+   "serenity soft mid rise straight leg pants | black",
+   "csb-serenity soft mid rise straight leg-pants"
+  ],
+  [
+   "csb",
+   "freedom selena crop | cherry",
+   "csb-freedom selena crop-top"
+  ],
+  [
+   "csb",
+   "racerback slip maxi dress | coconut",
+   "csb-racerback slip maxi dress-other"
+  ],
+  [
+   "csb",
+   "form mid rise invisible scrunch flare stripe capri leggings 25\" | grounded brown",
+   "csb-form mid rise invisible scrunch flare stripe capri-flares"
+  ],
+  [
+   "csb",
+   "form gathered crop | grounded brown",
+   "csb-form gathered crop-top"
+  ],
+  [
+   "csb",
+   "fade adjustable fold waist pants | grounded brown",
+   "csb-fade adjustable fold waist-pants"
+  ],
+  [
+   "csb",
+   "form wide strap scoop tank | cream",
+   "csb-form wide strap scoop tank-top"
+  ],
+  [
+   "csb",
+   "form invisible scrunch capri leggings | grounded brown",
+   "csb-form invisible scrunch capri-leggings"
+  ],
+  [
+   "csb",
+   "form gathered crop | cream",
+   "csb-form gathered crop-top"
+  ],
+  [
+   "csb",
+   "balance low rise shorts 3\" | natural stripe",
+   "csb-balance low rise-shorts"
+  ],
+  [
+   "csb",
+   "fade celine crop | grounded brown",
+   "csb-fade celine crop-top"
+  ],
+  [
+   "csb",
+   "balance scoop crop | natural stripe",
+   "csb-balance scoop crop-top"
+  ],
+  [
+   "csb",
+   "balance mid rise shorts 5\" | natural stripe",
+   "csb-balance mid rise-shorts"
+  ],
+  [
+   "csb",
+   "fade drape top | grounded brown",
+   "csb-fade drape-top"
+  ],
+  [
+   "csb",
+   "fade invisible scrunch leggings | grounded brown",
+   "csb-fade invisible scrunch-leggings"
+  ],
+  [
+   "csb",
+   "fade invisible scrunch fold over shorts 4\" | coral",
+   "csb-fade invisible scrunch fold over-shorts"
+  ],
+  [
+   "csb",
+   "fade racerback tank | coral",
+   "csb-fade racerback tank-top"
+  ],
+  [
+   "csb",
+   "balance fold over invisible scrunch shorts 3\" | natural stripe",
+   "csb-balance fold over invisible scrunch-shorts"
+  ],
+  [
+   "csb",
+   "balance cami tank | natural stripe",
+   "csb-balance cami tank-top"
+  ],
+  [
+   "csb",
+   "fade wide strap crop | coral",
+   "csb-fade wide strap crop-top"
+  ],
+  [
+   "csb",
+   "form foldover capri leggings 16\" | cream",
+   "csb-form foldover capri-leggings"
+  ],
+  [
+   "csb",
+   "sheer jersey longline ballet wrap | grounded brown",
+   "csb-sheer jersey longline ballet wrap-other"
+  ],
+  [
+   "csb",
+   "sheer jersey long sleeve top | grounded brown",
+   "csb-sheer jersey long sleeve-top"
+  ],
+  [
+   "csb",
+   "stripe scarf | natural stripe",
+   "csb-stripe scarf-other"
+  ],
+  [
+   "csb",
+   "form invisible scrunch stripe leggings | deep wine tri tone",
+   "csb-form invisible scrunch stripe-leggings"
+  ],
+  [
+   "csb",
+   "form invisible scrunch stripe capri leggings 16\" | deep wine tri tone",
+   "csb-form invisible scrunch stripe capri-leggings"
+  ],
+  [
+   "csb",
+   "form invisible scrunch stripe shorts 4\" | deep wine tri tone",
+   "csb-form invisible scrunch stripe-shorts"
+  ],
+  [
+   "csb",
+   "form reversible layered crop | deep wine tri tone",
+   "csb-form reversible layered crop-top"
+  ],
+  [
+   "csb",
+   "form reversible layered tank | deep wine tri tone",
+   "csb-form reversible layered tank-top"
+  ],
+  [
+   "csb",
+   "sheer jersey longline ballet wrap | aquatic",
+   "csb-sheer jersey longline ballet wrap-other"
+  ],
+  [
+   "csb",
+   "form invisible scrunch shorts 5\" | aquatic",
+   "csb-form invisible scrunch-shorts"
+  ],
+  [
+   "csb",
+   "form addison tank | aquatic",
+   "csb-form addison tank-top"
+  ],
+  [
+   "csb",
+   "form invisible scrunch fold over shorts 3\" | aquatic",
+   "csb-form invisible scrunch fold over-shorts"
+  ],
+  [
+   "csb",
+   "form triangle halter crop | aquatic",
+   "csb-form triangle halter crop-top"
+  ],
+  [
+   "lndr",
+   "train gift / 05",
+   "lndr-train gift 05-other"
+  ],
+  [
+   "lndr",
+   "train gift / 04",
+   "lndr-train gift 04-other"
+  ],
+  [
+   "lndr",
+   "train gift / 03",
+   "lndr-train gift 03-other"
+  ],
+  [
+   "lndr",
+   "train gift / 02",
+   "lndr-train gift 02-other"
+  ],
+  [
+   "lndr",
+   "train gift / 01",
+   "lndr-train gift 01-other"
+  ],
+  [
+   "lndr",
+   "run gift / 05",
+   "lndr-run gift 05-other"
+  ],
+  [
+   "lndr",
+   "run gift / 04",
+   "lndr-run gift 04-other"
+  ],
+  [
+   "lndr",
+   "run gift / 03",
+   "lndr-run gift 03-other"
+  ],
+  [
+   "lndr",
+   "run gift / 02",
+   "lndr-run gift 02-other"
+  ],
+  [
+   "lndr",
+   "recover gift / 06 (dark honey)",
+   "lndr-recover gift 06-other"
+  ],
+  [
+   "lndr",
+   "recover gift / 05 (charcoal)",
+   "lndr-recover gift 05-other"
+  ],
+  [
+   "lndr",
+   "recover gift / 03 (dark honey)",
+   "lndr-recover gift 03-other"
+  ],
+  [
+   "lndr",
+   "recover gift / 02 (charcoal)",
+   "lndr-recover gift 02-other"
+  ],
+  [
+   "lndr",
+   "recover gift / 01",
+   "lndr-recover gift 01-other"
+  ],
+  [
+   "lndr",
+   "run gift / 01",
+   "lndr-run gift 01-other"
+  ],
+  [
+   "lndr",
+   "zero cool tee cacao",
+   "lndr-zero cool-top"
+  ],
+  [
+   "lndr",
+   "zero cool tee light olive",
+   "lndr-zero cool-top"
+  ],
+  [
+   "lndr",
+   "zero cool tee blue carbon",
+   "lndr-zero cool-top"
+  ],
+  [
+   "lndr",
+   "endurance 7/8 legging black",
+   "lndr-endurance 7 8-leggings"
+  ],
+  [
+   "lndr",
+   "endurance 7/8 legging aubergine",
+   "lndr-endurance 7 8-leggings"
+  ],
+  [
+   "lndr",
+   "roam jacket midnight",
+   "lndr-roam jacket-top"
+  ],
+  [
+   "lndr",
+   "endurance 8 shorts aubergine",
+   "lndr-endurance 8-shorts"
+  ],
+  [
+   "lndr",
+   "endurance 8 shorts black",
+   "lndr-endurance 8-shorts"
+  ],
+  [
+   "lndr",
+   "zero run cropped tank aubergine",
+   "lndr-zero run cropped tank-top"
+  ],
+  [
+   "lndr",
+   "zero run cropped tank midnight",
+   "lndr-zero run cropped tank-top"
+  ],
+  [
+   "lndr",
+   "zero run cropped tank black",
+   "lndr-zero run cropped tank-top"
+  ],
+  [
+   "lndr",
+   "zero run tank aubergine",
+   "lndr-zero run tank-top"
+  ],
+  [
+   "lndr",
+   "zero run tank midnight",
+   "lndr-zero run tank-top"
+  ],
+  [
+   "lndr",
+   "zero run tank black",
+   "lndr-zero run tank-top"
+  ],
+  [
+   "lndr",
+   "fatal a. jacket midnight",
+   "lndr-fatal a jacket-top"
+  ],
+  [
+   "lndr",
+   "fatal a. jacket black",
+   "lndr-fatal a jacket-top"
+  ],
+  [
+   "teveo",
+   "soft strength ribbed crop top ‘white’",
+   "teveo-soft strength ribbed crop-top"
+  ],
+  [
+   "teveo",
+   "soft strength ribbed crop top ‘stone’",
+   "teveo-soft strength ribbed crop-top"
+  ],
+  [
+   "teveo",
+   "soft strength ribbed crop top ‘blossom’",
+   "teveo-soft strength ribbed crop-top"
+  ],
+  [
+   "teveo",
+   "soft strength high support bra ‘white’",
+   "teveo-soft strength high support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength high support bra ‘stone’",
+   "teveo-soft strength high support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength high support bra ‘black’",
+   "teveo-soft strength high support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength high support bra ‘blossom’",
+   "teveo-soft strength high support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength mid support bra ‘white’",
+   "teveo-soft strength mid support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength mid support bra ‘stone’",
+   "teveo-soft strength mid support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength mid support bra ‘black’",
+   "teveo-soft strength mid support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength mid support bra ‘blossom’",
+   "teveo-soft strength mid support-sports bra"
+  ],
+  [
+   "teveo",
+   "soft strength ribbed crop top ‘black’",
+   "teveo-soft strength ribbed crop-top"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – tall ‘plum’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – tall ‘espresso’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – tall ‘black’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – regular ‘black’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – regular ‘espresso’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm flared leggings – regular ‘plum’",
+   "teveo-allrounder warm flared-flares"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – tall ‘black’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – tall ‘espresso’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – tall ‘plum’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – regular ‘black’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – regular ‘espresso’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm straight leg pants – regular ‘plum’",
+   "teveo-allrounder warm straight leg-pants"
+  ],
+  [
+   "teveo",
+   "allrounder warm leggings ‘plum’",
+   "teveo-allrounder warm-leggings"
+  ],
+  [
+   "teveo",
+   "allrounder warm leggings ‘espresso’",
+   "teveo-allrounder warm-leggings"
+  ],
+  [
+   "teveo",
+   "allrounder warm shaping zip jacket ‘plum’",
+   "teveo-allrounder warm shaping zip jacket-top"
+  ],
+  [
+   "teveo",
+   "allrounder warm shaping zip jacket ‘espresso’",
+   "teveo-allrounder warm shaping zip jacket-top"
+  ],
+  [
+   "teveo",
+   "evolution v2 leggings ‘mocha’",
+   "teveo-evolution v2-leggings"
+  ],
+  [
+   "teveo",
+   "evolution v2 leggings ‘grey’",
+   "teveo-evolution v2-leggings"
+  ],
+  [
+   "teveo",
+   "evolution v2 bra ‘grey’",
+   "teveo-evolution v2-sports bra"
+  ],
+  [
+   "teveo",
+   "elegant scrunch leggings ‘black’",
+   "teveo-elegant scrunch-leggings"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch leggings ‘leaf light grey’",
+   "teveo-contrastline sculpt scrunch-leggings"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch leggings ‘leaf black’",
+   "teveo-contrastline sculpt scrunch-leggings"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch leggings ‘leaf cream’",
+   "teveo-contrastline sculpt scrunch-leggings"
+  ],
+  [
+   "teveo",
+   "contrastline bra ‘leaf light grey’",
+   "teveo-contrastline-sports bra"
+  ],
+  [
+   "teveo",
+   "contrastline bra ‘leaf black’",
+   "teveo-contrastline-sports bra"
+  ],
+  [
+   "teveo",
+   "contrastline bra ‘leaf cream’",
+   "teveo-contrastline-sports bra"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch shorts ‘leaf light grey’",
+   "teveo-contrastline sculpt scrunch-shorts"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch shorts ‘leaf black’",
+   "teveo-contrastline sculpt scrunch-shorts"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch shorts ‘leaf cream’",
+   "teveo-contrastline sculpt scrunch-shorts"
+  ],
+  [
+   "teveo",
+   "contrastline cami top ‘leaf light grey’",
+   "teveo-contrastline cami-top"
+  ],
+  [
+   "teveo",
+   "contrastline cami top ‘leaf black",
+   "teveo-contrastline cami leaf black-top"
+  ],
+  [
+   "teveo",
+   "contrastline cami top ‘leaf cream’",
+   "teveo-contrastline cami-top"
+  ],
+  [
+   "teveo",
+   "contrastline wide leg joggers ‘leaf light grey’",
+   "teveo-contrastline wide leg-pants"
+  ],
+  [
+   "teveo",
+   "contrastline wide leg joggers ‘leaf black’",
+   "teveo-contrastline wide leg-pants"
+  ],
+  [
+   "teveo",
+   "contrastline wide leg joggers ‘leaf cream’",
+   "teveo-contrastline wide leg-pants"
+  ],
+  [
+   "teveo",
+   "contrastline hooded sweater ‘leaf light grey’",
+   "teveo-contrastline hooded sweater-top"
+  ],
+  [
+   "teveo",
+   "contrastline hooded sweater ‘leaf black’",
+   "teveo-contrastline hooded sweater-top"
+  ],
+  [
+   "teveo",
+   "contrastline hooded sweater ‘leaf cream’",
+   "teveo-contrastline hooded sweater-top"
+  ],
+  [
+   "teveo",
+   "contrastline bra ‘black edition’",
+   "teveo-contrastline-sports bra"
+  ],
+  [
+   "teveo",
+   "contrastline sculpt scrunch leggings ‘black edition’",
+   "teveo-contrastline sculpt scrunch-leggings"
+  ],
+  [
+   "alo",
+   "charmed tennis dress - magenta crush",
+   "alo-charmed tennis dress-other"
+  ],
+  [
+   "alo",
+   "airbrush streamlined dress - navy/ivory",
+   "alo-airbrush streamlined dress-other"
+  ],
+  [
+   "alo",
+   "match point tennis skirt - gravel",
+   "alo-match point tennis-skort"
+  ],
+  [
+   "alo",
+   "accolade crew neck pullover - brownstone",
+   "alo-accolade crew neck pullover-top"
+  ],
+  [
+   "alo",
+   "sherpa edge bomber - brownstone",
+   "alo-sherpa edge bomber-other"
+  ],
+  [
+   "alo",
+   "serenity wide leg sweatpant - bluestone",
+   "alo-serenity wide leg-pants"
+  ],
+  [
+   "alo",
+   "double take short sleeve - brownstone",
+   "alo-double take short sleeve-top"
+  ],
+  [
+   "alo",
+   "double take hoodie - green olive",
+   "alo-double take hoodie-top"
+  ],
+  [
+   "alo",
+   "airbrush better together bra - spearmint/white",
+   "alo-airbrush better together-sports bra"
+  ],
+  [
+   "alo",
+   "tennis club sweater knit dress - navy/ivory",
+   "alo-tennis club sweater knit dress-top"
+  ],
+  [
+   "alo",
+   "dreamscape tennis skirt - macadamia",
+   "alo-dreamscape tennis-skort"
+  ],
+  [
+   "alo",
+   "airlift winter warm radiant full-zip jacket - burgundy",
+   "alo-airlift winter warm radiant full zip jacket-top"
+  ],
+  [
+   "alo",
+   "match point short - macadamia",
+   "alo-match point-shorts"
+  ],
+  [
+   "alo",
+   "cropped alobreezy full-zip cover up - navy",
+   "alo-cropped alobreezy full zip cover up-top"
+  ],
+  [
+   "alo",
+   "airlift mesh divine long sleeve bra - black",
+   "alo-airlift mesh divine long sleeve-sports bra"
+  ],
+  [
+   "alo",
+   "airlift winter warm high-waist legging - steel grey",
+   "alo-airlift winter warm high waist-leggings"
+  ],
+  [
+   "alo",
+   "airlift line up bra - celestial blue",
+   "alo-airlift line up-sports bra"
+  ],
+  [
+   "alo",
+   "sheer glow bra - taupe",
+   "alo-sheer glow-sports bra"
+  ],
+  [
+   "alo",
+   "muse crew neck pullover - java brown heather",
+   "alo-muse crew neck pullover-top"
+  ],
+  [
+   "alo",
+   "airlift high-waist sleek legging - mushroom",
+   "alo-airlift high waist sleek-leggings"
+  ],
+  [
+   "alo",
+   "aspire tank - crystal clear blue/white",
+   "alo-aspire tank-top"
+  ],
+  [
+   "alo",
+   "opulent faux fur cropped jacket - winter frost",
+   "alo-opulent faux fur cropped jacket-top"
+  ],
+  [
+   "alo",
+   "alosoft center stage bra - winter ivy",
+   "alo-alosoft center stage-sports bra"
+  ],
+  [
+   "alo",
+   "alosoft high-waist 7/8 highlight legging - bold red",
+   "alo-alosoft high waist 7 8 highlight-leggings"
+  ],
+  [
+   "alo",
+   "7/8 high-waist airlift legging - sweet pink",
+   "alo-7 8 high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "airlift alignment bra - navy/white",
+   "alo-airlift alignment-sports bra"
+  ],
+  [
+   "alo",
+   "seamless two tone rib bra tank - dark ruby heather",
+   "alo-seamless two tone rib tank-sports bra"
+  ],
+  [
+   "alo",
+   "seamless two tone rib bra tank - black",
+   "alo-seamless two tone rib tank-sports bra"
+  ],
+  [
+   "alo",
+   "seamless high-waist two tone rib legging - dark ruby heather",
+   "alo-seamless high waist two tone rib-leggings"
+  ],
+  [
+   "alo",
+   "seamless two tone rib 1/2 zip cropped long sleeve - dark ruby heather",
+   "alo-seamless two tone rib 1 2 zip cropped long sleeve-top"
+  ],
+  [
+   "alo",
+   "seamless two tone rib 1/2 zip cropped long sleeve - black",
+   "alo-seamless two tone rib 1 2 zip cropped long sleeve-top"
+  ],
+  [
+   "alo",
+   "supernatural sweater dress - macadamia",
+   "alo-supernatural sweater dress-top"
+  ],
+  [
+   "alo",
+   "alo softsculpt tank - white",
+   "alo-alo softsculpt tank-top"
+  ],
+  [
+   "alo",
+   "origin full-zip track jacket - navy/black",
+   "alo-origin full zip track jacket-top"
+  ],
+  [
+   "alo",
+   "game time full zip jacket - black",
+   "alo-game time full zip jacket-top"
+  ],
+  [
+   "alo",
+   "alo softsculpt no nonsense bra tank - summer romance red",
+   "alo-alo softsculpt no nonsense tank-sports bra"
+  ],
+  [
+   "alo",
+   "mid-rise dreamlight straight pant - candlelight yellow",
+   "alo-mid rise dreamlight straight-pants"
+  ],
+  [
+   "alo",
+   "dreamscape cargo wide leg pant - black",
+   "alo-dreamscape cargo wide leg-pants"
+  ],
+  [
+   "alo",
+   "7/8 high-waist airlift legging - celestial blue",
+   "alo-7 8 high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "seamless modal ribbed delight bralette - summer romance red",
+   "alo-seamless modal ribbed delight-sports bra"
+  ],
+  [
+   "alo",
+   "alosoft level up full zip tank - white",
+   "alo-alosoft level up full zip tank-top"
+  ],
+  [
+   "alo",
+   "goddess ribbed first pick bra tank - azure blue/white",
+   "alo-goddess ribbed first pick tank-sports bra"
+  ],
+  [
+   "alo",
+   "night out cargo jacket - black",
+   "alo-night out cargo jacket-top"
+  ],
+  [
+   "alo",
+   "alo softsculpt tank - black",
+   "alo-alo softsculpt tank-top"
+  ],
+  [
+   "alo",
+   "mantra low-rise long skirt - dark ruby",
+   "alo-mantra low rise long-skort"
+  ],
+  [
+   "alo",
+   "mantra low-rise long skirt - black",
+   "alo-mantra low rise long-skort"
+  ],
+  [
+   "alo",
+   "mantra turtleneck long sleeve - dark ruby",
+   "alo-mantra turtleneck long sleeve-top"
+  ],
+  [
+   "alo",
+   "mantra turtleneck long sleeve - black",
+   "alo-mantra turtleneck long sleeve-top"
+  ],
+  [
+   "alo",
+   "cropped playmaker jacket - crystal clear blue",
+   "alo-cropped playmaker jacket-top"
+  ],
+  [
+   "alo",
+   "airbrush high-waist kick-back legging - black",
+   "alo-airbrush high waist kick back-leggings"
+  ],
+  [
+   "alo",
+   "first-class blazer - steel grey",
+   "alo-first class blazer-top"
+  ],
+  [
+   "alo",
+   "match point tennis skirt - pink marshmallow",
+   "alo-match point tennis-skort"
+  ],
+  [
+   "alo",
+   "tennis club sweater knit bra - white/spruce green",
+   "alo-tennis club sweater knit-sports bra"
+  ],
+  [
+   "alo",
+   "7/8 high-waist airlift legging - summer romance red",
+   "alo-7 8 high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "high-waist 7/8 run it back legging - black",
+   "alo-high waist 7 8 run it back-leggings"
+  ],
+  [
+   "alo",
+   "domain rib knit sweatpant - gravel",
+   "alo-domain rib knit-pants"
+  ],
+  [
+   "alo",
+   "ribbed sea coast long sleeve dress - sweet pink",
+   "alo-ribbed sea coast long sleeve dress-top"
+  ],
+  [
+   "alo",
+   "high-waist airlift legging - sweet pink",
+   "alo-high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "summer nights lightweight coat - ivory",
+   "alo-summer nights lightweight coat-other"
+  ],
+  [
+   "alo",
+   "cropped first-class blazer - black",
+   "alo-cropped first class blazer-top"
+  ],
+  [
+   "alo",
+   "airlift alignment bra - black/white",
+   "alo-airlift alignment-sports bra"
+  ],
+  [
+   "alo",
+   "goddess ribbed cropped racerback tank - black",
+   "alo-goddess ribbed cropped racerback tank-top"
+  ],
+  [
+   "alo",
+   "airlift link up bra - dark ruby",
+   "alo-airlift link up-sports bra"
+  ],
+  [
+   "alo",
+   "airlift link up bra - black",
+   "alo-airlift link up-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere winter loom bra - dark ruby",
+   "alo-cashmere winter loom-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere winter loom bra - black",
+   "alo-cashmere winter loom-sports bra"
+  ],
+  [
+   "alo",
+   "alo softsculpt elevation onesie - black",
+   "alo-alo softsculpt elevation onesie-bodysuit"
+  ],
+  [
+   "alo",
+   "alo softsculpt define short - dark ruby",
+   "alo-alo softsculpt define-shorts"
+  ],
+  [
+   "alo",
+   "alo softsculpt define short - espresso",
+   "alo-alo softsculpt define-shorts"
+  ],
+  [
+   "alo",
+   "alo softsculpt define short - navy",
+   "alo-alo softsculpt define-shorts"
+  ],
+  [
+   "alo",
+   "alo softsculpt define short - black",
+   "alo-alo softsculpt define-shorts"
+  ],
+  [
+   "alo",
+   "accolade short - dark ruby",
+   "alo-accolade-shorts"
+  ],
+  [
+   "alo",
+   "alo softsculpt define bootcut (regular) - black",
+   "alo-alo softsculpt define bootcut-leggings"
+  ],
+  [
+   "alo",
+   "alo softsculpt define bootcut (regular) - dark ruby",
+   "alo-alo softsculpt define bootcut-leggings"
+  ],
+  [
+   "alo",
+   "alo softsculpt define bootcut legging (long) - dark ruby",
+   "alo-alo softsculpt define bootcut-leggings"
+  ],
+  [
+   "alo",
+   "alo softsculpt define bootcut legging (long) - black",
+   "alo-alo softsculpt define bootcut-leggings"
+  ],
+  [
+   "alo",
+   "cashmere winter loom high-waist straight leg pant - dark ruby",
+   "alo-cashmere winter loom high waist straight leg-pants"
+  ],
+  [
+   "alo",
+   "cashmere winter loom high-waist straight leg pant - black",
+   "alo-cashmere winter loom high waist straight leg-pants"
+  ],
+  [
+   "alo",
+   "waffle weekend escape wide leg pant - dark ruby",
+   "alo-waffle weekend escape wide leg-pants"
+  ],
+  [
+   "alo",
+   "airlift high-waist 7/8 link up legging - dark ruby",
+   "alo-airlift high waist 7 8 link up-leggings"
+  ],
+  [
+   "alo",
+   "airlift high-waist 7/8 link up legging - black",
+   "alo-airlift high waist 7 8 link up-leggings"
+  ],
+  [
+   "alo",
+   "mantra wide leg sweatpant (regular) - dark ruby",
+   "alo-mantra wide leg-pants"
+  ],
+  [
+   "alo",
+   "alo softsculpt high-waist 7/8 legging - dark ruby",
+   "alo-alo softsculpt high waist 7 8-leggings"
+  ],
+  [
+   "alo",
+   "airlift high-waist 7/8 lotus legging - dark ruby",
+   "alo-airlift high waist 7 8 lotus-leggings"
+  ],
+  [
+   "alo",
+   "gold rush puffer - dark ruby",
+   "alo-gold rush puffer-other"
+  ],
+  [
+   "alo",
+   "wool cashmere new class cropped cardigan - dark ruby",
+   "alo-wool cashmere new class cropped cardigan-top"
+  ],
+  [
+   "alo",
+   "sway full zip hoodie - dark ruby",
+   "alo-sway full zip hoodie-top"
+  ],
+  [
+   "alo",
+   "waffle weekend escape mock neck long sleeve - dark ruby",
+   "alo-waffle weekend escape mock neck long sleeve-top"
+  ],
+  [
+   "alo",
+   "dreamlight full length cardigan - dark ruby",
+   "alo-dreamlight full length cardigan-other"
+  ],
+  [
+   "alo",
+   "dreamlight full length cardigan - ivory",
+   "alo-dreamlight full length cardigan-other"
+  ],
+  [
+   "alo",
+   "dreamlight full length cardigan - black",
+   "alo-dreamlight full length cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere winter loom cropped cardigan - dark ruby",
+   "alo-cashmere winter loom cropped cardigan-top"
+  ],
+  [
+   "alo",
+   "cashmere winter loom cropped cardigan - black",
+   "alo-cashmere winter loom cropped cardigan-top"
+  ],
+  [
+   "alo",
+   "mantra mock neck pullover - dark ruby",
+   "alo-mantra mock neck pullover-top"
+  ],
+  [
+   "alo",
+   "timeless tee - dark ruby",
+   "alo-timeless-top"
+  ],
+  [
+   "alo",
+   "airlift lotus bra - dark ruby",
+   "alo-airlift lotus-sports bra"
+  ],
+  [
+   "alo",
+   "alo softsculpt precision deep v tank - dark ruby",
+   "alo-alo softsculpt precision deep v tank-top"
+  ],
+  [
+   "alo",
+   "alo softsculpt precision deep v tank - black",
+   "alo-alo softsculpt precision deep v tank-top"
+  ],
+  [
+   "alo",
+   "pinstripe daylight mini skirt - navy/ivory",
+   "alo-pinstripe daylight mini-skort"
+  ],
+  [
+   "alo",
+   "high-waist dreamscape trouser (long) - macadamia",
+   "alo-high waist dreamscape-pants"
+  ],
+  [
+   "alo",
+   "silk blend radiance dress - black",
+   "alo-silk blend radiance dress-other"
+  ],
+  [
+   "alo",
+   "altitude high-waist wide leg pant (long) - midnight green",
+   "alo-altitude high waist wide leg-pants"
+  ],
+  [
+   "alo",
+   "altitude high-waist wide leg pant (long) - black",
+   "alo-altitude high waist wide leg-pants"
+  ],
+  [
+   "alo",
+   "altitude high-waist wide leg pant (regular) - midnight green",
+   "alo-altitude high waist wide leg-pants"
+  ],
+  [
+   "alo",
+   "altitude high-waist wide leg pant (regular) - black",
+   "alo-altitude high waist wide leg-pants"
+  ],
+  [
+   "alo",
+   "altitude full-zip jacket - midnight green",
+   "alo-altitude full zip jacket-top"
+  ],
+  [
+   "alo",
+   "altitude full-zip jacket - ivory",
+   "alo-altitude full zip jacket-top"
+  ],
+  [
+   "alo",
+   "altitude full-zip jacket - black",
+   "alo-altitude full zip jacket-top"
+  ],
+  [
+   "alo",
+   "alosoft break point tennis dress - white",
+   "alo-alosoft break point tennis dress-other"
+  ],
+  [
+   "alo",
+   "linen blend riviera vest - sandy beige",
+   "alo-linen blend riviera vest-top"
+  ],
+  [
+   "alo",
+   "scholar knit cropped full zip jacket - athletic heather grey",
+   "alo-scholar knit cropped full zip jacket-top"
+  ],
+  [
+   "alo",
+   "high-waist zip it flare legging - black",
+   "alo-high waist zip it flare-flares"
+  ],
+  [
+   "alo",
+   "clubhouse jacket - white",
+   "alo-clubhouse jacket-top"
+  ],
+  [
+   "alo",
+   "clubhouse jacket - navy",
+   "alo-clubhouse jacket-top"
+  ],
+  [
+   "alo",
+   "timeless tank - black",
+   "alo-timeless tank-top"
+  ],
+  [
+   "alo",
+   "ready to glow body care duo",
+   "alo-ready to glow body care duo-other"
+  ],
+  [
+   "alo",
+   "sway game day rugby coverup - navy/ivory",
+   "alo-sway game day rugby coverup-other"
+  ],
+  [
+   "alo",
+   "polar star ski suit - ivory",
+   "alo-polar star ski suit-other"
+  ],
+  [
+   "alo",
+   "polar star ski suit - black",
+   "alo-polar star ski suit-other"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time long sleeve - black",
+   "alo-airlift winter warm ski time long sleeve-top"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time long sleeve - ivory",
+   "alo-airlift winter warm ski time long sleeve-top"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time bib - black",
+   "alo-airlift winter warm ski time bib-other"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time bib - ivory",
+   "alo-airlift winter warm ski time bib-other"
+  ],
+  [
+   "alo",
+   "wool twill midnight soiree corset top - charcoal grey/black",
+   "alo-wool twill midnight soiree corset-top"
+  ],
+  [
+   "alo",
+   "wool twill midnight soiree corset top - mahogany brown",
+   "alo-wool twill midnight soiree corset-top"
+  ],
+  [
+   "alo",
+   "wool twill midnight soiree corset top - oat",
+   "alo-wool twill midnight soiree corset-top"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted bralette - dark ruby",
+   "alo-silk luminous enchanted-sports bra"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted bralette - black",
+   "alo-silk luminous enchanted-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in bra - black",
+   "alo-cashmere cable knit snowed-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in bra - frosted pink",
+   "alo-cashmere cable knit snowed-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in bra - ivory",
+   "alo-cashmere cable knit snowed-sports bra"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe onesie - oat heather multi",
+   "alo-cashmere fair isle alpine babe onesie-bodysuit"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe onesie - ivory multi",
+   "alo-cashmere fair isle alpine babe onesie-bodysuit"
+  ],
+  [
+   "alo",
+   "faux fur snow angel ski suit - frosted pink",
+   "alo-faux fur snow angel ski suit-other"
+  ],
+  [
+   "alo",
+   "faux fur snow angel ski suit - ivory",
+   "alo-faux fur snow angel ski suit-other"
+  ],
+  [
+   "alo",
+   "faux fur snow angel ski suit - black",
+   "alo-faux fur snow angel ski suit-other"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted mini dress - dark ruby",
+   "alo-silk luminous enchanted mini dress-other"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted mini dress - espresso",
+   "alo-silk luminous enchanted mini dress-other"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted mini dress - black",
+   "alo-silk luminous enchanted mini dress-other"
+  ],
+  [
+   "alo",
+   "mesh lace aurora bodysuit - frosted pink",
+   "alo-mesh lace aurora-bodysuit"
+  ],
+  [
+   "alo",
+   "mesh lace aurora bodysuit - dark ruby",
+   "alo-mesh lace aurora-bodysuit"
+  ],
+  [
+   "alo",
+   "mesh lace aurora bodysuit - black",
+   "alo-mesh lace aurora-bodysuit"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time bib - frosted pink",
+   "alo-airlift winter warm ski time bib-other"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time bib - dark ruby",
+   "alo-airlift winter warm ski time bib-other"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe short - oat heather multi",
+   "alo-cashmere fair isle alpine babe-shorts"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe short - ivory multi",
+   "alo-cashmere fair isle alpine babe-shorts"
+  ],
+  [
+   "alo",
+   "wool twill high country skirt - mahogany brown",
+   "alo-wool twill high country-skort"
+  ],
+  [
+   "alo",
+   "wool twill high country skirt - oat",
+   "alo-wool twill high country-skort"
+  ],
+  [
+   "alo",
+   "wool twill high country skirt - charcoal grey",
+   "alo-wool twill high country-skort"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted short - dark ruby",
+   "alo-silk luminous enchanted-shorts"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted short - espresso",
+   "alo-silk luminous enchanted-shorts"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted short - black",
+   "alo-silk luminous enchanted-shorts"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in short - frosted pink",
+   "alo-cashmere cable knit snowed-shorts"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in short - ivory",
+   "alo-cashmere cable knit snowed-shorts"
+  ],
+  [
+   "alo",
+   "wool twill low-rise midnight soiree trouser - charcoal grey/black",
+   "alo-wool twill low rise midnight soiree-pants"
+  ],
+  [
+   "alo",
+   "wool twill low-rise midnight soiree trouser - mahogany brown",
+   "alo-wool twill low rise midnight soiree-pants"
+  ],
+  [
+   "alo",
+   "wool twill low-rise midnight soiree trouser - oat",
+   "alo-wool twill low rise midnight soiree-pants"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted pant - dark ruby",
+   "alo-silk luminous enchanted-pants"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted pant - espresso",
+   "alo-silk luminous enchanted-pants"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted pant - black",
+   "alo-silk luminous enchanted-pants"
+  ],
+  [
+   "alo",
+   "cashmere high-waist cable knit snowed in pant - black",
+   "alo-cashmere high waist cable knit snowed-pants"
+  ],
+  [
+   "alo",
+   "mesh lace high-waist aurora legging - frosted pink",
+   "alo-mesh lace high waist aurora-leggings"
+  ],
+  [
+   "alo",
+   "mesh lace high-waist aurora legging - dark ruby",
+   "alo-mesh lace high waist aurora-leggings"
+  ],
+  [
+   "alo",
+   "mesh lace high-waist aurora legging - black",
+   "alo-mesh lace high waist aurora-leggings"
+  ],
+  [
+   "alo",
+   "cashmere high-waist snow kiss wide leg pant - oat heather",
+   "alo-cashmere high waist snow kiss wide leg-pants"
+  ],
+  [
+   "alo",
+   "cashmere high-waist snow kiss wide leg pant - toasted caramel heather",
+   "alo-cashmere high waist snow kiss wide leg-pants"
+  ],
+  [
+   "alo",
+   "cashmere high-waist snow kiss wide leg pant - dark heather grey",
+   "alo-cashmere high waist snow kiss wide leg-pants"
+  ],
+  [
+   "alo",
+   "wool twill high country puffer jacket - mahogany brown",
+   "alo-wool twill high country puffer jacket-top"
+  ],
+  [
+   "alo",
+   "wool twill high country puffer jacket - oat",
+   "alo-wool twill high country puffer jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in puffer jacket - ivory",
+   "alo-cashmere cable knit snowed in puffer jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in puffer jacket - black",
+   "alo-cashmere cable knit snowed in puffer jacket-top"
+  ],
+  [
+   "alo",
+   "wool prestige long coat - oat heather",
+   "alo-wool prestige long coat-other"
+  ],
+  [
+   "alo",
+   "wool prestige long coat - toasted caramel",
+   "alo-wool prestige long coat-other"
+  ],
+  [
+   "alo",
+   "wool prestige long coat - black",
+   "alo-wool prestige long coat-other"
+  ],
+  [
+   "alo",
+   "majestic faux fur jacket - multi fox",
+   "alo-majestic faux fur jacket-top"
+  ],
+  [
+   "alo",
+   "majestic faux fur jacket - frosted pink",
+   "alo-majestic faux fur jacket-top"
+  ],
+  [
+   "alo",
+   "wool sculptural blazer dress - oat heather",
+   "alo-wool sculptural blazer dress-other"
+  ],
+  [
+   "alo",
+   "wool sculptural blazer dress - dark espresso heather",
+   "alo-wool sculptural blazer dress-other"
+  ],
+  [
+   "alo",
+   "wool sculptural blazer dress - black",
+   "alo-wool sculptural blazer dress-other"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss full zip hoodie - oat heather",
+   "alo-cashmere snow kiss full zip hoodie-top"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss full zip hoodie - toasted caramel heather",
+   "alo-cashmere snow kiss full zip hoodie-top"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss full zip hoodie - dark heather grey",
+   "alo-cashmere snow kiss full zip hoodie-top"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time long sleeve - frosted pink",
+   "alo-airlift winter warm ski time long sleeve-top"
+  ],
+  [
+   "alo",
+   "airlift winter warm ski time long sleeve - dark ruby",
+   "alo-airlift winter warm ski time long sleeve-top"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss long cardigan - oat heather",
+   "alo-cashmere snow kiss long cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss long cardigan - espresso heather",
+   "alo-cashmere snow kiss long cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss long cardigan - dark heather grey",
+   "alo-cashmere snow kiss long cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe sweater - oat heather multi",
+   "alo-cashmere fair isle alpine babe sweater-top"
+  ],
+  [
+   "alo",
+   "cashmere fair isle alpine babe sweater - ivory multi",
+   "alo-cashmere fair isle alpine babe sweater-top"
+  ],
+  [
+   "alo",
+   "wool twill high-country shacket - mahogany brown",
+   "alo-wool twill high country shacket-other"
+  ],
+  [
+   "alo",
+   "wool twill high-country shacket - oat",
+   "alo-wool twill high country shacket-other"
+  ],
+  [
+   "alo",
+   "wool twill high-country shacket - charcoal grey",
+   "alo-wool twill high country shacket-other"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in cardigan - frosted pink",
+   "alo-cashmere cable knit snowed in cardigan-other"
+  ],
+  [
+   "alo",
+   "mesh lace aurora full zip jacket - frosted pink",
+   "alo-mesh lace aurora full zip jacket-top"
+  ],
+  [
+   "alo",
+   "mesh lace aurora full zip jacket - dark ruby",
+   "alo-mesh lace aurora full zip jacket-top"
+  ],
+  [
+   "alo",
+   "mesh lace aurora full zip jacket - black",
+   "alo-mesh lace aurora full zip jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in jacket - ivory",
+   "alo-cashmere cable knit snowed in jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere cable knit snowed in jacket - black",
+   "alo-cashmere cable knit snowed in jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss cardigan - dark ruby",
+   "alo-cashmere snow kiss cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss cardigan - espresso heather",
+   "alo-cashmere snow kiss cardigan-other"
+  ],
+  [
+   "alo",
+   "cashmere snow kiss cardigan - black",
+   "alo-cashmere snow kiss cardigan-other"
+  ],
+  [
+   "alo",
+   "majestic faux fur bomber jacket - toasted caramel multi",
+   "alo-majestic faux fur bomber jacket-top"
+  ],
+  [
+   "alo",
+   "silk luminous enchanted bralette - espresso",
+   "alo-silk luminous enchanted-sports bra"
+  ],
+  [
+   "alo",
+   "take it easy long sleeve henley pullover - black",
+   "alo-take it easy long sleeve henley pullover-top"
+  ],
+  [
+   "alo",
+   "airbrush streamlined dress - bright red/white",
+   "alo-airbrush streamlined dress-other"
+  ],
+  [
+   "alo",
+   "pinstripe straight leg sweatpant - black pinstripe",
+   "alo-pinstripe straight leg-pants"
+  ],
+  [
+   "alo",
+   "cotton real deal button up long sleeve - candy heart pink",
+   "alo-cotton real deal button up long sleeve-top"
+  ],
+  [
+   "alo",
+   "airbrush high-waist heart throb legging - candy heart pink/white",
+   "alo-airbrush high waist heart throb-leggings"
+  ],
+  [
+   "alo",
+   "mid-rise scout cargo pant - black",
+   "alo-mid rise scout cargo-pants"
+  ],
+  [
+   "alo",
+   "airlift winter warm high-waist legging - anthracite",
+   "alo-airlift winter warm high waist-leggings"
+  ],
+  [
+   "alo",
+   "airlift high-waist haven legging - black/white",
+   "alo-airlift high waist haven-leggings"
+  ],
+  [
+   "alo",
+   "high-waist socialite short - candlelight yellow",
+   "alo-high waist socialite-shorts"
+  ],
+  [
+   "alo",
+   "high-waist socialite short - winter frost",
+   "alo-high waist socialite-shorts"
+  ],
+  [
+   "alo",
+   "airbrush better together bra - bluestone/white",
+   "alo-airbrush better together-sports bra"
+  ],
+  [
+   "alo",
+   "alo softsculpt precision bra - green olive",
+   "alo-alo softsculpt precision-sports bra"
+  ],
+  [
+   "alo",
+   "ribbed en pointe tank - burgundy",
+   "alo-ribbed en pointe tank-top"
+  ],
+  [
+   "alo",
+   "seamless ribbed favorite full length bra tank - pink wild rose",
+   "alo-seamless ribbed favorite full length tank-sports bra"
+  ],
+  [
+   "alo",
+   "airbrush heart throb bra - pink wild rose/white",
+   "alo-airbrush heart throb-sports bra"
+  ],
+  [
+   "alo",
+   "wild thing bra - pink wild rose",
+   "alo-wild thing-sports bra"
+  ],
+  [
+   "alo",
+   "airlift intrigue bra - pink wild rose",
+   "alo-airlift intrigue-sports bra"
+  ],
+  [
+   "alo",
+   "airbrush streamlined bra tank - pink wild rose/white",
+   "alo-airbrush streamlined tank-sports bra"
+  ],
+  [
+   "alo",
+   "splendor bra - lunar grey/white",
+   "alo-splendor-sports bra"
+  ],
+  [
+   "alo",
+   "tennis club sweater knit dress - pink wild rose/white",
+   "alo-tennis club sweater knit dress-top"
+  ],
+  [
+   "alo",
+   "track star mini skirt - burgundy",
+   "alo-track star mini-skort"
+  ],
+  [
+   "alo",
+   "4\" airbrush high-waist race pace short - pink wild rose/white",
+   "alo-airbrush high waist race pace-shorts"
+  ],
+  [
+   "alo",
+   "4\" airbrush high-waist race pace short - black/white",
+   "alo-airbrush high waist race pace-shorts"
+  ],
+  [
+   "alo",
+   "3\" alo softsculpt high-waist precision short - bluestone",
+   "alo-alo softsculpt high waist precision-shorts"
+  ],
+  [
+   "alo",
+   "airbrush high-waist 7/8 better together legging - bluestone/white",
+   "alo-airbrush high waist 7 8 better together-leggings"
+  ],
+  [
+   "alo",
+   "high-waist main character wide leg trouser - light cocoa",
+   "alo-high waist main character wide leg-pants"
+  ],
+  [
+   "alo",
+   "high-waist main character wide leg trouser - black",
+   "alo-high waist main character wide leg-pants"
+  ],
+  [
+   "alo",
+   "airbrush high-waist race pace capri - black/white",
+   "alo-airbrush high waist race pace capri-leggings"
+  ],
+  [
+   "alo",
+   "airlift high-waist suit up legging - bluestone/white",
+   "alo-airlift high waist suit up-leggings"
+  ],
+  [
+   "alo",
+   "airbrush high-waist heart throb legging - green olive/black",
+   "alo-airbrush high waist heart throb-leggings"
+  ],
+  [
+   "alo",
+   "micro corduroy on duty jacket - black",
+   "alo-micro corduroy on duty jacket-top"
+  ],
+  [
+   "alo",
+   "ribbed sweater knit highline cropped tank - black/white",
+   "alo-ribbed sweater knit highline cropped tank-top"
+  ],
+  [
+   "alo",
+   "goddess ribbed go-to tank - green olive",
+   "alo-goddess ribbed go to tank-top"
+  ],
+  [
+   "alo",
+   "goddess ribbed go-to tank - bone",
+   "alo-goddess ribbed go to tank-top"
+  ],
+  [
+   "alo",
+   "airbrush race pace short sleeve - black/white",
+   "alo-airbrush race pace short sleeve-top"
+  ],
+  [
+   "alo",
+   "alosoft serve it up bra - seashell blue",
+   "alo-alosoft serve it up-sports bra"
+  ],
+  [
+   "alo",
+   "alo softsculpt halter tennis dress - candy red/white",
+   "alo-alo softsculpt halter tennis dress-other"
+  ],
+  [
+   "alo",
+   "supernatural sweater dress - black",
+   "alo-supernatural sweater dress-top"
+  ],
+  [
+   "alo",
+   "dreamscape tennis skirt - black",
+   "alo-dreamscape tennis-skort"
+  ],
+  [
+   "alo",
+   "tennis club sweater knit hot short - navy/ivory",
+   "alo-tennis club sweater knit hot-shorts"
+  ],
+  [
+   "alo",
+   "3\" alo softsculpt high-waist precision short - candy red",
+   "alo-alo softsculpt high waist precision-shorts"
+  ],
+  [
+   "alo",
+   "sport star short - candy red",
+   "alo-sport star-shorts"
+  ],
+  [
+   "alo",
+   "alumni tennis skirt - white",
+   "alo-alumni tennis-skort"
+  ],
+  [
+   "alo",
+   "high-waist airlift legging - seashell blue",
+   "alo-high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "high-waist airlift legging - macadamia",
+   "alo-high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "high-waist airbrush capri - spearmint",
+   "alo-high waist airbrush capri-leggings"
+  ],
+  [
+   "alo",
+   "sheer game time wide leg jogger - white",
+   "alo-sheer game time wide leg-pants"
+  ],
+  [
+   "alo",
+   "airlift mesh high-waist darling stirrup legging - navy",
+   "alo-airlift mesh high waist darling stirrup-leggings"
+  ],
+  [
+   "alo",
+   "sweet escape zip up hoodie - taupe",
+   "alo-sweet escape zip up hoodie-top"
+  ],
+  [
+   "alo",
+   "supernatural sweater henley tank - black",
+   "alo-supernatural sweater henley tank-top"
+  ],
+  [
+   "alo",
+   "cropped sport star tank - black",
+   "alo-cropped sport star tank-top"
+  ],
+  [
+   "alo",
+   "sheer glow tank - seashell blue",
+   "alo-sheer glow tank-top"
+  ],
+  [
+   "alo",
+   "alo softsculpt tank - candy red",
+   "alo-alo softsculpt tank-top"
+  ],
+  [
+   "alo",
+   "washed alosoft highlight bra - grey sky wash",
+   "alo-washed alosoft highlight-sports bra"
+  ],
+  [
+   "alo",
+   "airlift mesh cherish bra - smoky quartz",
+   "alo-airlift mesh cherish-sports bra"
+  ],
+  [
+   "alo",
+   "motivate track short - white/black",
+   "alo-motivate track-shorts"
+  ],
+  [
+   "alo",
+   "motivate track short - black/white",
+   "alo-motivate track-shorts"
+  ],
+  [
+   "alo",
+   "high-waist airlift legging - crystal clear blue",
+   "alo-high waist airlift-leggings"
+  ],
+  [
+   "alo",
+   "washed alosoft high-waist sunray legging - cool grey wash",
+   "alo-washed alosoft high waist sunray-leggings"
+  ],
+  [
+   "alo",
+   "all day tank - spruce green",
+   "alo-all day tank-top"
+  ],
+  [
+   "alo",
+   "alosoft ribbed revelation tank - steel grey",
+   "alo-alosoft ribbed revelation tank-top"
+  ],
+  [
+   "alo",
+   "snuggle up sweater high-waist wide leg pant - steel grey",
+   "alo-snuggle up sweater high waist wide leg-pants"
+  ],
+  [
+   "alo",
+   "ribbed mesmerize bra tank - bold red",
+   "alo-ribbed mesmerize tank-sports bra"
+  ],
+  [
+   "alo",
+   "cropped afterglow pullover - steel grey",
+   "alo-cropped afterglow pullover-top"
+  ],
+  [
+   "alo",
+   "darling sweater puffer - ivory",
+   "alo-darling sweater puffer-top"
+  ],
+  [
+   "alo",
+   "airmesh venus bralette - bold red",
+   "alo-airmesh venus-sports bra"
+  ],
+  [
+   "alo",
+   "airlift winter warm high-waist legging - winter ivy",
+   "alo-airlift winter warm high waist-leggings"
+  ],
+  [
+   "alo",
+   "airlift intrigue bra - winter ivy",
+   "alo-airlift intrigue-sports bra"
+  ],
+  [
+   "alo",
+   "airbrush real bra tank - ballet pink",
+   "alo-airbrush real tank-sports bra"
+  ],
+  [
+   "alo",
+   "airlift mesh high-waist 7/8 tempo legging - black",
+   "alo-airlift mesh high waist 7 8 tempo-leggings"
+  ],
+  [
+   "alo",
+   "tennis club sweater knit cardigan - athletic heather grey/white",
+   "alo-tennis club sweater knit cardigan-top"
+  ],
+  [
+   "alo",
+   "seamless delight high neck bra - seashell blue",
+   "alo-seamless delight high neck-sports bra"
+  ],
+  [
+   "alo",
+   "5\" airlift energy short - seashell blue",
+   "alo-airlift energy-shorts"
+  ],
+  [
+   "alo",
+   "cropped cozy day henley pullover - navy",
+   "alo-cropped cozy day henley pullover-top"
+  ],
+  [
+   "alo",
+   "plaid alpine meadow mini skirt - black plaid",
+   "alo-plaid alpine meadow mini-skort"
+  ],
+  [
+   "alo",
+   "7 days of wellness advent calendar",
+   "alo-7 days of wellness advent calendar-other"
+  ],
+  [
+   "alo",
+   "24 days of wellness advent calendar",
+   "alo-24 days of wellness advent calendar-other"
+  ],
+  [
+   "alo",
+   "restful radiance set",
+   "alo-restful radiance set-other"
+  ],
+  [
+   "alo",
+   "prep & refresh set",
+   "alo-prep refresh set-other"
+  ],
+  [
+   "alo",
+   "daily glow set",
+   "alo-daily glow set-other"
+  ],
+  [
+   "alo",
+   "alosoft daydream bra - midnight green",
+   "alo-alosoft daydream-sports bra"
+  ],
+  [
+   "alo",
+   "alosoft daydream bra - black",
+   "alo-alosoft daydream-sports bra"
+  ],
+  [
+   "alo",
+   "match point short - midnight green",
+   "alo-match point-shorts"
+  ],
+  [
+   "alo",
+   "airlift high-waist line up short - midnight green",
+   "alo-airlift high waist line up-shorts"
+  ],
+  [
+   "alo",
+   "5\" airlift energy short - midnight green",
+   "alo-airlift energy-shorts"
+  ],
+  [
+   "alo",
+   "suit up trouser (long) - midnight green",
+   "alo-suit up-pants"
+  ],
+  [
+   "alo",
+   "suit up trouser (regular) - midnight green",
+   "alo-suit up-pants"
+  ],
+  [
+   "alo",
+   "suit up trouser (short) - midnight green",
+   "alo-suit up-shorts"
+  ],
+  [
+   "alo",
+   "polar fleece mid-rise retreat jogger pant - midnight green",
+   "alo-polar fleece mid rise retreat-pants"
+  ],
+  [
+   "alo",
+   "polar fleece mid-rise retreat jogger pant - black",
+   "alo-polar fleece mid rise retreat-pants"
+  ],
+  [
+   "alo",
+   "alo softsculpt define legging - midnight green",
+   "alo-alo softsculpt define-leggings"
+  ],
+  [
+   "alo",
+   "cashmere wool low-rise harmony trouser (long) - midnight green",
+   "alo-cashmere wool low rise harmony-pants"
+  ],
+  [
+   "alo",
+   "mini cable high-waist sweater legging - midnight green",
+   "alo-mini cable high waist sweater-leggings"
+  ],
+  [
+   "alo",
+   "mini cable high-waist sweater legging - black",
+   "alo-mini cable high waist sweater-leggings"
+  ],
+  [
+   "alo",
+   "alosoft low-rise daydream bootcut legging - midnight green",
+   "alo-alosoft low rise daydream bootcut-leggings"
+  ],
+  [
+   "alo",
+   "alosoft low-rise daydream bootcut legging - black",
+   "alo-alosoft low rise daydream bootcut-leggings"
+  ],
+  [
+   "alo",
+   "ribbed mid-rise reset pant - ivory",
+   "alo-ribbed mid rise reset-pants"
+  ],
+  [
+   "alo",
+   "cashmere wool low-rise harmony trouser (regular) - midnight green",
+   "alo-cashmere wool low rise harmony-pants"
+  ],
+  [
+   "alo",
+   "alo softsculpt high-waist 7/8 legging - midnight green",
+   "alo-alo softsculpt high waist 7 8-leggings"
+  ],
+  [
+   "alo",
+   "serenity wide leg sweatpant - midnight green",
+   "alo-serenity wide leg-pants"
+  ],
+  [
+   "alo",
+   "cable knit winter bliss pant - white heather",
+   "alo-cable knit winter bliss-pants"
+  ],
+  [
+   "alo",
+   "airlift winter warm high-waist legging - midnight green",
+   "alo-airlift winter warm high waist-leggings"
+  ],
+  [
+   "alo",
+   "airlift high-waist 7/8 line up legging - midnight green",
+   "alo-airlift high waist 7 8 line up-leggings"
+  ],
+  [
+   "alo",
+   "alosoft high-waist 7/8 highlight legging - midnight green",
+   "alo-alosoft high waist 7 8 highlight-leggings"
+  ],
+  [
+   "alo",
+   "sherpa hideaway jacket - ivory",
+   "alo-sherpa hideaway jacket-top"
+  ],
+  [
+   "alo",
+   "airlift winter warm radiant full-zip jacket - midnight green",
+   "alo-airlift winter warm radiant full zip jacket-top"
+  ],
+  [
+   "alo",
+   "gold rush puffer - midnight green",
+   "alo-gold rush puffer-other"
+  ],
+  [
+   "alo",
+   "alo softsculpt precision 1/4 zip long sleeve - midnight green",
+   "alo-alo softsculpt precision 1 4 zip long sleeve-top"
+  ],
+  [
+   "alo",
+   "cropped serenity coverup - midnight green",
+   "alo-cropped serenity coverup-top"
+  ],
+  [
+   "alo",
+   "hazy mock neck pullover - midnight green",
+   "alo-hazy mock neck pullover-top"
+  ],
+  [
+   "alo",
+   "cable knit winter bliss hoodie - white heather",
+   "alo-cable knit winter bliss hoodie-top"
+  ],
+  [
+   "alo",
+   "alosoft 1/2 zip rapid pullover - midnight green",
+   "alo-alosoft 1 2 zip rapid pullover-top"
+  ],
+  [
+   "alo",
+   "alosoft crop finesse long sleeve - midnight green",
+   "alo-alosoft crop finesse long sleeve-top"
+  ],
+  [
+   "alo",
+   "ribbed cropped whisper cardigan - midnight green",
+   "alo-ribbed cropped whisper cardigan-top"
+  ],
+  [
+   "alo",
+   "polar fleece cropped retreat full zip jacket - midnight green",
+   "alo-polar fleece cropped retreat full zip jacket-top"
+  ],
+  [
+   "alo",
+   "polar fleece cropped retreat full zip jacket - black",
+   "alo-polar fleece cropped retreat full zip jacket-top"
+  ],
+  [
+   "alo",
+   "cashmere wool harmony cardigan - midnight green",
+   "alo-cashmere wool harmony cardigan-other"
+  ],
+  [
+   "alo",
+   "mini cable sweater cardigan - midnight green",
+   "alo-mini cable sweater cardigan-top"
+  ],
+  [
+   "alo",
+   "mini cable sweater tank - midnight green",
+   "alo-mini cable sweater tank-top"
+  ],
+  [
+   "alo",
+   "polar fleece ear warmer - midnight green",
+   "alo-polar fleece ear warmer-other"
+  ],
+  [
+   "alo",
+   "alo softsculpt precision bra - midnight green",
+   "alo-alo softsculpt precision-sports bra"
+  ],
+  [
+   "alo",
+   "alosoft center stage bra - midnight green",
+   "alo-alosoft center stage-sports bra"
+  ],
+  [
+   "alo",
+   "seamless modal ribbed delight bralette - midnight green",
+   "alo-seamless modal ribbed delight-sports bra"
+  ],
+  [
+   "alo",
+   "airlift line up bra - midnight green",
+   "alo-airlift line up-sports bra"
+  ],
+  [
+   "alo",
+   "airlift intrigue bra - midnight green",
+   "alo-airlift intrigue-sports bra"
+  ],
+  [
+   "alo",
+   "7/8 high-waist airlift legging - midnight green",
+   "alo-7 8 high waist airlift-leggings"
+  ],
+  [
+   "bellerive",
+   "l'ensemble taille haute - bourgogne",
+   "bellerive-l ensemble taille haute-other"
+  ],
+  [
+   "bellerive",
+   "l'ensemble taille haute - bleu nuit",
+   "bellerive-l ensemble taille haute-other"
+  ],
+  [
+   "bellerive",
+   "string invisible (pack de 3)",
+   "bellerive-string invisible-other"
+  ],
+  [
+   "bellerive",
+   "short taille-haute - bourgogne",
+   "bellerive-taille haute-shorts"
+  ],
+  [
+   "bellerive",
+   "short taille-haute - bleu nuit",
+   "bellerive-taille haute-shorts"
+  ],
+  [
+   "bellerive",
+   "legging taille-haute - bourgogne",
+   "bellerive-taille haute-leggings"
+  ],
+  [
+   "bellerive",
+   "legging taille-haute - bleu nuit",
+   "bellerive-taille haute-leggings"
+  ],
+  [
+   "bellerive",
+   "carte cadeau 200€",
+   "bellerive-carte cadeau 200-other"
+  ],
+  [
+   "bellerive",
+   "carte cadeau 120€",
+   "bellerive-carte cadeau 120-other"
+  ],
+  [
+   "bellerive",
+   "carte cadeau 90€",
+   "bellerive-carte cadeau 90-other"
+  ],
+  [
+   "bellerive",
+   "carte cadeau 30€",
+   "bellerive-carte cadeau 30-other"
+  ],
+  [
+   "solbrace",
+   "fleece-lined no front seam leggings 28\"",
+   "solbrace-fleece lined no front seam-leggings"
+  ],
+  [
+   "solbrace",
+   "fleece-lined no front seam leggings with pockets 25\"",
+   "solbrace-fleece lined no front seam pockets-leggings"
+  ],
+  [
+   "solbrace",
+   "fleece-lined no front seam leggings 25\"",
+   "solbrace-fleece lined no front seam-leggings"
+  ],
+  [
+   "solbrace",
+   "brushed twill relaxed barrel pants",
+   "solbrace-brushed twill relaxed barrel-pants"
+  ],
+  [
+   "solbrace",
+   "merino wool blend mock neck long sleeve top",
+   "solbrace-merino wool blend mock neck long sleeve-top"
+  ],
+  [
+   "solbrace",
+   "cotton rib crew neck long sleeve slim fit top",
+   "solbrace-cotton rib crew neck long sleeve slim fit-top"
+  ],
+  [
+   "solbrace",
+   "merino wool blend mock neck top",
+   "solbrace-merino wool blend mock neck-top"
+  ],
+  [
+   "solbrace",
+   "cotton rib crew neck long sleeve cardigan ﻿",
+   "solbrace-cotton rib crew neck long sleeve cardigan-top"
+  ],
+  [
+   "solbrace",
+   "cotton rib henley long sleeve top",
+   "solbrace-cotton rib henley long sleeve-top"
+  ],
+  [
+   "solbrace",
+   "no front seam hidden scrunch butt leggings 28\"",
+   "solbrace-no front seam hidden scrunch butt-leggings"
+  ],
+  [
+   "luveon",
+   "set de noël",
+   "luveon-set de noël-other"
+  ],
+  [
+   "aeon",
+   "empower sweater",
+   "aeon-empower sweater-top"
+  ],
+  [
+   "aeon",
+   "motion base high waist scrunch leggings",
+   "aeon-motion base high waist scrunch-leggings"
+  ],
+  [
+   "aeon",
+   "flexmotion wide leg leggings",
+   "aeon-flexmotion wide leg-leggings"
+  ],
+  [
+   "aeon",
+   "flexmotion halter neck top",
+   "aeon-flexmotion halter neck-top"
+  ],
+  [
+   "aeon",
+   "motion high waist scrunch leggings",
+   "aeon-motion high waist scrunch-leggings"
+  ],
+  [
+   "aeon",
+   "motion base high waist scrunch leggings",
+   "aeon-motion base high waist scrunch-leggings"
+  ],
+  [
+   "adanola",
+   "modal soft lounge trousers - coffee bean",
+   "adanola-modal soft lounge-pants"
+  ],
+  [
+   "adanola",
+   "seamless zip up top - mulberry red",
+   "adanola-seamless zip up-top"
+  ],
+  [
+   "adanola",
+   "seamless zip up top - coffee bean",
+   "adanola-seamless zip up-top"
+  ],
+  [
+   "adanola",
+   "seamless open racer back tank top - white",
+   "adanola-seamless open racer back tank-top"
+  ],
+  [
+   "adanola",
+   "seamless open racer back tank top - coffee bean",
+   "adanola-seamless open racer back tank-top"
+  ],
+  [
+   "adanola",
+   "seamless racer back loop bra - mulberry red",
+   "adanola-seamless racer back loop-sports bra"
+  ],
+  [
+   "adanola",
+   "seamless racer back loop bra - coffee bean",
+   "adanola-seamless racer back loop-sports bra"
+  ],
+  [
+   "adanola",
+   "seamless leggings - mulberry red",
+   "adanola-seamless-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate capri leggings - dark cherry",
+   "adanola-ultimate capri-leggings"
+  ],
+  [
+   "adanola",
+   "drop shoulder long sleeve slub t-shirt - soft pink",
+   "adanola-drop shoulder long sleeve slub-top"
+  ],
+  [
+   "adanola",
+   "as short sleeve oversized t-shirt - grey melange",
+   "adanola-as short sleeve oversized-top"
+  ],
+  [
+   "adanola",
+   "ada short sleeve oversized t-shirt - black",
+   "adanola-ada short sleeve oversized-top"
+  ],
+  [
+   "adanola",
+   "ada oversized hoodie - midnight blue",
+   "adanola-ada oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "ada short sleeve oversized t-shirt - white",
+   "adanola-ada short sleeve oversized-top"
+  ],
+  [
+   "adanola",
+   "ultimate halter cross back top - white",
+   "adanola-ultimate halter cross back-top"
+  ],
+  [
+   "adanola",
+   "ultimate halter cross back top - black",
+   "adanola-ultimate halter cross back-top"
+  ],
+  [
+   "adanola",
+   "ultimate double layer leggings - damson/white",
+   "adanola-ultimate double layer-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate halter double layer bra - damson/white",
+   "adanola-ultimate halter double layer-sports bra"
+  ],
+  [
+   "adanola",
+   "relaxed zip through hoodie - soft pink",
+   "adanola-relaxed zip through hoodie-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft leggings - steel grey",
+   "adanola-ultimate soft-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate soft racer back sports bra - midnight blue",
+   "adanola-ultimate soft racer back-sports bra"
+  ],
+  [
+   "adanola",
+   "ultimate soft racer back sports bra - soft pink",
+   "adanola-ultimate soft racer back-sports bra"
+  ],
+  [
+   "adanola",
+   "ultimate soft ruched open back sports bra - marshmallow white",
+   "adanola-ultimate soft ruched open back-sports bra"
+  ],
+  [
+   "adanola",
+   "ultimate soft leggings - marshmallow white",
+   "adanola-ultimate soft-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate soft racer back tank - marshmallow white",
+   "adanola-ultimate soft racer back tank-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft racer back tank - steel grey",
+   "adanola-ultimate soft racer back tank-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft racer back tank - soft pink",
+   "adanola-ultimate soft racer back tank-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft long sleeve zip up jacket - midnight blue",
+   "adanola-ultimate soft long sleeve zip up jacket-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft long sleeve zip up jacket - soft pink",
+   "adanola-ultimate soft long sleeve zip up jacket-top"
+  ],
+  [
+   "adanola",
+   "ultimate soft leggings - midnight blue",
+   "adanola-ultimate soft-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate soft leggings - soft pink",
+   "adanola-ultimate soft-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate soft leggings - coffee bean",
+   "adanola-ultimate soft-leggings"
+  ],
+  [
+   "adanola",
+   "relaxed quarter zip sweatshirt - marshmallow white",
+   "adanola-relaxed quarter zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - dark plum",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "intimate racer bra - berry red",
+   "adanola-intimate racer-sports bra"
+  ],
+  [
+   "adanola",
+   "cuffed sweatpants - navy blue",
+   "adanola-cuffed-pants"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - navy blue",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "matte puffer jacket - fern green",
+   "adanola-matte puffer jacket-top"
+  ],
+  [
+   "adanola",
+   "loose fit zip through hoodie - slate blue",
+   "adanola-loose fit zip through hoodie-top"
+  ],
+  [
+   "adanola",
+   "cable knit zip hoodie - dark grey melange",
+   "adanola-cable knit zip hoodie-top"
+  ],
+  [
+   "adanola",
+   "funnel neck puffer jacket - pistachio green",
+   "adanola-funnel neck puffer jacket-top"
+  ],
+  [
+   "adanola",
+   "hooded puffer gilet - dusk purple",
+   "adanola-hooded puffer gilet-other"
+  ],
+  [
+   "adanola",
+   "hooded puffer gilet - slate grey",
+   "adanola-hooded puffer gilet-other"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - mocha brown",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "cuffed sweatpants - mocha brown",
+   "adanola-cuffed-pants"
+  ],
+  [
+   "adanola",
+   "oversized full zip sweatshirt - eden green",
+   "adanola-oversized full zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - light grey melange",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "cross back bikini top - butter yellow",
+   "adanola-cross back bikini-bikini top"
+  ],
+  [
+   "adanola",
+   "bikini bottoms - butter yellow",
+   "adanola-bikini bottoms-bikini bottom"
+  ],
+  [
+   "adanola",
+   "contrast bikini bottom - apple red/dark red",
+   "adanola-contrast bikini bottom-bikini bottom"
+  ],
+  [
+   "adanola",
+   "contrast triangle bikini top - apple red/dark red",
+   "adanola-contrast triangle bikini-bikini top"
+  ],
+  [
+   "adanola",
+   "contrast scoop bikini top - mango orange/marshmallow white",
+   "adanola-contrast scoop bikini-bikini top"
+  ],
+  [
+   "adanola",
+   "contrast bikini bottom - mango orange/marshmallow white",
+   "adanola-contrast bikini bottom-bikini bottom"
+  ],
+  [
+   "adanola",
+   "tie side bikini bottom - hot pink",
+   "adanola-tie side bikini bottom-bikini bottom"
+  ],
+  [
+   "adanola",
+   "triangle bikini top - hot pink",
+   "adanola-triangle bikini-bikini top"
+  ],
+  [
+   "adanola",
+   "cotton stripe oversized shirt - blue",
+   "adanola-cotton stripe oversized-top"
+  ],
+  [
+   "adanola",
+   "oversized full zip sweatshirt - pine green",
+   "adanola-oversized full zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "oversized full zip sweatshirt - light grey melange",
+   "adanola-oversized full zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "cotton short sleeve top - black",
+   "adanola-cotton short sleeve-top"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - ocean blue",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - washed ocean blue",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - khaki beige",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "track pants - graphite grey",
+   "adanola-track-pants"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - washed coffee bean",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "cuffed sweatpants - marshmallow white",
+   "adanola-cuffed-pants"
+  ],
+  [
+   "adanola",
+   "sweat shorts - light grey melange",
+   "adanola-sweat-shorts"
+  ],
+  [
+   "adanola",
+   "waffle straight leg trousers - washed stone",
+   "adanola-waffle straight leg-pants"
+  ],
+  [
+   "adanola",
+   "washed long sleeve t-shirt - chocolate brown",
+   "adanola-washed long sleeve-top"
+  ],
+  [
+   "adanola",
+   "relaxed zip through hoodie - melon sorbet",
+   "adanola-relaxed zip through hoodie-top"
+  ],
+  [
+   "adanola",
+   "knit straight leg trousers - navy blue",
+   "adanola-knit straight leg-pants"
+  ],
+  [
+   "adanola",
+   "knit straight leg trousers - coffee bean",
+   "adanola-knit straight leg-pants"
+  ],
+  [
+   "adanola",
+   "modal soft rib tank top - coffee bean",
+   "adanola-modal soft rib tank-top"
+  ],
+  [
+   "adanola",
+   "track jacket - storm blue",
+   "adanola-track jacket-top"
+  ],
+  [
+   "adanola",
+   "oversized long sleeve t-shirt - marshmallow white",
+   "adanola-oversized long sleeve-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - coffee bean",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "ultimate double layer crop shorts - coffee bean/dusty brown",
+   "adanola-ultimate double layer crop-shorts"
+  ],
+  [
+   "adanola",
+   "ultimate double layer crop shorts - midnight blue/white",
+   "adanola-ultimate double layer crop-shorts"
+  ],
+  [
+   "adanola",
+   "ultimate double layer leggings - midnight blue/white",
+   "adanola-ultimate double layer-leggings"
+  ],
+  [
+   "adanola",
+   "ultimate double layer leggings - coffee bean/dusty brown",
+   "adanola-ultimate double layer-leggings"
+  ],
+  [
+   "adanola",
+   "checked collared jacket - buttercream",
+   "adanola-checked collared jacket-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - buttercream",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - buttercream",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "baby tee - buttercream",
+   "adanola-baby-top"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - white",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "terry towelling straight leg trousers - caramel beige",
+   "adanola-terry towelling straight leg-pants"
+  ],
+  [
+   "adanola",
+   "semi sheer collared dress - marshmallow white",
+   "adanola-semi sheer collared dress-other"
+  ],
+  [
+   "adanola",
+   "terry towelling straight leg trousers - coffee bean",
+   "adanola-terry towelling straight leg-pants"
+  ],
+  [
+   "adanola",
+   "ultimate crop shorts - blossom blue",
+   "adanola-ultimate crop-shorts"
+  ],
+  [
+   "adanola",
+   "ultimate short sleeve top - dusty brown",
+   "adanola-ultimate short sleeve-top"
+  ],
+  [
+   "adanola",
+   "ultimate crop shorts - deep pink",
+   "adanola-ultimate crop-shorts"
+  ],
+  [
+   "adanola",
+   "ultimate strappy dress - coffee bean",
+   "adanola-ultimate strappy dress-other"
+  ],
+  [
+   "adanola",
+   "ultimate strappy dress - black",
+   "adanola-ultimate strappy dress-other"
+  ],
+  [
+   "adanola",
+   "side stripe track pants - midnight blue",
+   "adanola-side stripe track-pants"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - blossom blue",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "knit boat neck top - light grey melange",
+   "adanola-knit boat neck-top"
+  ],
+  [
+   "adanola",
+   "oversized zip through hoodie - navy blue",
+   "adanola-oversized zip through hoodie-top"
+  ],
+  [
+   "adanola",
+   "knit low rise straight leg pants - grey melange",
+   "adanola-knit low rise straight leg-pants"
+  ],
+  [
+   "adanola",
+   "ultimate mini skirt - coffee bean",
+   "adanola-ultimate mini-skort"
+  ],
+  [
+   "adanola",
+   "ultimate mini skirt - midnight blue",
+   "adanola-ultimate mini-skort"
+  ],
+  [
+   "adanola",
+   "knit twinset button up top - sand",
+   "adanola-knit twinset button up-top"
+  ],
+  [
+   "adanola",
+   "collared short sleeve top - coffee bean",
+   "adanola-collared short sleeve-top"
+  ],
+  [
+   "adanola",
+   "studio side split shorts - coffee bean",
+   "adanola-studio side split-shorts"
+  ],
+  [
+   "adanola",
+   "knit straight leg trousers - sand",
+   "adanola-knit straight leg-pants"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - breeze blue",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "mid-weight t-shirt - mint green",
+   "adanola-mid weight-top"
+  ],
+  [
+   "adanola",
+   "loose fit straight leg sweatpants - black",
+   "adanola-loose fit straight leg-pants"
+  ],
+  [
+   "adanola",
+   "stripe detail track jacket - coffee bean",
+   "adanola-stripe detail track jacket-top"
+  ],
+  [
+   "adanola",
+   "modal straight leg pants - light grey melange",
+   "adanola-modal straight leg-pants"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - ocean blue",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - caramel beige",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "woven tape detail shorts - coffee bean",
+   "adanola-woven tape detail-shorts"
+  ],
+  [
+   "adanola",
+   "lightweight double layer short - midnight blue",
+   "adanola-lightweight double layer-shorts"
+  ],
+  [
+   "adanola",
+   "knit rib hoodie - marshmallow white",
+   "adanola-knit rib hoodie-top"
+  ],
+  [
+   "adanola",
+   "knit mesh top - cloud blue",
+   "adanola-knit mesh-top"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - buttercream",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - washed coffee bean",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - cloud blue",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "cuffed sweatpants - dusty pink",
+   "adanola-cuffed-pants"
+  ],
+  [
+   "adanola",
+   "trail trousers - coffee bean",
+   "adanola-trail-pants"
+  ],
+  [
+   "adanola",
+   "modal long sleeve technical top - cloud blue",
+   "adanola-modal long sleeve technical-top"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - caramel beige",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "straight leg sweatpants - oatmeal melange",
+   "adanola-straight leg-pants"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - caramel beige",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "relaxed quarter zip sweatshirt - marshmallow white",
+   "adanola-relaxed quarter zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "relaxed quarter zip sweatshirt - college blue",
+   "adanola-relaxed quarter zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - dark plum",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - mocha brown",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "bonded contrast leggings - bone",
+   "adanola-bonded contrast-leggings"
+  ],
+  [
+   "adanola",
+   "ribbed zip through knit sweatshirt - oatmeal",
+   "adanola-ribbed zip through knit sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "textured knit oversized sweatshirt - stone",
+   "adanola-textured knit oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "cable knit cardigan - coffee bean",
+   "adanola-cable knit cardigan-other"
+  ],
+  [
+   "adanola",
+   "cotton short sleeve top - white",
+   "adanola-cotton short sleeve-top"
+  ],
+  [
+   "adanola",
+   "brushed scarf - ice blue",
+   "adanola-brushed scarf-other"
+  ],
+  [
+   "adanola",
+   "knit mittens - sand",
+   "adanola-knit mittens-other"
+  ],
+  [
+   "adanola",
+   "longline puffer jacket - coffee bean",
+   "adanola-longline puffer jacket-top"
+  ],
+  [
+   "adanola",
+   "knit oversized crew sweatshirt - oatmeal",
+   "adanola-knit oversized crew sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "knit oversized crew sweatshirt - dark grey melange",
+   "adanola-knit oversized crew sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "knit zip up hoodie - sand",
+   "adanola-knit zip up hoodie-top"
+  ],
+  [
+   "adanola",
+   "knit button up cardigan - dark grey melange",
+   "adanola-knit button up cardigan-other"
+  ],
+  [
+   "adanola",
+   "oversized hoodie - fern green",
+   "adanola-oversized hoodie-top"
+  ],
+  [
+   "adanola",
+   "cable knit cardigan - dark grey melange",
+   "adanola-cable knit cardigan-other"
+  ],
+  [
+   "adanola",
+   "knit straight leg sweatpants - cream",
+   "adanola-knit straight leg-pants"
+  ],
+  [
+   "adanola",
+   "boucle oversized knit sweatshirt - light grey melange",
+   "adanola-boucle oversized knit sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "boucle oversized knit sweatshirt - charcoal grey",
+   "adanola-boucle oversized knit sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "boucle oversized knit sweatshirt - burgundy",
+   "adanola-boucle oversized knit sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "seam detail quarter zip polar fleece - black",
+   "adanola-seam detail quarter zip polar fleece-top"
+  ],
+  [
+   "adanola",
+   "cable knit mittens - light grey melange",
+   "adanola-cable knit mittens-other"
+  ],
+  [
+   "adanola",
+   "knit collar cardigan - light grey melange",
+   "adanola-knit collar cardigan-other"
+  ],
+  [
+   "adanola",
+   "puffer pouch - light pink",
+   "adanola-puffer pouch-other"
+  ],
+  [
+   "adanola",
+   "adanola x lexxola: tort",
+   "adanola-x lexxola tort-other"
+  ],
+  [
+   "adanola",
+   "adanola x lexxola: black",
+   "adanola-x lexxola black-other"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - capri blue",
+   "adanola-oversized sweatshirt-leggings"
+  ],
+  [
+   "adanola",
+   "pointelle baby t-shirt - classic red",
+   "adanola-pointelle baby-top"
+  ],
+  [
+   "adanola",
+   "sweat shorts - coffee bean",
+   "adanola-sweat-shorts"
+  ],
+  [
+   "adanola",
+   "sweat shorts - black",
+   "adanola-sweat-shorts"
+  ],
+  [
+   "adanola",
+   "sweat shorts - marshmallow white",
+   "adanola-sweat-shorts"
+  ],
+  [
+   "adanola",
+   "sweat shorts - coffee bean",
+   "adanola-sweat-shorts"
+  ],
+  [
+   "adanola",
+   "oversized zip through hoodie - vintage blue",
+   "adanola-oversized zip through hoodie-top"
+  ],
+  [
+   "adanola",
+   "oversized t-shirt - light grey melange",
+   "adanola-oversized-top"
+  ],
+  [
+   "adanola",
+   "branded ribbed boxer - olive green",
+   "adanola-branded ribbed boxer-other"
+  ],
+  [
+   "adanola",
+   "branded ribbed thong - olive green",
+   "adanola-branded ribbed thong-other"
+  ],
+  [
+   "adanola",
+   "oversized quarter zip sweatshirt - stone",
+   "adanola-oversized quarter zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "oversized quarter zip sweatshirt - black",
+   "adanola-oversized quarter zip sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "oversized sweatshirt - washed midnight blue",
+   "adanola-oversized sweatshirt-top"
+  ],
+  [
+   "adanola",
+   "rib raglan short sleeve top - grey melange",
+   "adanola-rib raglan short sleeve-top"
+  ],
+  [
+   "adanola",
+   "rib fold over pants - grey melange",
+   "adanola-rib fold over-pants"
+  ],
+  [
+   "adanola",
+   "cotton yoga pants - grey melange",
+   "adanola-cotton yoga-pants"
+  ],
+  [
+   "set active",
+   "microfleece/nylon duet reversible starter jacket - cricket/sprint",
+   "set active-microfleece nylon duet reversible starter jacket-top"
+  ],
+  [
+   "set active",
+   "teddy fleece fleece retro half zip - sprint & reserve",
+   "set active-teddy fleece fleece retro half zip-top"
+  ],
+  [
+   "set active",
+   "sportbody® sporty layer halter bra - sprint & sterling",
+   "set active-sportbody sporty layer halter-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty panel racer tank - sprint",
+   "set active-sportbody sporty panel racer tank-top"
+  ],
+  [
+   "set active",
+   "sportbody® sporty panel racer tank - scout & sterling",
+   "set active-sportbody sporty panel racer tank-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe stripe control straight leggings - suede",
+   "set active-aeraline breathe stripe control straight-leggings"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe stripe control straight leggings - sprint",
+   "set active-aeraline breathe stripe control straight-leggings"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe leisure tank - signet & suede",
+   "set active-aeraline breathe duo stripe leisure tank-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe leisure tank - vault & sprint",
+   "set active-aeraline breathe duo stripe leisure tank-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe shorts - suede",
+   "set active-aeraline breathe duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe shorts - sprint",
+   "set active-aeraline breathe duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe high-rise leggings - suede",
+   "set active-aeraline breathe high rise-leggings"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe high-rise leggings - sprint",
+   "set active-aeraline breathe high rise-leggings"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe wrap bra - suede",
+   "set active-aeraline breathe wrap-sports bra"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe wrap bra - sprint",
+   "set active-aeraline breathe wrap-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud foldover straight leggings - sterling",
+   "set active-formcloud cloud foldover straight-leggings"
+  ],
+  [
+   "set active",
+   "formcloud® cloud relaxed pants - sprint",
+   "set active-formcloud cloud relaxed-pants"
+  ],
+  [
+   "set active",
+   "formcloud® cloud relaxed pants - carbon",
+   "set active-formcloud cloud relaxed-pants"
+  ],
+  [
+   "set active",
+   "formcloud® cloud seam racerback bra - currant & carbon",
+   "set active-formcloud cloud seam racerback-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud seam racerback bra - carbon & sterling",
+   "set active-formcloud cloud seam racerback-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud baseline stack cami - sterling & glacier",
+   "set active-formcloud cloud baseline stack cami-top"
+  ],
+  [
+   "set active",
+   "formcloud® cloud baseline stack cami - currant & carbon",
+   "set active-formcloud cloud baseline stack cami-top"
+  ],
+  [
+   "set active",
+   "formcloud® cloud baseline stack cami - carbon & sprint",
+   "set active-formcloud cloud baseline stack cami-top"
+  ],
+  [
+   "set active",
+   "formcloud® cloud high-rise leggings - currant",
+   "set active-formcloud cloud high rise-leggings"
+  ],
+  [
+   "set active",
+   "classic cotton daily baseball 3/4 sleeve tee - sterling & sprint",
+   "set active-classic cotton daily baseball 3 4 sleeve-top"
+  ],
+  [
+   "set active",
+   "formcloud® cloud high-rise leggings - carbon",
+   "set active-formcloud cloud high rise-leggings"
+  ],
+  [
+   "set active",
+   "classic cotton daily baseball 3/4 sleeve tee - carbon & reserve",
+   "set active-classic cotton daily baseball 3 4 sleeve-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set heritage crewneck - sprint",
+   "set active-midweight sweats staple set heritage crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set heritage crewneck - currant",
+   "set active-midweight sweats staple set heritage crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple bermuda shorts - sterling",
+   "set active-midweight sweats staple bermuda-shorts"
+  ],
+  [
+   "set active",
+   "midweight sweats staple wide leg capri sweatpants - sterling",
+   "set active-midweight sweats staple wide leg capri-leggings"
+  ],
+  [
+   "set active",
+   "midweight sweats staple straight leg convertible sweatpants - sprint",
+   "set active-midweight sweats staple straight leg convertible-pants"
+  ],
+  [
+   "set active",
+   "midweight sweats staple straight leg convertible sweatpants - currant",
+   "set active-midweight sweats staple straight leg convertible-pants"
+  ],
+  [
+   "set active",
+   "microfleece heritage half zip - sprint",
+   "set active-microfleece heritage half zip-top"
+  ],
+  [
+   "set active",
+   "microfleece heritage half zip - glacier",
+   "set active-microfleece heritage half zip-top"
+  ],
+  [
+   "set active",
+   "microfleece/nylon duet reversible starter jacket - reserve/vault",
+   "set active-microfleece nylon duet reversible starter jacket-top"
+  ],
+  [
+   "set active",
+   "nylon track duo stripe pants - suede",
+   "set active-nylon track duo stripe-pants"
+  ],
+  [
+   "set active",
+   "nylon track duo stripe pants - sprint",
+   "set active-nylon track duo stripe-pants"
+  ],
+  [
+   "set active",
+   "puff heirloom jacket - signet",
+   "set active-puff heirloom jacket-top"
+  ],
+  [
+   "set active",
+   "loft knit loft duo stripe lightweight sweater pants - carbon",
+   "set active-loft knit loft duo stripe lightweight sweater-pants"
+  ],
+  [
+   "set active",
+   "loft knit loft mixed stripe crewneck heavyweight sweater - reserve",
+   "set active-loft knit loft mixed stripe crewneck heavyweight sweater-top"
+  ],
+  [
+   "set active",
+   "loft knit loft duo stripe speckled crewneck heavyweight sweater - carbon",
+   "set active-loft knit loft duo stripe speckled crewneck heavyweight sweater-top"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe fitted long sleeve - sprint",
+   "set active-stripe jersey stripe fitted long sleeve-top"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe fitted long sleeve - reserve",
+   "set active-stripe jersey stripe fitted long sleeve-top"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe drawstring straight leg pants - sprint",
+   "set active-stripe jersey stripe drawstring straight leg-pants"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe drawstring straight leg pants - reserve",
+   "set active-stripe jersey stripe drawstring straight leg-pants"
+  ],
+  [
+   "set active",
+   "set plaid claw clip - cricket",
+   "set active-set plaid claw clip-other"
+  ],
+  [
+   "set active",
+   "set stripe claw clip - reserve",
+   "set active-set stripe claw clip-other"
+  ],
+  [
+   "set active",
+   "set stripe mini claw clip - suede",
+   "set active-set stripe mini claw clip-other"
+  ],
+  [
+   "set active",
+   "set stripe mini claw clip - scout",
+   "set active-set stripe mini claw clip-other"
+  ],
+  [
+   "set active",
+   "luxform® lux foldover straight leggings - sprint",
+   "set active-luxform lux foldover straight-leggings"
+  ],
+  [
+   "set active",
+   "luxform® lux foldover straight leggings - reserve & currant",
+   "set active-luxform lux foldover straight-leggings"
+  ],
+  [
+   "set active",
+   "luxform® lux reversible stripe base bra - sprint",
+   "set active-luxform lux reversible stripe base-sports bra"
+  ],
+  [
+   "set active",
+   "luxform® lux reversible stripe base bra - reserve/currant",
+   "set active-luxform lux reversible stripe base-sports bra"
+  ],
+  [
+   "set active",
+   "luxform® lux stripe cami - reserve",
+   "set active-luxform lux stripe cami-top"
+  ],
+  [
+   "set active",
+   "luxform® lux stripe cami - currant",
+   "set active-luxform lux stripe cami-top"
+  ],
+  [
+   "set active",
+   "luxform® lux plaid cami - cricket",
+   "set active-luxform lux plaid cami-top"
+  ],
+  [
+   "set active",
+   "luxform® lux v-neck long sleeve - sprint",
+   "set active-luxform lux v neck long sleeve-top"
+  ],
+  [
+   "set active",
+   "luxform® lux v-neck long sleeve - reserve",
+   "set active-luxform lux v neck long sleeve-top"
+  ],
+  [
+   "set active",
+   "luxform® lux duo stripe leggings - sprint",
+   "set active-luxform lux duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "luxform® lux duo stripe leggings - reserve",
+   "set active-luxform lux duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo pipe leggings - sprint",
+   "set active-sportbody sporty duo pipe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo pipe leggings - scout",
+   "set active-sportbody sporty duo pipe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty capri leggings - suede",
+   "set active-sportbody sporty capri-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty capri leggings - sprint",
+   "set active-sportbody sporty capri-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo pipe shorts - sprint",
+   "set active-sportbody sporty duo pipe-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo pipe shorts - scout",
+   "set active-sportbody sporty duo pipe-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty layer halter bra - suede & scout",
+   "set active-sportbody sporty layer halter-sports bra"
+  ],
+  [
+   "set active",
+   "cotton poplin poplin plaid straight leg pants - cricket",
+   "set active-cotton poplin poplin plaid straight leg-pants"
+  ],
+  [
+   "set active",
+   "leggings trio",
+   "set active-trio-leggings"
+  ],
+  [
+   "set active",
+   "the one who has it all",
+   "set active-one who has it all-other"
+  ],
+  [
+   "set active",
+   "the morning riser",
+   "set active-morning riser-other"
+  ],
+  [
+   "set active",
+   "the frequent flyer",
+   "set active-frequent flyer-other"
+  ],
+  [
+   "set active",
+   "the homebody",
+   "set active-homebody-other"
+  ],
+  [
+   "set active",
+   "the trendsetter",
+   "set active-trendsetter-other"
+  ],
+  [
+   "set active",
+   "the girl on the go",
+   "set active-girl on go-other"
+  ],
+  [
+   "set active",
+   "the all star",
+   "set active-all star-other"
+  ],
+  [
+   "set active",
+   "the perfectionist",
+   "set active-perfectionist-other"
+  ],
+  [
+   "set active",
+   "the minimalist",
+   "set active-minimalist-other"
+  ],
+  [
+   "set active",
+   "sculptflex® power shorts - espresso",
+   "set active-sculptflex power-shorts"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe parke shorts - neapolitan",
+   "set active-stripe jersey stripe parke-shorts"
+  ],
+  [
+   "set active",
+   "set x parke horseshoe jeans - rhubarb",
+   "set active-set x parke horseshoe jeans-other"
+  ],
+  [
+   "set active",
+   "set x parke horseshoe jeans - cream",
+   "set active-set x parke horseshoe jeans-other"
+  ],
+  [
+   "set active",
+   "set x parke cotton v-neck sweater - cream",
+   "set active-set x parke cotton v neck sweater-top"
+  ],
+  [
+   "set active",
+   "set x parke cotton v-neck sweater - rhubarb",
+   "set active-set x parke cotton v neck sweater-top"
+  ],
+  [
+   "set active",
+   "set x parke cotton crewneck - rhubarb",
+   "set active-set x parke cotton crewneck-sports bra"
+  ],
+  [
+   "set active",
+   "luxform® lux high-rise duo stripe leggings - sedona",
+   "set active-luxform lux high rise duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "set x parke cotton crewneck - cream",
+   "set active-set x parke cotton crewneck-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud control leggings - tether",
+   "set active-formcloud cloud control-leggings"
+  ],
+  [
+   "set active",
+   "midweight sweats staple straight leg sweatpants - sonnet",
+   "set active-midweight sweats staple straight leg-pants"
+  ],
+  [
+   "set active",
+   "midweight sweats staple straight leg sweatpants - fog heather grey",
+   "set active-midweight sweats staple straight leg-pants"
+  ],
+  [
+   "set active",
+   "sportbody® sporty strap bra - tropics",
+   "set active-sportbody sporty strap-sports bra"
+  ],
+  [
+   "set active",
+   "heavy cotton easy stripe shorts - hibiscus",
+   "set active-heavy cotton easy stripe-shorts"
+  ],
+  [
+   "set active",
+   "heavy cotton easy stripe shorts - maui",
+   "set active-heavy cotton easy stripe-shorts"
+  ],
+  [
+   "set active",
+   "breathe 1.0 duo stripe shorts - taffy",
+   "set active-breathe 1 0 duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "formcloud® cloud control shorts - confetti",
+   "set active-formcloud cloud control-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty stripe leggings - swirl",
+   "set active-sportbody sporty stripe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty stripe shorts - swirl",
+   "set active-sportbody sporty stripe-shorts"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort polka dot boxy long sleeve - swirl",
+   "set active-sleep jersey comfort polka dot boxy long sleeve-top"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort stripe boxy long sleeve - taffy",
+   "set active-sleep jersey comfort stripe boxy long sleeve-top"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort polka dot boxy tee - sparkler",
+   "set active-sleep jersey comfort polka dot boxy-top"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort stripe boxy tee - buttercream",
+   "set active-sleep jersey comfort stripe boxy-top"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort stripe sleep shorts - taffy",
+   "set active-sleep jersey comfort stripe sleep-shorts"
+  ],
+  [
+   "set active",
+   "sleep jersey comfort polka dot sleep pants - sparkler",
+   "set active-sleep jersey comfort polka dot sleep-pants"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe pipe shorts - coaster",
+   "set active-aeraline breathe pipe-shorts"
+  ],
+  [
+   "set active",
+   "formcloud® cloud training crop cami - ribbon",
+   "set active-formcloud cloud training crop cami-top"
+  ],
+  [
+   "set active",
+   "formcloud® cloud move bra - firework",
+   "set active-formcloud cloud move-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud move bra - ribbon",
+   "set active-formcloud cloud move-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud hero shortysuit - ribbon",
+   "set active-formcloud cloud hero shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "formcloud® cloud hero shortysuit - firework",
+   "set active-formcloud cloud hero shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "formcloud® cloud duo stripe leggings - firework",
+   "set active-formcloud cloud duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty strap bra - ferris",
+   "set active-sportbody sporty strap-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty strap bra - boardwalk",
+   "set active-sportbody sporty strap-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty 90's bra - ferris",
+   "set active-sportbody sporty 90 s-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty control shorts - ferris",
+   "set active-sportbody sporty control-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty gym shortysuit - boardwalk",
+   "set active-sportbody sporty gym shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty control shorts - boardwalk",
+   "set active-sportbody sporty control-shorts"
+  ],
+  [
+   "set active",
+   "luxform® lux rise bra - rodeo",
+   "set active-luxform lux rise-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty control leggings - ferris",
+   "set active-sportbody sporty control-leggings"
+  ],
+  [
+   "set active",
+   "luxform® lux curve bra - rodeo",
+   "set active-luxform lux curve-sports bra"
+  ],
+  [
+   "set active",
+   "luxform® lux baseline tank - rodeo",
+   "set active-luxform lux baseline tank-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple sweat shorts - ribbon",
+   "set active-midweight sweats staple sweat-shorts"
+  ],
+  [
+   "set active",
+   "midweight sweats staple sweat shorts - custard",
+   "set active-midweight sweats staple sweat-shorts"
+  ],
+  [
+   "set active",
+   "midweight sweats staple sweat shorts - firework",
+   "set active-midweight sweats staple sweat-shorts"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set striped layer crewneck - rocket",
+   "set active-midweight sweats staple set striped layer crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple sweat shorts - boardwalk",
+   "set active-midweight sweats staple sweat-shorts"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set striped layer crewneck - firework",
+   "set active-midweight sweats staple set striped layer crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set star crewneck - firework",
+   "set active-midweight sweats staple set star crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set star crewneck - ribbon",
+   "set active-midweight sweats staple set star crewneck-top"
+  ],
+  [
+   "set active",
+   "midweight sweats staple set star crewneck - boardwalk",
+   "set active-midweight sweats staple set star crewneck-top"
+  ],
+  [
+   "set active",
+   "microfleece/nylon duet vintage pullover - chalk",
+   "set active-microfleece nylon duet vintage pullover-top"
+  ],
+  [
+   "set active",
+   "microfleece/nylon duet vintage pullover - sundown",
+   "set active-microfleece nylon duet vintage pullover-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily stripe cuffed long sleeve - rodeo",
+   "set active-classic cotton daily stripe cuffed long sleeve-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily set boyfriend tee - rocket",
+   "set active-classic cotton daily set boyfriend-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily staple carousel tee - firework",
+   "set active-classic cotton daily staple carousel-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily staple state fair tee - coaster",
+   "set active-classic cotton daily staple state fair-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily layer long sleeve - milk",
+   "set active-classic cotton daily layer long sleeve-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily layer long sleeve - sundown",
+   "set active-classic cotton daily layer long sleeve-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily layer long sleeve - firework",
+   "set active-classic cotton daily layer long sleeve-top"
+  ],
+  [
+   "set active",
+   "heavy cotton easy stripe shorts - coaster",
+   "set active-heavy cotton easy stripe-shorts"
+  ],
+  [
+   "set active",
+   "heavy cotton easy stripe shorts - rodeo",
+   "set active-heavy cotton easy stripe-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo stripe shorts - roma",
+   "set active-sportbody sporty duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty square shortysuit - vespa",
+   "set active-sportbody sporty square shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty square shortysuit - roma",
+   "set active-sportbody sporty square shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty strap bra - vespa",
+   "set active-sportbody sporty strap-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty base bra - vespa",
+   "set active-sportbody sporty base-sports bra"
+  ],
+  [
+   "set active",
+   "sport jersey sport set jersey - olé",
+   "set active-sport jersey sport set jersey-sports bra"
+  ],
+  [
+   "set active",
+   "classic cotton daily stripe cuffed long sleeve - vespa",
+   "set active-classic cotton daily stripe cuffed long sleeve-top"
+  ],
+  [
+   "set active",
+   "heavy cotton easy stripe shorts - saint-tropez",
+   "set active-heavy cotton easy stripe-shorts"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe stripe shorts - ibiza",
+   "set active-aeraline breathe stripe-shorts"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe stripe leggings - olé",
+   "set active-aeraline breathe stripe-leggings"
+  ],
+  [
+   "set active",
+   "luxform® lux stripe band bra - palma",
+   "set active-luxform lux stripe band-sports bra"
+  ],
+  [
+   "set active",
+   "luxform® lux stripe control shorts - palma",
+   "set active-luxform lux stripe control-shorts"
+  ],
+  [
+   "set active",
+   "luxform® lux stripe curve bra - palma",
+   "set active-luxform lux stripe curve-sports bra"
+  ],
+  [
+   "set active",
+   "formcloud® cloud training crop cami - saint-tropez",
+   "set active-formcloud cloud training crop cami-top"
+  ],
+  [
+   "set active",
+   "nylon track 90's shorts - vespa",
+   "set active-nylon track 90 s-shorts"
+  ],
+  [
+   "set active",
+   "nylon track 90's shorts - roma",
+   "set active-nylon track 90 s-shorts"
+  ],
+  [
+   "set active",
+   "classic cotton daily paradiso boxy tee - soleil",
+   "set active-classic cotton daily paradiso boxy-top"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - saint-tropez",
+   "set active-stretch cotton essential set scoop v tank-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe tee - heatwave",
+   "set active-aeraline breathe-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe shorts - heatwave",
+   "set active-aeraline breathe duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe duo stripe leggings - heatwave",
+   "set active-aeraline breathe duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "sportbody® sporty line bra - toucan",
+   "set active-sportbody sporty line-sports bra"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo stripe shorts - toucan",
+   "set active-sportbody sporty duo stripe-shorts"
+  ],
+  [
+   "set active",
+   "sportbody® sporty duo stripe leggings - toucan",
+   "set active-sportbody sporty duo stripe-leggings"
+  ],
+  [
+   "set active",
+   "classic cotton daily surfside tee - reef",
+   "set active-classic cotton daily surfside-top"
+  ],
+  [
+   "set active",
+   "luxform® lux studio shortysuit - sunrise",
+   "set active-luxform lux studio shortysuit-shorts"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - white/heatwave",
+   "set active-stretch cotton essential set scoop v tank-top"
+  ],
+  [
+   "set active",
+   "classic cotton daily gone bananas tee - soleil",
+   "set active-classic cotton daily gone bananas-top"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - white/reef",
+   "set active-stretch cotton essential set scoop v tank-top"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - white/sunrise",
+   "set active-stretch cotton essential set scoop v tank white sunrise-top"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - white/toucan",
+   "set active-stretch cotton essential set scoop v tank-top"
+  ],
+  [
+   "set active",
+   "sport jersey sport stripe shorts - heatwave",
+   "set active-sport jersey sport stripe-shorts"
+  ],
+  [
+   "set active",
+   "stretch cotton essential set scoop v tank - sunrise",
+   "set active-stretch cotton essential set scoop v tank-top"
+  ],
+  [
+   "set active",
+   "sport jersey sport stripe shorts - toucan",
+   "set active-sport jersey sport stripe-shorts"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe shorts - seaglass",
+   "set active-stripe jersey stripe-shorts"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe shorts - splash",
+   "set active-stripe jersey stripe-shorts"
+  ],
+  [
+   "set active",
+   "stripe jersey stripe tank top - barefoot",
+   "set active-stripe jersey stripe tank-top"
+  ],
+  [
+   "set active",
+   "aeraline™ breathe hamptons bra - popsicle",
+   "set active-aeraline breathe hamptons-sports bra"
+  ],
+  [
+   "splits59",
+   "andie oversized fleece varsity 59 sweatpant - white/59",
+   "splits59-andie oversized fleece varsity 59-pants"
+  ],
+  [
+   "splits59",
+   "joey fleece hoodie - dark cherry",
+   "splits59-joey fleece hoodie-top"
+  ],
+  [
+   "splits59",
+   "noah fleece crop sweatshirt - heather grey",
+   "splits59-noah fleece crop sweatshirt-top"
+  ],
+  [
+   "splits59",
+   "maci airweight bra - graphite/white",
+   "splits59-maci airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "heritage velour pant - pine green/creme",
+   "splits59-heritage velour-pants"
+  ],
+  [
+   "splits59",
+   "joy velour crewneck - pine green",
+   "splits59-joy velour crewneck-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 carry all",
+   "splits59-mzw x splits59 carry all-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 carry all - pine green",
+   "splits59-mzw x splits59 carry all-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 large accordion cosmetic - pine green",
+   "splits59-mzw x splits59 large accordion cosmetic-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 carry all duffle - pine green",
+   "splits59-mzw x splits59 carry all duffle-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 carry all duffle - black",
+   "splits59-mzw x splits59 carry all duffle-other"
+  ],
+  [
+   "splits59",
+   "mzw x splits59 carry all duffle",
+   "splits59-mzw x splits59 carry all duffle-other"
+  ],
+  [
+   "splits59",
+   "lennon rib turtleneck - black/white",
+   "splits59-lennon rib turtleneck-other"
+  ],
+  [
+   "splits59",
+   "airweight lite long sleeve waist length - dark chocolate",
+   "splits59-airweight lite long sleeve waist length-top"
+  ],
+  [
+   "splits59",
+   "sonja fleece sweatpant - black",
+   "splits59-sonja fleece-pants"
+  ],
+  [
+   "splits59",
+   "marissa fleece straight leg sweatpant",
+   "splits59-marissa fleece straight leg-pants"
+  ],
+  [
+   "splits59",
+   "diana french terry mock neck sweatshirt",
+   "splits59-diana french terry mock neck sweatshirt-top"
+  ],
+  [
+   "splits59",
+   "luna rigor 7/8",
+   "splits59-luna rigor 7 8-other"
+  ],
+  [
+   "splits59",
+   "luna rigor bra",
+   "splits59-luna rigor-sports bra"
+  ],
+  [
+   "splits59",
+   "marin jersey varsity ringer",
+   "splits59-marin jersey varsity ringer-other"
+  ],
+  [
+   "splits59",
+   "serena french terry oversized sweatpant - heather grey/59",
+   "splits59-serena french terry oversized-pants"
+  ],
+  [
+   "splits59",
+   "layla airweight high waist 7/8 - black/creme",
+   "splits59-layla airweight high waist 7 8-leggings"
+  ],
+  [
+   "splits59",
+   "layla airweight high waist 7/8 - denim blue/creme",
+   "splits59-layla airweight high waist 7 8-leggings"
+  ],
+  [
+   "splits59",
+   "layla airweight high waist 7/8 - graphite/denim blue",
+   "splits59-layla airweight high waist 7 8-leggings"
+  ],
+  [
+   "splits59",
+   "luna rigor 7/8 - black/creme",
+   "splits59-luna rigor 7 8-leggings"
+  ],
+  [
+   "splits59",
+   "luna rigor 7/8 - denim blue/creme",
+   "splits59-luna rigor 7 8-leggings"
+  ],
+  [
+   "splits59",
+   "dakota woven twill pullover - black",
+   "splits59-dakota woven twill pullover-top"
+  ],
+  [
+   "splits59",
+   "diana french terry mock neck sweatshirt - denim blue/splits59 los angeles",
+   "splits59-diana french terry mock neck sweatshirt-top"
+  ],
+  [
+   "splits59",
+   "diana french terry mock neck sweatshirt - heather grey/splits59 los angeles",
+   "splits59-diana french terry mock neck sweatshirt-top"
+  ],
+  [
+   "splits59",
+   "luna rigor bra - black/creme",
+   "splits59-luna rigor-sports bra"
+  ],
+  [
+   "splits59",
+   "luna rigor bra - denim blue/creme",
+   "splits59-luna rigor-sports bra"
+  ],
+  [
+   "splits59",
+   "raquel high waist flared legging - indigo/denim blue",
+   "splits59-raquel high waist flared-flares"
+  ],
+  [
+   "splits59",
+   "carter airweight lite tank - denim blue",
+   "splits59-carter airweight lite tank-top"
+  ],
+  [
+   "splits59",
+   "carter airweight lite tank - graphite",
+   "splits59-carter airweight lite tank-top"
+  ],
+  [
+   "splits59",
+   "serena french terry oversized sweatpant - denim blue/59",
+   "splits59-serena french terry oversized-pants"
+  ],
+  [
+   "splits59",
+   "marin jersey varsity ringer - creme/59",
+   "splits59-marin jersey varsity ringer-other"
+  ],
+  [
+   "splits59",
+   "marin jersey varsity ringer - denim blue/59",
+   "splits59-marin jersey varsity ringer-other"
+  ],
+  [
+   "splits59",
+   "marin jersey varsity ringer - heather grey/59",
+   "splits59-marin jersey varsity ringer-other"
+  ],
+  [
+   "splits59",
+   "marissa fleece straight leg sweatpant - black",
+   "splits59-marissa fleece straight leg-pants"
+  ],
+  [
+   "splits59",
+   "marissa fleece straight leg sweatpant - heather grey",
+   "splits59-marissa fleece straight leg-pants"
+  ],
+  [
+   "splits59",
+   "layla airweight bra - black/creme",
+   "splits59-layla airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "layla airweight bra - denim blue/creme",
+   "splits59-layla airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "layla airweight bra - graphite/denim blue",
+   "splits59-layla airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "dakota woven twill jogger - black",
+   "splits59-dakota woven twill-pants"
+  ],
+  [
+   "splits59",
+   "airweight high waist - denim blue",
+   "splits59-airweight high waist-leggings"
+  ],
+  [
+   "splits59",
+   "sara airweight bra - denim blue",
+   "splits59-sara airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "sara airweight bra - pirate red",
+   "splits59-sara airweight-sports bra"
+  ],
+  [
+   "splits59",
+   "eva rigor double strap bra - graphite/white",
+   "splits59-eva rigor double strap-sports bra"
+  ],
+  [
+   "splits59",
+   "cali active rib bra - heather military",
+   "splits59-cali active rib-sports bra"
+  ],
+  [
+   "splits59",
+   "eva rigor double strap bra - lentil/white",
+   "splits59-eva rigor double strap-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality pulse® strappy racer bra - woodgrain",
+   "vitality-pulse strappy racer-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality pulse® strappy racer bra - midnight washed",
+   "vitality-pulse strappy racer-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality pulse® volley short - woodgrain",
+   "vitality-pulse volley-shorts"
+  ],
+  [
+   "vitality",
+   "cloud ii® nurse & pump bra - midnight",
+   "vitality-cloud ii nurse & pump-sports bra"
+  ],
+  [
+   "vitality",
+   "cloud ii® nurse & pump bra - espresso",
+   "vitality-cloud ii nurse & pump-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy jogger - velvet blue",
+   "vitality-ultra cozy-pants"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy jogger - dark stone",
+   "vitality-ultra cozy-pants"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy jogger - bubblegum",
+   "vitality-ultra cozy-pants"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy cropped zip hoodie - velvet blue",
+   "vitality-ultra cozy cropped zip hoodie-top"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy cropped zip hoodie - dark stone",
+   "vitality-ultra cozy cropped zip hoodie-top"
+  ],
+  [
+   "vitality",
+   "vitality ultra cozy relaxed hoodie - bubblegum",
+   "vitality-ultra cozy relaxed hoodie-top"
+  ],
+  [
+   "vitality",
+   "vitality easyday staple tee - snow",
+   "vitality-easyday staple-top"
+  ],
+  [
+   "vitality",
+   "cloud ii® relaxed trouser - bubblegum",
+   "vitality-cloud ii relaxed-pants"
+  ],
+  [
+   "vitality",
+   "vitality basis® scoop long sleeve - dark stone",
+   "vitality-basis scoop long sleeve-top"
+  ],
+  [
+   "vitality",
+   "vitality basis® scoop long sleeve - velvet blue",
+   "vitality-basis scoop long sleeve-top"
+  ],
+  [
+   "vitality",
+   "vitality basis® scoop bra - bubblegum",
+   "vitality-basis scoop-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality basis® open long sleeve - bubblegum",
+   "vitality-basis open long sleeve-top"
+  ],
+  [
+   "vitality",
+   "vitality oversized puffer vest - bubblegum",
+   "vitality-oversized puffer vest-top"
+  ],
+  [
+   "vitality",
+   "cloud ii® contrast volley short - pretty storm",
+   "vitality-cloud ii contrast volley-shorts"
+  ],
+  [
+   "vitality",
+   "cloud ii® contrast pant - pretty storm",
+   "vitality-cloud ii contrast-pants"
+  ],
+  [
+   "vitality",
+   "cloud ii® layered tank - pretty storm",
+   "vitality-cloud ii layered tank-top"
+  ],
+  [
+   "vitality",
+   "cloud ii® layered bra - pretty storm",
+   "vitality-cloud ii layered-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality daydream® x tank - heartbreaker",
+   "vitality-daydream x tank-top"
+  ],
+  [
+   "vitality",
+   "vitality daydream® x bra - heartbreaker",
+   "vitality-daydream x-sports bra"
+  ],
+  [
+   "vitality",
+   "vitality daydream® block pant - heartbreaker",
+   "vitality-daydream block-pants"
+  ],
+  [
+   "vitality",
+   "vitality daydream® block volley short - heartbreaker",
+   "vitality-daydream block volley-shorts"
+  ],
+  [
+   "tala",
+   "oversized cocoon hoodie - americano",
+   "tala-oversized cocoon hoodie-top"
+  ],
+  [
+   "tala",
+   "tala branded logo scarf - fig",
+   "tala-branded logo scarf-other"
+  ],
+  [
+   "tala",
+   "365 core cotton boat neck top - fig",
+   "tala-365 core cotton boat neck-top"
+  ],
+  [
+   "tala",
+   "365 core cotton square cut top - fig",
+   "tala-365 core cotton square cut-top"
+  ],
+  [
+   "tala",
+   "piped cocoon zip through hoodie - fig",
+   "tala-piped cocoon zip through hoodie-top"
+  ],
+  [
+   "tala",
+   "full zip fleece jacket - americano & light fig",
+   "tala-full zip fleece jacket-top"
+  ],
+  [
+   "tala",
+   "dog tee - mistletoe print",
+   "tala-dog-top"
+  ],
+  [
+   "tala",
+   "drawstring pyjama trouser - mistletoe print",
+   "tala-drawstring pyjama-pants"
+  ],
+  [
+   "tala",
+   "lace trim pyjama tank - mistletoe print",
+   "tala-lace trim pyjama tank-top"
+  ],
+  [
+   "tala",
+   "cocoon zip through hoodie - mocha brown",
+   "tala-cocoon zip through hoodie-top"
+  ],
+  [
+   "tala",
+   "dayflex straight leg yoga pant - fig",
+   "tala-dayflex straight leg yoga-pants"
+  ],
+  [
+   "tala",
+   "dayflex seamed halter tank - fig",
+   "tala-dayflex seamed halter tank-top"
+  ],
+  [
+   "yeoreo",
+   "yeoreo livody mid-rise straight-leg pants",
+   "yeoreo-livody mid rise straight leg-pants"
+  ],
+  [
+   "yeoreo",
+   "yeoreo korestra contrast stripe halter sports bra",
+   "yeoreo-korestra contrast stripe halter-sports bra"
+  ],
+  [
+   "yeoreo",
+   "yeoreo luxflow leopard print strappy back tank",
+   "yeoreo-luxflow leopard print strappy back tank-top"
+  ],
+  [
+   "yeoreo",
+   "yeoreo livody contrast foldover straight leggings",
+   "yeoreo-livody contrast foldover straight-leggings"
+  ],
+  [
+   "yeoreo",
+   "yeoreo livody contrast layered long sleeve top",
+   "yeoreo-livody contrast layered long sleeve-top"
+  ],
+  [
+   "yeoreo",
+   "yeoreo sculprise textured seamless shorts",
+   "yeoreo-sculprise textured seamless-shorts"
+  ],
+  [
+   "yeoreo",
+   "yeoreo sculprise leopard print seamless shorts",
+   "yeoreo-sculprise leopard print seamless-shorts"
+  ],
+  [
+   "yeoreo",
+   "yeoreo luxflow high-stretch workout leggings",
+   "yeoreo-luxflow high stretch workout-leggings"
+  ],
+  [
+   "yeoreo",
+   "yeoreo sculprise textured seamless scrunch leggings",
+   "yeoreo-sculprise textured seamless scrunch-leggings"
+  ],
+  [
+   "bo tee",
+   "the travel bundle",
+   "bo tee-travel bundle-other"
+  ],
+  [
+   "bo tee",
+   "limited-edition core-bundle in midnight navy",
+   "bo tee-limited edition core bundle-other"
+  ],
+  [
+   "bo tee",
+   "limited-edition core-bundle in espresso",
+   "bo tee-limited edition core bundle-other"
+  ],
+  [
+   "bo tee",
+   "limited-edition core-bundle in grey marl/black",
+   "bo tee-limited edition core bundle in grey marl black-other"
+  ],
+  [
+   "bo tee",
+   "the gym bundle",
+   "bo tee-gym bundle-other"
+  ],
+  [
+   "bo tee",
+   "the athleisure bundle",
+   "bo tee-athleisure bundle-other"
+  ],
+  [
+   "bo tee",
+   "textured cotton button low-rise wide-leg joggers in dark grey",
+   "bo tee-textured cotton button low rise wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "zip-up hoodie in powder pink",
+   "bo tee-zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "zip-up hoodie in lavender",
+   "bo tee-zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "faux fur reversible puffer jacket in lavender",
+   "bo tee-faux fur reversible puffer jacket-top"
+  ],
+  [
+   "bo tee",
+   "zip-up hoodie in fresh mint",
+   "bo tee-zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "knit slouchy off-shoulder jumper in multi stripe",
+   "bo tee-knit slouchy off shoulder jumper-other"
+  ],
+  [
+   "bo tee",
+   "knit zip-up hoodie in multi stripe",
+   "bo tee-knit zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "knit wide-leg trousers in multi stripe",
+   "bo tee-knit wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "faux fur reversible puffer jacket in fresh mint",
+   "bo tee-faux fur reversible puffer jacket-top"
+  ],
+  [
+   "bo tee",
+   "soft active reversible sports bra in crimson check",
+   "bo tee-soft active reversible-sports bra"
+  ],
+  [
+   "bo tee",
+   "turtleneck sweatshirt in grey marl",
+   "bo tee-turtleneck sweatshirt-top"
+  ],
+  [
+   "bo tee",
+   "soft knit cardigan in grey marl",
+   "bo tee-soft knit cardigan-other"
+  ],
+  [
+   "bo tee",
+   "soft active 7/8 leggings in teal",
+   "bo tee-soft active 7 8-leggings"
+  ],
+  [
+   "bo tee",
+   "soft active reversible tank top in teal stripe",
+   "bo tee-soft active reversible tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active high-impact sports bra in teal",
+   "bo tee-soft active high impact-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active wide-leg trousers in deep crimson",
+   "bo tee-soft active wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "soft active reversible tank top in crimson check",
+   "bo tee-soft active reversible tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active reversible sports bra in teal stripe",
+   "bo tee-soft active reversible-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active reversible tank top in navy stripe",
+   "bo tee-soft active reversible tank-top"
+  ],
+  [
+   "bo tee",
+   "brushed jersey zip-up hoodie in teal stripe",
+   "bo tee-brushed jersey zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "brushed jersey zip-up hoodie in navy stripe",
+   "bo tee-brushed jersey zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "brushed jersey zip-up hoodie in midnight navy",
+   "bo tee-brushed jersey zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "turtleneck sweatshirt in midnight navy",
+   "bo tee-turtleneck sweatshirt-top"
+  ],
+  [
+   "bo tee",
+   "zip-up hoodie in midnight navy",
+   "bo tee-zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "zip-up hoodie in espresso",
+   "bo tee-zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "brushed jersey crewneck sweatshirt in teal stripe",
+   "bo tee-brushed jersey crewneck sweatshirt-top"
+  ],
+  [
+   "bo tee",
+   "brushed jersey crewneck sweatshirt in navy stripe",
+   "bo tee-brushed jersey crewneck sweatshirt-top"
+  ],
+  [
+   "bo tee",
+   "soft active reversible sports bra in navy stripe",
+   "bo tee-soft active reversible-sports bra"
+  ],
+  [
+   "bo tee",
+   "brushed jersey wide-leg trousers in midnight navy",
+   "bo tee-brushed jersey wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "brushed jersey wide-leg trousers in grey marl",
+   "bo tee-brushed jersey wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "wide-leg sweatpants in midnight navy",
+   "bo tee-wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "wide-leg sweatpants in espresso",
+   "bo tee-wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "cuffed sweatpants in grey marl",
+   "bo tee-cuffed-pants"
+  ],
+  [
+   "bo tee",
+   "sequin knit joggers in toasted oat",
+   "bo tee-sequin knit-pants"
+  ],
+  [
+   "bo tee",
+   "sequin knit zip-up hoodie in powder pink",
+   "bo tee-sequin knit zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "sequin knit zip-up hoodie in toasted oat",
+   "bo tee-sequin knit zip up hoodie-top"
+  ],
+  [
+   "bo tee",
+   "sequin knit zip-up jumper in snow",
+   "bo tee-sequin knit zip up jumper-top"
+  ],
+  [
+   "bo tee",
+   "sequin knit zip-up jumper in powder pink",
+   "bo tee-sequin knit zip up jumper-top"
+  ],
+  [
+   "bo tee",
+   "sequin knit zip-up jumper in toasted oat",
+   "bo tee-sequin knit zip up jumper-top"
+  ],
+  [
+   "bo tee",
+   "cropped hooded fur jacket in snow",
+   "bo tee-cropped hooded fur jacket-top"
+  ],
+  [
+   "bo tee",
+   "sequin knit mittens in snow",
+   "bo tee-sequin knit mittens-other"
+  ],
+  [
+   "bo tee",
+   "sequin knit joggers in powder pink",
+   "bo tee-sequin knit-pants"
+  ],
+  [
+   "bo tee",
+   "sequin knit mittens in powder pink",
+   "bo tee-sequin knit mittens-other"
+  ],
+  [
+   "bo tee",
+   "sequin knit joggers in snow",
+   "bo tee-sequin knit-pants"
+  ],
+  [
+   "bo tee",
+   "sequin knit balaclava in snow",
+   "bo tee-sequin knit balaclava-other"
+  ],
+  [
+   "bo tee",
+   "sequin knit balaclava in powder pink",
+   "bo tee-sequin knit balaclava-other"
+  ],
+  [
+   "bo tee",
+   "embroidered oversized hoodie in grey marl",
+   "bo tee-embroidered oversized hoodie-top"
+  ],
+  [
+   "bo tee",
+   "soft active low-impact sports bra in black",
+   "bo tee-soft active low impact-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active bandeau sports bra in blush marl",
+   "bo tee-soft active bandeau-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active bandeau sports bra in ivory",
+   "bo tee-soft active bandeau-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active v-waist flared leggings in grey",
+   "bo tee-soft active v waist flared-flares"
+  ],
+  [
+   "bo tee",
+   "soft jersey wrap top in coconut",
+   "bo tee-soft jersey wrap-top"
+  ],
+  [
+   "bo tee",
+   "waterproof belted oversized ski jacket in powder pink",
+   "bo tee-waterproof belted oversized ski jacket-top"
+  ],
+  [
+   "bo tee",
+   "embroidered oversized hoodie in plum",
+   "bo tee-embroidered oversized hoodie-top"
+  ],
+  [
+   "bo tee",
+   "embroidered oversized hoodie in cocoa",
+   "bo tee-embroidered oversized hoodie-top"
+  ],
+  [
+   "bo tee",
+   "knit cropped cardigan in powder blue",
+   "bo tee-knit cropped cardigan-top"
+  ],
+  [
+   "bo tee",
+   "faux-fur earmuffs in ice",
+   "bo tee-faux fur earmuffs-other"
+  ],
+  [
+   "bo tee",
+   "knit logo cropped jumper in powder pink",
+   "bo tee-knit logo cropped jumper-top"
+  ],
+  [
+   "bo tee",
+   "waterproof belted layered ski suit in ice",
+   "bo tee-waterproof belted layered ski suit-other"
+  ],
+  [
+   "bo tee",
+   "waterproof layered ski jacket in ice",
+   "bo tee-waterproof layered ski jacket-top"
+  ],
+  [
+   "bo tee",
+   "waterproof cropped oversized ski jacket in powder pink",
+   "bo tee-waterproof cropped oversized ski jacket-top"
+  ],
+  [
+   "bo tee",
+   "soft jersey wrap crop top in black",
+   "bo tee-soft jersey wrap crop-top"
+  ],
+  [
+   "bo tee",
+   "soft jersey wrap crop top in white",
+   "bo tee-soft jersey wrap crop-top"
+  ],
+  [
+   "bo tee",
+   "soft knit zip-up cropped hoodie in beige",
+   "bo tee-soft knit zip up cropped hoodie-top"
+  ],
+  [
+   "bo tee",
+   "super sculpt seamless longline camisole top in burgundy",
+   "bo tee-super sculpt seamless longline camisole-top"
+  ],
+  [
+   "bo tee",
+   "soft active contrast sports bra in classic navy",
+   "bo tee-soft active contrast-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active layered tank top in soft yellow",
+   "bo tee-soft active layered tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active layered tank top in powder pink",
+   "bo tee-soft active layered tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active wrapover contrast mini shorts in soft yellow",
+   "bo tee-soft active wrapover contrast mini-shorts"
+  ],
+  [
+   "bo tee",
+   "soft active crossover mini skort in powder pink",
+   "bo tee-soft active crossover mini-skort"
+  ],
+  [
+   "bo tee",
+   "soft active crossover mini skort in midnight",
+   "bo tee-soft active crossover mini-skort"
+  ],
+  [
+   "bo tee",
+   "seamless soft rib crossover sports bra in powder pink",
+   "bo tee-seamless soft rib crossover-sports bra"
+  ],
+  [
+   "bo tee",
+   "ribbed knit tie mini shorts in cream",
+   "bo tee-ribbed knit tie mini-shorts"
+  ],
+  [
+   "bo tee",
+   "stretch cotton jersey layered crossback bodysuit in cream",
+   "bo tee-stretch cotton jersey layered crossback-bodysuit"
+  ],
+  [
+   "bo tee",
+   "scoop-neck halterneck sports bra in cream",
+   "bo tee-scoop neck halterneck-sports bra"
+  ],
+  [
+   "bo tee",
+   "super sculpt seamless longline camisole top in lavender",
+   "bo tee-super sculpt seamless longline camisole-top"
+  ],
+  [
+   "bo tee",
+   "soft active contrast zip-up jacket in lilac",
+   "bo tee-soft active contrast zip up jacket-top"
+  ],
+  [
+   "bo tee",
+   "soft active open-back unitard in coconut",
+   "bo tee-soft active open back-bodysuit"
+  ],
+  [
+   "bo tee",
+   "terry towelling zip-up cropped sweatshirt in ivory",
+   "bo tee-terry towelling zip up cropped sweatshirt-top"
+  ],
+  [
+   "bo tee",
+   "soft active crossover pleated mini skort in coconut",
+   "bo tee-soft active crossover pleated mini-skort"
+  ],
+  [
+   "bo tee",
+   "soft active twist-front sports bra in black",
+   "bo tee-soft active twist front-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active cross-back tank top in ivory",
+   "bo tee-soft active cross back tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active contrast leggings in black",
+   "bo tee-soft active contrast-leggings"
+  ],
+  [
+   "bo tee",
+   "soft active contrast mini shorts in lemon",
+   "bo tee-soft active contrast mini-shorts"
+  ],
+  [
+   "bo tee",
+   "soft active layered sports bra in coconut",
+   "bo tee-soft active layered-sports bra"
+  ],
+  [
+   "bo tee",
+   "oversized graphic t-shirt in lemon",
+   "bo tee-oversized graphic-top"
+  ],
+  [
+   "bo tee",
+   "soft active pocket v-waist mini shorts in sky",
+   "bo tee-soft active pocket v waist mini-shorts"
+  ],
+  [
+   "bo tee",
+   "soft active cross-back sports bra in sky",
+   "bo tee-soft active cross back-sports bra"
+  ],
+  [
+   "bo tee",
+   "cut-out bodysuit in black",
+   "bo tee-cut out-bodysuit"
+  ],
+  [
+   "bo tee",
+   "cut-out longline t-shirt in lemon",
+   "bo tee-cut out longline-top"
+  ],
+  [
+   "bo tee",
+   "button-detail mid-rise shorts in dark grey",
+   "bo tee-button detail mid rise-shorts"
+  ],
+  [
+   "bo tee",
+   "terry cotton zip-up cropped hoodie in dark grey",
+   "bo tee-terry cotton zip up cropped hoodie-top"
+  ],
+  [
+   "bo tee",
+   "define luxe halterneck sports bra in bubblegum pink",
+   "bo tee-define luxe halterneck-sports bra"
+  ],
+  [
+   "bo tee",
+   "define luxe halterneck sports bra in lilac",
+   "bo tee-define luxe halterneck-sports bra"
+  ],
+  [
+   "bo tee",
+   "define luxe v-neck sports bra in mint",
+   "bo tee-define luxe v neck-sports bra"
+  ],
+  [
+   "bo tee",
+   "define luxe v-neck sports bra in lilac",
+   "bo tee-define luxe v neck-sports bra"
+  ],
+  [
+   "bo tee",
+   "define luxe halterneck tank top in black",
+   "bo tee-define luxe halterneck tank-top"
+  ],
+  [
+   "bo tee",
+   "define luxe halterneck sports bra in blue grey",
+   "bo tee-define luxe halterneck-sports bra"
+  ],
+  [
+   "bo tee",
+   "define luxe halterneck sports bra in berry",
+   "bo tee-define luxe halterneck-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active mid-rise leggings in black",
+   "bo tee-soft active mid rise-leggings"
+  ],
+  [
+   "bo tee",
+   "soft active v-waist pocket flared leggings in grey marl",
+   "bo tee-soft active v waist pocket flared-flares"
+  ],
+  [
+   "bo tee",
+   "soft active v-neck tank top in black",
+   "bo tee-soft active v neck tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active v-neck tank top in white",
+   "bo tee-soft active v neck tank-top"
+  ],
+  [
+   "bo tee",
+   "soft active v-neck sports bra in white",
+   "bo tee-soft active v neck-sports bra"
+  ],
+  [
+   "bo tee",
+   "ribbed-knit cropped shrug in lemon",
+   "bo tee-ribbed knit cropped shrug-top"
+  ],
+  [
+   "bo tee",
+   "soft cotton jersey mid-rise wide-leg joggers in baby pink",
+   "bo tee-soft cotton jersey mid rise wide leg-pants"
+  ],
+  [
+   "bo tee",
+   "cropped baby t-shirt in white",
+   "bo tee-cropped baby-top"
+  ],
+  [
+   "bo tee",
+   "soft active zip-up jacket in baby pink",
+   "bo tee-soft active zip up jacket-top"
+  ],
+  [
+   "bo tee",
+   "soft active mini shorts in hot red",
+   "bo tee-soft active mini-shorts"
+  ],
+  [
+   "bo tee",
+   "soft active v-neck sports bra in baby pink",
+   "bo tee-soft active v neck-sports bra"
+  ],
+  [
+   "bo tee",
+   "soft active mid-rise leggings in hot red",
+   "bo tee-soft active mid rise-leggings"
+  ],
+  [
+   "bo tee",
+   "super sculpt seamless leggings in black",
+   "bo tee-super sculpt seamless-leggings"
+  ],
+  [
+   "bo tee",
+   "brushed jersey elasticated mini shorts in fog grey",
+   "bo tee-brushed jersey elasticated mini-shorts"
+  ],
+  [
+   "bo tee",
+   "textured cotton jersey graphic print hoodie in white",
+   "bo tee-textured cotton jersey graphic print hoodie-top"
+  ],
+  [
+   "bo tee",
+   "soft active contrast-trim sports bra in white",
+   "bo tee-soft active contrast trim-sports bra"
+  ],
+  [
+   "bo tee",
+   "cotton fleece oversized hoodie in heather grey",
+   "bo tee-cotton fleece oversized hoodie-top"
+  ],
+  [
+   "bo tee",
+   "soft active zip-up jacket in black",
+   "bo tee-soft active zip up jacket-top"
+  ],
+  [
+   "bo tee",
+   "high waist super sculpt biker shorts in plum",
+   "bo tee-high waist super sculpt-shorts"
+  ],
+  [
+   "bo tee",
+   "high waist super sculpt biker shorts in burgundy",
+   "bo tee-high waist super sculpt-shorts"
+  ],
+  [
+   "phuture",
+   "luxana backless crop top - adriatic blue",
+   "phuture-luxana backless crop-top"
+  ],
+  [
+   "phuture",
+   "luxana backless crop top - black",
+   "phuture-luxana backless crop-top"
+  ],
+  [
+   "phuture",
+   "luxana bandeau sports bra - dark navy",
+   "phuture-luxana bandeau-sports bra"
+  ],
+  [
+   "phuture",
+   "luxana elise sports bra - vanilla cream",
+   "phuture-luxana elise-sports bra"
+  ],
+  [
+   "phuture",
+   "luxana elise sports bra - azure blue",
+   "phuture-luxana elise-sports bra"
+  ],
+  [
+   "phuture",
+   "aurasylvr sports bra - azure mist",
+   "phuture-aurasylvr-sports bra"
+  ],
+  [
+   "phuture",
+   "amara contour shorts - navy blue",
+   "phuture-amara contour-shorts"
+  ],
+  [
+   "phuture",
+   "amara contour shorts - black",
+   "phuture-amara contour-shorts"
+  ],
+  [
+   "phuture",
+   "amara contour flare leggings - black",
+   "phuture-amara contour flare-flares"
+  ],
+  [
+   "phuture",
+   "amara contour flare leggings - slate grey",
+   "phuture-amara contour flare-flares"
+  ],
+  [
+   "phuture",
+   "amara contour flare leggings - electra blue",
+   "phuture-amara contour flare-flares"
+  ],
+  [
+   "phuture",
+   "amara core sports bra - azure racer blue",
+   "phuture-amara core-sports bra"
+  ],
+  [
+   "phuture",
+   "amara core sports bra - lilac bloom",
+   "phuture-amara core-sports bra"
+  ],
+  [
+   "phuture",
+   "amara core sports bra - black",
+   "phuture-amara core-sports bra"
+  ],
+  [
+   "phuture",
+   "amara core sports bra - snowfall white",
+   "phuture-amara core-sports bra"
+  ],
+  [
+   "phuture",
+   "amara core sports bra - crimson red",
+   "phuture-amara core-sports bra"
+  ],
+  [
+   "phuture",
+   "amara synergy sports bra - magenta muse",
+   "phuture-amara synergy-sports bra"
+  ],
+  [
+   "phuture",
+   "amara synergy sports bra - snowfall white",
+   "phuture-amara synergy-sports bra"
+  ],
+  [
+   "phuture",
+   "amara synergy sports bra - electra blue",
+   "phuture-amara synergy-sports bra"
+  ],
+  [
+   "phuture",
+   "aurora x luxe sports bra - noire series",
+   "phuture-aurora x luxe-sports bra"
+  ],
+  [
+   "phuture",
+   "aurora x luxe sports bra - azure mist",
+   "phuture-aurora x luxe-sports bra"
+  ],
+  [
+   "phuture",
+   "ashana luxe leggings - noire series",
+   "phuture-ashana luxe-leggings"
+  ],
+  [
+   "phuture",
+   "ashana luxe leggings - azure mist",
+   "phuture-ashana luxe-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - azure racer blue",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - slate grey",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - magenta muse",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - snowfall white",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - indigo blue",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - lush green",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - electra blue",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "phuture",
+   "amara contour leggings - crimson red",
+   "phuture-amara contour-leggings"
+  ],
+  [
+   "sfigure",
+   "the amplify tank top leggings 2-piece set",
+   "sfigure-amplify tank 2 piece set-leggings"
+  ],
+  [
+   "sfigure",
+   "the amplify sports bra leggings 2-piece set",
+   "sfigure-amplify 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the amplify tank top shorts 2-piece set",
+   "sfigure-amplify tank 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the amplify sports bra shorts 2-piece set",
+   "sfigure-amplify 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the amplify tank top",
+   "sfigure-amplify tank-top"
+  ],
+  [
+   "sfigure",
+   "the amplify sports bra",
+   "sfigure-amplify-sports bra"
+  ],
+  [
+   "sfigure",
+   "the amplify leggings",
+   "sfigure-amplify-leggings"
+  ],
+  [
+   "sfigure",
+   "the amplify shorts",
+   "sfigure-amplify-shorts"
+  ],
+  [
+   "sfigure",
+   "the muse long sleeve t-shirt straight leg pants 2-piece set",
+   "sfigure-muse long sleeve straight leg 2 piece set-pants"
+  ],
+  [
+   "sfigure",
+   "the muse crop top straight leg pants 2-piece set",
+   "sfigure-muse crop straight leg 2 piece set-pants"
+  ],
+  [
+   "sfigure",
+   "the muse long sleeve t-shirt shorts 2-piece set",
+   "sfigure-muse long sleeve 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the muse crop top shorts 2-piece set",
+   "sfigure-muse crop 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the muse long sleeve t-shirt",
+   "sfigure-muse long sleeve-top"
+  ],
+  [
+   "sfigure",
+   "the muse crop top",
+   "sfigure-muse crop-top"
+  ],
+  [
+   "sfigure",
+   "the muse straight leg pants",
+   "sfigure-muse straight leg-pants"
+  ],
+  [
+   "sfigure",
+   "the muse shorts",
+   "sfigure-muse-shorts"
+  ],
+  [
+   "sfigure",
+   "the amplify half-zip sweatshirt",
+   "sfigure-amplify half zip sweatshirt-top"
+  ],
+  [
+   "sfigure",
+   "the alora tennis dress",
+   "sfigure-alora tennis dress-other"
+  ],
+  [
+   "sfigure",
+   "the shimmer sports bra leggings 2-piece set",
+   "sfigure-shimmer 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer layered v sports bra leggings 2-piece set",
+   "sfigure-shimmer layered v 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer sports bra shorts 2-piece set",
+   "sfigure-shimmer 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer layered v sports bra shorts 2-piece set",
+   "sfigure-shimmer layered v 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer sports bra",
+   "sfigure-shimmer-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer layered v sports bra",
+   "sfigure-shimmer layered v-sports bra"
+  ],
+  [
+   "sfigure",
+   "the shimmer leggings",
+   "sfigure-shimmer-leggings"
+  ],
+  [
+   "sfigure",
+   "the shimmer shorts",
+   "sfigure-shimmer-shorts"
+  ],
+  [
+   "sfigure",
+   "the shimmer long sleeve t-shirt leggings 2-piece set",
+   "sfigure-shimmer long sleeve 2 piece set-leggings"
+  ],
+  [
+   "sfigure",
+   "the shimmer t-shirt leggings 2-piece set",
+   "sfigure-shimmer 2 piece set-leggings"
+  ],
+  [
+   "sfigure",
+   "the shimmer long sleeve t-shirt shorts 2-piece set",
+   "sfigure-shimmer long sleeve 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the shimmer t-shirt shorts 2-piece set",
+   "sfigure-shimmer 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the shimmer long sleeve t-shirt",
+   "sfigure-shimmer long sleeve-top"
+  ],
+  [
+   "sfigure",
+   "the shimmer t-shirt",
+   "sfigure-shimmer-top"
+  ],
+  [
+   "sfigure",
+   "the savage crop top straight leg pants 2-piece set",
+   "sfigure-savage crop straight leg 2 piece set-pants"
+  ],
+  [
+   "sfigure",
+   "the savage sports bra straight leg pants 2-piece set",
+   "sfigure-savage straight leg 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the savage crop top shorts 2-piece set",
+   "sfigure-savage crop 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the savage sports bra shorts 2-piece set",
+   "sfigure-savage 2 piece set-sports bra"
+  ],
+  [
+   "sfigure",
+   "the savage crop top",
+   "sfigure-savage crop-top"
+  ],
+  [
+   "sfigure",
+   "the savage sports bra",
+   "sfigure-savage-sports bra"
+  ],
+  [
+   "sfigure",
+   "the savage straight leg pants",
+   "sfigure-savage straight leg-pants"
+  ],
+  [
+   "sfigure",
+   "the savage shorts",
+   "sfigure-savage-shorts"
+  ],
+  [
+   "sfigure",
+   "the enliven straight leg pants new colors",
+   "sfigure-enliven straight leg new colors-pants"
+  ],
+  [
+   "sfigure",
+   "the enliven halter tank top new colors",
+   "sfigure-enliven halter tank new colors-top"
+  ],
+  [
+   "sfigure",
+   "the limitless t-shirt straight leg pants 2-piece set",
+   "sfigure-limitless straight leg 2 piece set-pants"
+  ],
+  [
+   "sfigure",
+   "the limitless crop top straight leg pants 2-piece set",
+   "sfigure-limitless crop straight leg 2 piece set-pants"
+  ],
+  [
+   "sfigure",
+   "the limitless t-shirt shorts 2-piece set",
+   "sfigure-limitless 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the limitless crop top shorts 2-piece set",
+   "sfigure-limitless crop 2 piece set-shorts"
+  ],
+  [
+   "sfigure",
+   "the limitless t-shirt",
+   "sfigure-limitless-top"
+  ],
+  [
+   "sfigure",
+   "the limitless crop top",
+   "sfigure-limitless crop-top"
+  ],
+  [
+   "sfigure",
+   "the limitless straight leg pants",
+   "sfigure-limitless straight leg-pants"
+  ],
+  [
+   "sfigure",
+   "the limitless shorts",
+   "sfigure-limitless-shorts"
+  ],
+  [
+   "sfigure",
+   "the solstice long sleeve t-shirt flared leggings 2-piece set",
+   "sfigure-solstice long sleeve flared 2 piece set-flares"
+  ],
+  [
+   "sfigure",
+   "the solstice crop top flared leggings 2-piece set",
+   "sfigure-solstice crop flared 2 piece set-flares"
+  ],
+  [
+   "sfigure",
+   "the solstice long sleeve t-shirt",
+   "sfigure-solstice long sleeve-top"
+  ],
+  [
+   "sfigure",
+   "the solstice crop top",
+   "sfigure-solstice crop-top"
+  ],
+  [
+   "sfigure",
+   "the solstice flared leggings",
+   "sfigure-solstice flared-flares"
+  ],
+  [
+   "sfigure",
+   "the reveal jumpsuit",
+   "sfigure-reveal-bodysuit"
+  ],
+  [
+   "sfigure",
+   "the kinetic zip jumpsuit",
+   "sfigure-kinetic zip-bodysuit"
+  ],
+  [
+   "sfigure",
+   "the duality jumpsuit",
+   "sfigure-duality-bodysuit"
+  ],
+  [
+   "sfigure",
+   "the finesse tennis dress",
+   "sfigure-finesse tennis dress-other"
+  ],
+  [
+   "sfigure",
+   "the petal tennis dress",
+   "sfigure-petal tennis dress-other"
+  ],
+  [
+   "sfigure",
+   "the sleek tennis dress",
+   "sfigure-sleek tennis dress-other"
+  ],
+  [
+   "sfigure",
+   "the pure tennis dress",
+   "sfigure-pure tennis dress-other"
+  ],
+  [
+   "sfigure",
+   "the driftone tennis dress",
+   "sfigure-driftone tennis dress-other"
+  ],
+  [
+   "mlp",
+   "top - locket - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "top - corda - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "brassière - obi",
+   "mlp-brassiere-sports bra"
+  ],
+  [
+   "mlp",
+   "combinaison - lucia - brassière intégrée",
+   "mlp-combinaison-sports bra"
+  ],
+  [
+   "mlp",
+   "top - mira - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "top - oculus - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "brassière - oasis",
+   "mlp-brassiere-sports bra"
+  ],
+  [
+   "mlp",
+   "top - twirl - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "combinaison - calla - brassière intégrée",
+   "mlp-combinaison-sports bra"
+  ],
+  [
+   "mlp",
+   "top - braid - manche longue - brassière intégrée",
+   "mlp-top-top"
+  ],
+  [
+   "mlp",
+   "pantalon - mirage",
+   "mlp-pantalon-pants"
+  ],
+  [
+   "mlp",
+   "brassière - mirage",
+   "mlp-brassiere-sports bra"
+  ],
+  [
+   "mlp",
+   "combinaison - vesper",
+   "mlp-combinaison-other"
+  ],
+  [
+   "bombafit",
+   "energy leggings push up seamless - nero",
+   "bombafit-energy push up seamless-leggings"
+  ],
+  [
+   "bombafit",
+   "oasis fade leggings push up - festival fucsia",
+   "bombafit-oasis fade push up-leggings"
+  ],
+  [
+   "bombafit",
+   "oasis fade leggings push up - blu notte",
+   "bombafit-oasis fade push up-leggings"
+  ],
+  [
+   "bombafit",
+   "oasis fade leggings push up - acciaio",
+   "bombafit-oasis fade push up-leggings"
+  ],
+  [
+   "bombafit",
+   "oasis fade leggings push up - nero",
+   "bombafit-oasis fade push up-leggings"
+  ],
+  [
+   "bombafit",
+   "top sportivo smooth fade - festival fucsia",
+   "bombafit-sportivo smooth fade-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo smooth fade - blu notte",
+   "bombafit-sportivo smooth fade-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo smooth fade - acciaio",
+   "bombafit-sportivo smooth fade-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo smooth fade - nero",
+   "bombafit-sportivo smooth fade-top"
+  ],
+  [
+   "bombafit",
+   "palace leggings push up - blu notte",
+   "bombafit-palace push up-leggings"
+  ],
+  [
+   "bombafit",
+   "palace leggings push up - grigio soft",
+   "bombafit-palace push up-leggings"
+  ],
+  [
+   "bombafit",
+   "palace leggings push up - acciaio",
+   "bombafit-palace push up-leggings"
+  ],
+  [
+   "bombafit",
+   "top hush - grigio soft",
+   "bombafit-hush-top"
+  ],
+  [
+   "bombafit",
+   "top hush - acciaio",
+   "bombafit-hush-top"
+  ],
+  [
+   "bombafit",
+   "canottiera lily tank top - bianco",
+   "bombafit-canottiera lily tank-top"
+  ],
+  [
+   "bombafit",
+   "canottiera lily tank top - nero",
+   "bombafit-canottiera lily tank-top"
+  ],
+  [
+   "bombafit",
+   "leggings nyx push up seamless - dark burgundy",
+   "bombafit-nyx push up seamless-leggings"
+  ],
+  [
+   "bombafit",
+   "top sportivo active seamless - dark burgundy",
+   "bombafit-sportivo active seamless-top"
+  ],
+  [
+   "bombafit",
+   "leggings comfort seamless - dark burgundy",
+   "bombafit-comfort seamless-leggings"
+  ],
+  [
+   "bombafit",
+   "leggings everyday seamless - dark burgundy",
+   "bombafit-everyday seamless-leggings"
+  ],
+  [
+   "bombafit",
+   "top sportivo go seamless - dark burgundy",
+   "bombafit-sportivo go seamless-top"
+  ],
+  [
+   "bombafit",
+   "top unity seamless - rosso aurora",
+   "bombafit-unity seamless-top"
+  ],
+  [
+   "bombafit",
+   "top unity seamless - verde scuro",
+   "bombafit-unity seamless-top"
+  ],
+  [
+   "bombafit",
+   "felpa crop donna halo - marrone",
+   "bombafit-felpa crop donna halo-top"
+  ],
+  [
+   "bombafit",
+   "felpa crop donna halo - bordeaux",
+   "bombafit-felpa crop donna halo-top"
+  ],
+  [
+   "bombafit",
+   "felpa crop donna halo - bianco",
+   "bombafit-felpa crop donna halo-top"
+  ],
+  [
+   "bombafit",
+   "pantaloni tuta donna halo petite - marrone",
+   "bombafit-pantaloni tuta donna halo petite-pants"
+  ],
+  [
+   "bombafit",
+   "pantaloni tuta donna halo petite - bordeaux",
+   "bombafit-pantaloni tuta donna halo petite-pants"
+  ],
+  [
+   "bombafit",
+   "pantaloni tuta donna halo petite - bianco",
+   "bombafit-pantaloni tuta donna halo petite-pants"
+  ],
+  [
+   "bombafit",
+   "top sportivo axis - blu notte",
+   "bombafit-sportivo axis-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo axis - grigio soft",
+   "bombafit-sportivo axis-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo axis - acciaio",
+   "bombafit-sportivo axis-top"
+  ],
+  [
+   "bombafit",
+   "palace leggings push up - nero",
+   "bombafit-palace push up-leggings"
+  ],
+  [
+   "bombafit",
+   "top sportivo axis - bianco",
+   "bombafit-sportivo axis-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo axis - nero",
+   "bombafit-sportivo axis-top"
+  ],
+  [
+   "bombafit",
+   "top hush - nero",
+   "bombafit-hush-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo smash padel - beige",
+   "bombafit-sportivo smash padel-top"
+  ],
+  [
+   "bombafit",
+   "gonna sportiva padel circle - rosa",
+   "bombafit-gonna sportiva padel circle-other"
+  ],
+  [
+   "bombafit",
+   "gonna sportiva padel circle - verde",
+   "bombafit-gonna sportiva padel circle-other"
+  ],
+  [
+   "bombafit",
+   "gonna sportiva padel circle - nero",
+   "bombafit-gonna sportiva padel circle-other"
+  ],
+  [
+   "bombafit",
+   "top sportivo circle padel - rosa",
+   "bombafit-sportivo circle padel-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo circle padel - verde",
+   "bombafit-sportivo circle padel-top"
+  ],
+  [
+   "bombafit",
+   "top sportivo circle padel - nero",
+   "bombafit-sportivo circle padel-top"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin long sleeve scoop neck top",
+   "dfyne-origin long sleeve scoop neck-top"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin halter bra",
+   "dfyne-origin halter-sports bra"
+  ],
+  [
+   "dfyne",
+   "origin capris",
+   "dfyne-origin capris-leggings"
+  ],
+  [
+   "dfyne",
+   "origin long sleeve scoop neck top",
+   "dfyne-origin long sleeve scoop neck-top"
+  ],
+  [
+   "dfyne",
+   "origin capris",
+   "dfyne-origin capris-leggings"
+  ],
+  [
+   "dfyne",
+   "origin wide leg pants",
+   "dfyne-origin wide leg-pants"
+  ],
+  [
+   "dfyne",
+   "impact shorts | 4.5\"",
+   "dfyne-impact-shorts"
+  ],
+  [
+   "dfyne",
+   "origin wide leg pants",
+   "dfyne-origin wide leg-pants"
+  ],
+  [
+   "dfyne",
+   "impact shorts | 4.5\"",
+   "dfyne-impact-shorts"
+  ],
+  [
+   "dfyne",
+   "impact scoop neck top",
+   "dfyne-impact scoop neck-top"
+  ],
+  [
+   "dfyne",
+   "impact scoop neck bra",
+   "dfyne-impact scoop neck-sports bra"
+  ],
+  [
+   "dfyne",
+   "revive graphic hoodie",
+   "dfyne-revive graphic hoodie-top"
+  ],
+  [
+   "dfyne",
+   "revive oversized graphic tee",
+   "dfyne-revive oversized graphic-top"
+  ],
+  [
+   "dfyne",
+   "revive graphic wide leg jogger",
+   "dfyne-revive graphic wide leg-pants"
+  ],
+  [
+   "dfyne",
+   "impact long sleeve one piece",
+   "dfyne-impact long sleeve one piece-top"
+  ],
+  [
+   "dfyne",
+   "claw clip",
+   "dfyne-claw clip-other"
+  ],
+  [
+   "dfyne",
+   "claw clip",
+   "dfyne-claw clip-other"
+  ],
+  [
+   "dfyne",
+   "claw clip",
+   "dfyne-claw clip-other"
+  ],
+  [
+   "dfyne",
+   "seamless thong",
+   "dfyne-seamless thong-other"
+  ]
+ ],
+ "totals": {
+  "brands_ok": 45,
+  "new_products": 1539,
+  "new_collections": 0,
+  "new_colours": 0,
+  "new_measurements": 2044,
+  "new_variants": 6244,
+  "changed": 16847,
+  "price_changed": 16405,
+  "missing": 2250,
+  "discontinued": 0
+ }
+}
