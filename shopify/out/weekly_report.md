@@ -1,6 +1,6 @@
 # Weekly brand check 2026-12-18
 
-Compared with nothing (first check).
+Compared with 2026-12-18.
 
 - New products: 0
 - Gone: 0
