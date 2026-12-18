@@ -195,6 +195,7 @@ def run(g, dry=False, out=OUT, state=STATE):
     imports = load_json(out + '/imports.json', [])               # brands loaded from hand-saved files
     good += [b for b in imports if b not in good]
     for b in imports: errors.pop(key_brand(b), None)
+    stamps = {**load_json(state + '/imports.json', {}), **load_json(out + '/imports_state.json', {})}
     misses, kept_out = load_json(state + '/misses.json', {}), set(load_json(state + '/kept_out.json', []))
 
     items = Tab(g, 'collections', 'collection_items', ['item_id', 'collection_id', 'brand_id', 'status', 'product_line', 'product_type', 'source_product_id',
@@ -326,7 +327,7 @@ def run(g, dry=False, out=OUT, state=STATE):
         for (bb, pid), i in row.items():
             if bb != b or pid in scr or I['status'][i] != 'live': continue
             k = f'{b}|{pid}'; first = misses.setdefault(k, TODAY); st['missing'] += 1
-            if first != TODAY:
+            if first < (stamps[slug][:10] if slug in imports and slug in stamps else TODAY):      # a hand-saved file counts as one check
                 items.set('status', i, 'discontinued'); st['discontinued'] += 1; touched.add(I['collection_id'][i]); misses.pop(k)
         rep['brands'][b] = dict(st); done.append((slug, b, st))
 
