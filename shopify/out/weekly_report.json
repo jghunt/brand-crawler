@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-18",
+ "since": null,
+ "brands": {},
+ "not_checked": {
+  "dfyne": "HTTP 403",
+  "alphalete": "HTTP 403",
+  "nvgtn": "HTTP 401"
+ },
+ "first_time": [
+  [
+   "crzyoga",
+   885
+  ],
+  [
+   "aybl",
+   1154
+  ],
+  [
+   "heroismo",
+   135
+  ],
+  [
+   "thrivin",
+   464
+  ],
+  [
+   "lzloff",
+   90
+  ],
+  [
+   "dragonfly",
+   80
+  ],
+  [
+   "fleo",
+   662
+  ],
+  [
+   "born primitive",
+   612
+  ],
+  [
+   "pursue fitness",
+   652
+  ],
+  [
+   "bombshell",
+   440
+  ],
+  [
+   "aurola",
+   89
+  ],
+  [
+   "buffbunny",
+   1012
+  ],
+  [
+   "doyoueven",
+   115
+  ],
+  [
+   "oner active",
+   2261
+  ],
+  [
+   "ryderwear",
+   1382
+  ],
+  [
+   "csb",
+   609
+  ],
+  [
+   "kamo",
+   233
+  ],
+  [
+   "lndr",
+   359
+  ],
+  [
+   "teveo",
+   2301
+  ],
+  [
+   "alo",
+   2462
+  ],
+  [
+   "bellerive",
+   99
+  ],
+  [
+   "solbrace",
+   126
+  ],
+  [
+   "luveon",
+   15
+  ],
+  [
+   "aeon",
+   510
+  ],
+  [
+   "adanola",
+   900
+  ],
+  [
+   "set active",
+   729
+  ],
+  [
+   "splits59",
+   679
+  ],
+  [
+   "girlfriend",
+   156
+  ],
+  [
+   "vitality",
+   769
+  ],
+  [
+   "boombooty",
+   44
+  ],
+  [
+   "tala",
+   1205
+  ],
+  [
+   "optive",
+   91
+  ],
+  [
+   "yeoreo",
+   209
+  ],
+  [
+   "bo tee",
+   953
+  ],
+  [
+   "powerlete",
+   151
+  ],
+  [
+   "phuture",
+   225
+  ],
+  [
+   "sfigure",
+   1006
+  ],
+  [
+   "lympa",
+   50
+  ],
+  [
+   "mlp",
+   138
+  ],
+  [
+   "fernfitness",
+   187
+  ],
+  [
+   "ironfit",
+   13
+  ],
+  [
+   "bombafit",
+   557
+  ],
+  [
+   "rfrm",
+   31
+  ]
+ ],
+ "totals": {
+  "new": 0,
+  "gone": 0,
+  "price_down": 0,
+  "price_up": 0
+ },
+ "new_brands": [],
+ "last_update": {
+  "date": "2026-12-18",
+  "totals": {
+   "brands_ok": 43,
+   "new_products": 0,
+   "new_collections": 0,
+   "new_colours": 0,
+   "new_measurements": 0,
+   "new_variants": 0,
+   "changed": 39,
+   "price_changed": 39,
+   "missing": 1907,
+   "discontinued": 0
+  }
+ }
+}
