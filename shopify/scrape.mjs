@@ -24,6 +24,7 @@ for(const x of all){
  const opt=n=>{const o=(x.options||[]).find(o=>n.test(o.name));return o?o.values:[]};
  let cols=opt(/colou?r|farbe|couleur|shade/i); const sizes=opt(/size|größe|taille/i);
  if(!cols.length){const m=t.match(/\s[-–—|]\s([^-–—|]+)$/); if(m && !/seam|waist|rise|back|neck|pocket|scrunch|flare|lift/i.test(m[1])) cols=[m[1].trim()];}
+ if(!cols.length){const g=tags.map(t=>t.match(/^sapg::.*::(.+)$/i)).find(Boolean); if(g) cols=[g[1].trim()];}   // DFYNE keeps the colour in a tag
  const pr=x.variants.map(v=>+v.price), cmp=x.variants.map(v=>+(v.compare_at_price||0));
  const pc=Math.min(...pr), pf=Math.max(Math.max(...cmp),Math.max(...pr));
  const body=(x.body_html||'').replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/g,' ').replace(/\s+/g,' ').trim();
@@ -38,6 +39,14 @@ for(const x of all){
 }
 return out}
 const brands=JSON.parse(fs.readFileSync(new URL('./brands.json',import.meta.url)));
+// --file <brand_id> <products.json ...>: read pages the owner saved in his own browser (brands that refuse the crawler)
+if(process.argv[2]==='--file'){
+ const cfg=brands.find(b=>b.brand===process.argv[3]); if(!cfg){console.error('unknown brand',process.argv[3]);process.exit(2)}
+ const seen=new Map(); for(const f of process.argv.slice(4)){for(const x of (JSON.parse(fs.readFileSync(f,'utf8')).products||[])) if(!seen.has(x.id)) seen.set(x.id,x)}
+ for(const x of seen.values()){x.variants=x.variants||[];x.tags=Array.isArray(x.tags)?x.tags:String(x.tags||'').split(/,\s*/)}
+ const all=[...seen.values()].filter(x=>x.variants.length), rows=rowsFor(cfg,all);
+ fs.writeFileSync(new URL(`./out/items_${cfg.brand}.tsv`,import.meta.url),[HEAD,...rows].map(r=>r.join('\t')).join('\n'));
+ console.log('imported',cfg.brand,all.length,rows.length); process.exit(0)}
 const pick=process.argv.slice(2); const log=[];
 for(const cfg of brands.filter(b=>!pick.length||pick.includes(b.brand))){
  try{let all=[];for(let p=1;p<80;p++){const j=await getJSON(`${cfg.origin}${cfg.prefix||''}/products.json?limit=250&page=${p}`);if(!j.products||!j.products.length)break;all.push(...j.products);await sleep(3000)}
