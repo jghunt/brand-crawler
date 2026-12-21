@@ -1,9 +1,9 @@
 [
  {
   "brand": "crzyoga",
-  "products": 1142,
-  "rows": 885,
-  "blend": 883
+  "products": 1216,
+  "rows": 949,
+  "blend": 947
  },
  {
   "brand": "dfyne",
@@ -11,9 +11,9 @@
  },
  {
   "brand": "aybl",
-  "products": 1922,
-  "rows": 1154,
-  "blend": 1154
+  "products": 1934,
+  "rows": 1165,
+  "blend": 1165
  },
  {
   "brand": "heroismo",
@@ -41,7 +41,7 @@
  },
  {
   "brand": "fleo",
-  "products": 671,
+  "products": 670,
   "rows": 663,
   "blend": 2
  },
@@ -87,15 +87,15 @@
  },
  {
   "brand": "oner-active",
-  "products": 2370,
-  "rows": 2278,
+  "products": 2282,
+  "rows": 2191,
   "blend": 686
  },
  {
   "brand": "ryderwear",
-  "products": 2018,
-  "rows": 1430,
-  "blend": 1210
+  "products": 2021,
+  "rows": 1434,
+  "blend": 1214
  },
  {
   "brand": "csb",
@@ -105,7 +105,9 @@
  },
  {
   "brand": "nvgtn",
-  "error": "HTTP 401"
+  "products": 1262,
+  "rows": 1259,
+  "blend": 1248
  },
  {
   "brand": "kamo",
@@ -127,8 +129,8 @@
  },
  {
   "brand": "alo",
-  "products": 4240,
-  "rows": 3449,
+  "products": 4163,
+  "rows": 3379,
   "blend": 11
  },
  {
@@ -175,14 +177,14 @@
  },
  {
   "brand": "girlfriend",
-  "products": 163,
-  "rows": 156,
+  "products": 79,
+  "rows": 72,
   "blend": 0
  },
  {
   "brand": "vitality",
-  "products": 917,
-  "rows": 770,
+  "products": 918,
+  "rows": 771,
   "blend": 8
  },
  {
@@ -205,15 +207,15 @@
  },
  {
   "brand": "yeoreo",
-  "products": 213,
-  "rows": 209,
-  "blend": 207
+  "products": 216,
+  "rows": 212,
+  "blend": 210
  },
  {
   "brand": "bo-tee",
-  "products": 1075,
-  "rows": 970,
-  "blend": 441
+  "products": 1072,
+  "rows": 969,
+  "blend": 440
  },
  {
   "brand": "powerlete",
@@ -223,15 +225,15 @@
  },
  {
   "brand": "phuture",
-  "products": 294,
-  "rows": 246,
-  "blend": 52
+  "products": 293,
+  "rows": 245,
+  "blend": 51
  },
  {
   "brand": "sfigure",
-  "products": 1035,
-  "rows": 1006,
-  "blend": 1001
+  "products": 1038,
+  "rows": 1009,
+  "blend": 1004
  },
  {
   "brand": "lympa",
@@ -241,9 +243,9 @@
  },
  {
   "brand": "mlp",
-  "products": 145,
-  "rows": 143,
-  "blend": 107
+  "products": 146,
+  "rows": 144,
+  "blend": 113
  },
  {
   "brand": "fernfitness",
