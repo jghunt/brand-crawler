@@ -1,18 +1,2686 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "since": "2026-12-18",
- "brands": {},
+ "brands": {
+  "crzyoga": {
+   "new": [
+    [
+     "stretch high-rise shorts with pockets 2.5\"",
+     9,
+     9,
+     "eur",
+     "https://eu.crzyoga.com/products/rs163pu1",
+     "shorts"
+    ],
+    [
+     "butterluxe double lined square neck tank",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/r873pu801",
+     "top"
+    ],
+    [
+     "sunshine high rise fast dry swim shorts 3''",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/ry017spu1qsc",
+     "shorts"
+    ],
+    [
+     "feathery-fit soft high rise 2 in 1 dolphin shorts 3''",
+     21,
+     21,
+     "eur",
+     "https://eu.crzyoga.com/products/rs39bpu1",
+     "shorts"
+    ],
+    [
+     "pima cotton loose fit short sleeve",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/r833hpu801",
+     "top"
+    ],
+    [
+     "butterluxe criss cross back built-in bra tanks",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/h234pu1",
+     "sports bra"
+    ],
+    [
+     "butterluxe high rise mini flare legging 32\"",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs140pu801",
+     "flares"
+    ],
+    [
+     "amenity double raw hem sweatshirt",
+     28,
+     28,
+     "eur",
+     "https://eu.crzyoga.com/products/rz66pu801",
+     "top"
+    ],
+    [
+     "fleece lined oversized button down jacket",
+     16,
+     16,
+     "eur",
+     "https://eu.crzyoga.com/products/rz65pu1",
+     "top"
+    ],
+    [
+     "fleece lined straight leg sweatpant 30''",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs137pu801",
+     "pants"
+    ],
+    [
+     "no front seam lift butt shorts 3\"",
+     6,
+     6,
+     "eur",
+     "https://eu.crzyoga.com/products/r613a3pu1",
+     "shorts"
+    ],
+    [
+     "butterluxe double lined scoop neck tank",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h232pu802",
+     "top"
+    ],
+    [
+     "butterluxe high rise flare legging 29\"",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs117s29pu801",
+     "flares"
+    ],
+    [
+     "butterluxe high rise flare legging 29\"",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs117s29pu1qsc",
+     "flares"
+    ],
+    [
+     "faux leather no front seam legging 28''",
+     28,
+     28,
+     "eur",
+     "https://eu.crzyoga.com/products/r603s28pu801",
+     "leggings"
+    ],
+    [
+     "butterluxe crossover flare legging 31''",
+     21,
+     21,
+     "eur",
+     "https://eu.crzyoga.com/products/rs103spu1qsc",
+     "flares"
+    ],
+    [
+     "butterluxe v cross waist legging 23\"",
+     10,
+     12,
+     "eur",
+     "https://eu.crzyoga.com/products/r596a23pu1",
+     "leggings"
+    ],
+    [
+     "butterluxe high rise flare legging 32\"",
+     21,
+     21,
+     "eur",
+     "https://eu.crzyoga.com/products/rs117a32pu801",
+     "flares"
+    ],
+    [
+     "butterluxe yoga shorts 10''",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/r583a10pu1",
+     "shorts"
+    ],
+    [
+     "butterluxe yoga origin legging 19''",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/r583a19pu1qsc",
+     "leggings"
+    ],
+    [
+     "butterluxe waist length built in bra tank",
+     28,
+     28,
+     "eur",
+     "https://eu.crzyoga.com/products/r837pu1qsc",
+     "sports bra"
+    ],
+    [
+     "butterluxe u back longline bra",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h203pu801",
+     "sports bra"
+    ],
+    [
+     "pima cotton round neck short sleeve",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/r748apu801",
+     "top"
+    ],
+    [
+     "cotton terry full zip hoodies thumb holes",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/rz01spu1",
+     "top"
+    ],
+    [
+     "on the travel pants with pockets 29''",
+     8,
+     8,
+     "eur",
+     "https://eu.crzyoga.com/products/r401t29pu1",
+     "pants"
+    ],
+    [
+     "brushed nakedfeel pocket legging 25''",
+     15,
+     17,
+     "eur",
+     "https://eu.crzyoga.com/products/r601s25pu1",
+     "leggings"
+    ],
+    [
+     "brushed nakedfeel origin shorts 4''",
+     10,
+     10,
+     "eur",
+     "https://eu.crzyoga.com/products/r600s4pu1",
+     "shorts"
+    ],
+    [
+     "brushed nakedfeel longline adjustable bra",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h191pu801",
+     "sports bra"
+    ],
+    [
+     "sunshine drawstring bikini bottom 3''",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/ry011pu801",
+     "bikini bottom"
+    ],
+    [
+     "sunshine side tie adjustable bikini bottom",
+     16,
+     16,
+     "eur",
+     "https://eu.crzyoga.com/products/ry008pu802",
+     "bikini bottom"
+    ],
+    [
+     "sunshine low rise bikini bottom",
+     16,
+     16,
+     "eur",
+     "https://eu.crzyoga.com/products/ry006pu801",
+     "bikini bottom"
+    ],
+    [
+     "sunshine lace up strappy bikini top",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/ry002pu801",
+     "bikini top"
+    ],
+    [
+     "nakedfeel origin legging 25''",
+     14,
+     16,
+     "eur",
+     "https://eu.crzyoga.com/products/r009apu1",
+     "leggings"
+    ],
+    [
+     "hugged feel legging 28'' - high compression",
+     16,
+     25,
+     "eur",
+     "https://eu.crzyoga.com/products/r439pu801",
+     "leggings"
+    ],
+    [
+     "hugged feel legging 25'' - high compression",
+     25,
+     25,
+     "eur",
+     "https://eu.crzyoga.com/products/r448pu801",
+     "leggings"
+    ],
+    [
+     "butterluxe secretsculpt v-contour legging 25\"",
+     35,
+     35,
+     "eur",
+     "https://eu.crzyoga.com/products/r639pu1",
+     "leggings"
+    ],
+    [
+     "butterluxe softness mold bra tank",
+     35,
+     35,
+     "eur",
+     "https://eu.crzyoga.com/products/h269pu1",
+     "sports bra"
+    ],
+    [
+     "modal crew neck ribbed short sleeve",
+     10,
+     10,
+     "eur",
+     "https://eu.crzyoga.com/products/r885pu1",
+     "top"
+    ],
+    [
+     "butterlift no front seam scrunch butt shorts",
+     15,
+     15,
+     "eur",
+     "https://eu.crzyoga.com/products/r623pu1",
+     "shorts"
+    ],
+    [
+     "butterlift® high rise pocket pant 31\"",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs123a31pu1qsc",
+     "pants"
+    ],
+    [
+     "butterluxe-light v neck longline sports bra",
+     15,
+     15,
+     "eur",
+     "https://eu.crzyoga.com/products/h258pu1",
+     "sports bra"
+    ],
+    [
+     "nakedfeel double lined triangle strappy sports bra",
+     21,
+     21,
+     "eur",
+     "https://eu.crzyoga.com/products/h259pu1",
+     "sports bra"
+    ],
+    [
+     "butterluxe long sleeve athletic romper 4''",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/rb026pu1",
+     "bodysuit"
+    ],
+    [
+     "cloudweight double lined pocket midi dress",
+     28,
+     28,
+     "eur",
+     "https://eu.crzyoga.com/products/rq006pu1",
+     "other"
+    ],
+    [
+     "cloudweight crewneck side slit short sleeve",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/r877pu801",
+     "top"
+    ],
+    [
+     "butterluxe v neck longline sports bra",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h230pu801",
+     "sports bra"
+    ],
+    [
+     "stretch casual pockets pants 30.5”",
+     8,
+     8,
+     "eur",
+     "https://eu.crzyoga.com/products/rs127pu1",
+     "pants"
+    ],
+    [
+     "butterluxe v neck waist-length tank racerback",
+     20,
+     20,
+     "eur",
+     "https://eu.crzyoga.com/products/r857pu1",
+     "top"
+    ],
+    [
+     "butterluxe built in bra halter tank",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h228pu801",
+     "sports bra"
+    ],
+    [
+     "sunshine high rise bikini bottom",
+     19,
+     19,
+     "eur",
+     "https://eu.crzyoga.com/products/ry024pu801",
+     "bikini bottom"
+    ],
+    [
+     "feathery-fit soft 2 in 1 flowy high rise shorts",
+     25,
+     25,
+     "eur",
+     "https://eu.crzyoga.com/products/rs120pu801",
+     "shorts"
+    ],
+    [
+     "butterluxe high waist wide leg pants with pockets 23''",
+     6,
+     6,
+     "eur",
+     "https://eu.crzyoga.com/products/rs116pu1",
+     "pants"
+    ],
+    [
+     "flex sculpt racerback u neck sports bra",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/h221pu1",
+     "sports bra"
+    ],
+    [
+     "butterluxe y racerback thin strap bra",
+     15,
+     15,
+     "eur",
+     "https://eu.crzyoga.com/products/h218pu801",
+     "sports bra"
+    ],
+    [
+     "feathery-fit soft mid rise split lined shorts 4''",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/rs39spu801",
+     "shorts"
+    ],
+    [
+     "butterluxe waist length  racerback tank",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/r852wpu1qsc",
+     "top"
+    ],
+    [
+     "butterluxe high rise jogger 27\"",
+     33,
+     33,
+     "eur",
+     "https://eu.crzyoga.com/products/rs111pu802",
+     "pants"
+    ],
+    [
+     "butterluxe softness longline mold bra",
+     28,
+     28,
+     "eur",
+     "https://eu.crzyoga.com/products/h213pu1qsc",
+     "sports bra"
+    ],
+    [
+     "butterluxe y back longline bra",
+     24,
+     24,
+     "eur",
+     "https://eu.crzyoga.com/products/h178spu801",
+     "sports bra"
+    ],
+    [
+     "butterluxe hip length  racerback tank",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/r703hpu801",
+     "top"
+    ],
+    [
+     "butterluxe pocket yoga shorts 5''",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/r590a5pu1qsc",
+     "shorts"
+    ],
+    [
+     "butterluxe yoga origin legging 26.5''",
+     7,
+     7,
+     "eur",
+     "https://eu.crzyoga.com/products/r583a26pu1",
+     "leggings"
+    ],
+    [
+     "butterluxe v neck built in bra tank",
+     21,
+     21,
+     "eur",
+     "https://eu.crzyoga.com/products/h174cpu1",
+     "sports bra"
+    ],
+    [
+     "nakedfeel cross back bra (4 straps)",
+     22,
+     22,
+     "eur",
+     "https://eu.crzyoga.com/products/h146pu1qsc",
+     "sports bra"
+    ]
+   ],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 2,
+   "best_drop_pct": 0
+  },
+  "aybl": {
+   "new": [
+    [
+     "form straight leg joggers - deep mulberry",
+     56,
+     56,
+     "eur",
+     "https://eu.aybl.com/products/form-straight-leg-joggers-deep-mulberry",
+     "pants"
+    ],
+    [
+     "form straight leg joggers - coffee bean",
+     56,
+     56,
+     "eur",
+     "https://eu.aybl.com/products/form-straight-leg-joggers-coffee-bean",
+     "pants"
+    ],
+    [
+     "form straight leg joggers - muted navy",
+     56,
+     56,
+     "eur",
+     "https://eu.aybl.com/products/form-straight-leg-joggers-muted-navy",
+     "pants"
+    ],
+    [
+     "form hoodie - deep mulberry",
+     52,
+     52,
+     "eur",
+     "https://eu.aybl.com/products/form-hoodie-deep-mulberry",
+     "top"
+    ],
+    [
+     "form hoodie - coffee bean",
+     52,
+     52,
+     "eur",
+     "https://eu.aybl.com/products/form-hoodie-coffee-bean",
+     "top"
+    ],
+    [
+     "form hoodie - muted navy",
+     52,
+     52,
+     "eur",
+     "https://eu.aybl.com/products/form-hoodie-muted-navy",
+     "top"
+    ],
+    [
+     "form hoodie - black",
+     52,
+     52,
+     "eur",
+     "https://eu.aybl.com/products/form-hoodie-black",
+     "top"
+    ],
+    [
+     "form zip up jacket - muted navy",
+     46,
+     46,
+     "eur",
+     "https://eu.aybl.com/products/form-zip-up-jacket-muted-navy",
+     "top"
+    ],
+    [
+     "form zip up jacket - deep mulberry",
+     46,
+     46,
+     "eur",
+     "https://eu.aybl.com/products/form-zip-up-jacket-deep-mulberry",
+     "top"
+    ],
+    [
+     "form zip up jacket - coffee bean",
+     46,
+     46,
+     "eur",
+     "https://eu.aybl.com/products/form-zip-up-jacket-coffee-bean",
+     "top"
+    ],
+    [
+     "form zip up jacket - black",
+     46,
+     46,
+     "eur",
+     "https://eu.aybl.com/products/form-zip-up-jacket-black",
+     "top"
+    ]
+   ],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "thrivin": {
+   "new": [],
+   "gone": [],
+   "price_down": 74,
+   "price_up": 0,
+   "best_drop_pct": 6
+  },
+  "dragonfly": {
+   "new": [],
+   "gone": [],
+   "price_down": 14,
+   "price_up": 0,
+   "best_drop_pct": 5
+  },
+  "born primitive": {
+   "new": [],
+   "gone": [],
+   "price_down": 162,
+   "price_up": 1,
+   "best_drop_pct": 50
+  },
+  "oner active": {
+   "new": [
+    [
+     "mellow™ motion crew neck mid top | plum brown",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-mid-top-plum-brown",
+     "top"
+    ]
+   ],
+   "gone": [
+    [
+     "easylift™ halter bralette | black",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/easylift-halter-bralette-with-grey-logo-black",
+     "sports bra"
+    ],
+    [
+     "cotton vintage lounge wide leg joggers | washed minky",
+     31,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/cotton-vintage-lounge-wide-leg-joggers-washed-minky",
+     "pants"
+    ],
+    [
+     "unifiedmove™ wrap flared pants | black",
+     25.6,
+     64,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-wrap-flared-bottoms-with-reflective-logo-black",
+     "flares"
+    ],
+    [
+     "unifiedmove™ wrap leggings | coal",
+     24,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-wrap-leggings-with-reflective-logo-coal",
+     "leggings"
+    ],
+    [
+     "oner seamless fitted long sleeve regular top | soft black",
+     22.5,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/oner-seamless-fitted-long-sleeve-regular-top-soft-black",
+     "top"
+    ],
+    [
+     "foundations all season joggers | pastel yellow",
+     27.5,
+     55,
+     "eur",
+     "https://de.oneractive.com/products/foundations-all-season-joggers-pastel-yellow",
+     "pants"
+    ],
+    [
+     "unifiedmove™ pocket leggings with bonding | black",
+     24.8,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-pocket-leggings-with-bonding-with-reflective-logo-black",
+     "leggings"
+    ],
+    [
+     "softmotion™ longline sports bra | white",
+     24,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-longline-sports-bra-with-grey-logo-white",
+     "sports bra"
+    ],
+    [
+     "softmotion™ longline sports bra | warm sand",
+     24,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-longline-sports-bra-with-white-logo-warm-sand",
+     "sports bra"
+    ],
+    [
+     "unifiedmove™ pocket leggings with bonding | 70% cocoa",
+     24.8,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-pocket-leggings-with-bonding-with-reflective-logo-70-cocoa",
+     "leggings"
+    ],
+    [
+     "foundations oversized oner girlfriend hoodie | racing green",
+     27.2,
+     68,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-hoodie-racing-green",
+     "top"
+    ],
+    [
+     "enhancelift™ seamless minimal halter neck bralette | blackberry purple",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/enhancelift-seamless-minimal-halter-neck-bralette-with-grey-logo-blackberry-purple",
+     "sports bra"
+    ],
+    [
+     "unifiedmove™ v front mid rise leggings | black",
+     24,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-v-front-mid-rise-leggings-with-reflective-logo-black",
+     "leggings"
+    ],
+    [
+     "softmotion™ straight leg pants | ruby red",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-straight-leg-bottoms-with-grey-logo-ruby-red",
+     "pants"
+    ],
+    [
+     "softmotion™ straight leg pants | slate blue",
+     26.4,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-straight-leg-bottoms-with-white-logo-slate-blue",
+     "pants"
+    ],
+    [
+     "softmotion™ jacket | rose pink",
+     24.8,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-jacket-with-white-logo-rose-pink",
+     "top"
+    ],
+    [
+     "softmotion™ halter neck all in one short | fiery red",
+     36,
+     90,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-halter-neck-all-in-one-short-with-white-logo-fiery-red",
+     "bodysuit"
+    ],
+    [
+     "softmotion™ high neck mid tank top | white",
+     15.2,
+     38,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-neck-mid-vest-white",
+     "top"
+    ],
+    [
+     "softmotion™ bralette | iced green",
+     16.8,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-bralette-with-white-logo-iced-green",
+     "sports bra"
+    ],
+    [
+     "mellow™ rib oner embroidered square neck tank top with built in bra shelf | light grey marl",
+     19.2,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/mellow-rib-oner-embroidered-square-neck-vest-with-built-in-bra-shelf-light-grey-marl",
+     "sports bra"
+    ],
+    [
+     "mellow™ rib oner embroidered square neck mid tank top with built in bra shelf | white",
+     17.6,
+     44,
+     "eur",
+     "https://de.oneractive.com/products/mellow-rib-oner-embroidered-square-neck-mid-vest-with-built-in-bra-shelf-white",
+     "sports bra"
+    ],
+    [
+     "fleece vest with chest pocket | heather grey",
+     40,
+     80,
+     "eur",
+     "https://de.oneractive.com/products/fleece-gilet-with-chest-pocket-heather-grey",
+     "top"
+    ],
+    [
+     "effortlesslift™ seamless flared pants | black",
+     26.4,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/effortlesslift-seamless-flared-bottoms-with-white-logo-black",
+     "flares"
+    ],
+    [
+     "effortlesslift™ seamless shorts | ocean blue",
+     19.2,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/effortlesslift-seamless-shorts-with-white-logo-ocean-blue",
+     "shorts"
+    ],
+    [
+     "effortlesslift™ seamless halter neck sports bra | arctic blue",
+     15.2,
+     38,
+     "eur",
+     "https://de.oneractive.com/products/effortlesslift-seamless-halter-neck-sports-bra-with-white-logo-arctic-blue",
+     "sports bra"
+    ],
+    [
+     "at home night bottoms | burnt maroon red",
+     19.2,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/at-home-night-bottoms-burnt-maroon-red",
+     "leggings"
+    ],
+    [
+     "mid weight relaxed zip up hoodie | chalk pink",
+     24.8,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/mid-weight-relaxed-zip-through-hoodie-chalk-pink",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck mid top | dark khaki",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-mid-top-dark-khaki",
+     "top"
+    ],
+    [
+     "softmotion™ high neck sports bra | true blue",
+     18,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-neck-sports-bra-with-white-logo-true-blue",
+     "sports bra"
+    ],
+    [
+     "foundations oversized oner girlfriend sweatshirt | chalk pink",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-sweatshirt-chalk-pink",
+     "top"
+    ],
+    [
+     "oversized oner girlfriend washed t-shirt | black",
+     18,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/oversized-oner-girlfriend-washed-t-shirt-black",
+     "top"
+    ],
+    [
+     "mid weight relaxed hoodie | light grey marl",
+     22,
+     55,
+     "eur",
+     "https://de.oneractive.com/products/mid-weight-relaxed-hoodie-light-grey-marl",
+     "top"
+    ],
+    [
+     "mid weight relaxed hoodie | dusty purple",
+     22,
+     55,
+     "eur",
+     "https://de.oneractive.com/products/mid-weight-relaxed-hoodie-dusty-purple",
+     "top"
+    ],
+    [
+     "oversized oner girlfriend washed t-shirt | chalk pink",
+     18,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/oversized-oner-girlfriend-washed-t-shirt-chalk-pink",
+     "top"
+    ],
+    [
+     "easylift™ ultra minimal bralette | true blue",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/easylift-ultra-minimal-bralette-with-white-logo-true-blue",
+     "sports bra"
+    ],
+    [
+     "cotton fitted tank top | alpine green",
+     11.2,
+     28,
+     "eur",
+     "https://de.oneractive.com/products/cotton-fitted-vest-with-grey-logo-alpine-green",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck mid top | racing green",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-mid-top-racing-green",
+     "top"
+    ],
+    [
+     "foundations oversized oner girlfriend hoodie | chalk pink",
+     27.2,
+     68,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-hoodie-chalk-pink",
+     "top"
+    ],
+    [
+     "mellow™ rib racer back tank top with built in bra shelf | oat marl",
+     19.2,
+     48,
+     "eur",
+     "https://de.oneractive.com/products/mellow-rib-racer-back-vest-with-built-in-bra-shelf-oat-marl",
+     "sports bra"
+    ],
+    [
+     "unifiedmove™ wrap flared pants | varsity blue",
+     25.6,
+     64,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-wrap-flared-bottoms-with-reflective-logo-varsity-blue",
+     "flares"
+    ],
+    [
+     "softmotion™ jacket | chalk pink",
+     31,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-jacket-with-grey-logo-chalk-pink",
+     "top"
+    ],
+    [
+     "unifiedmove™ wrap shorts 6\" | true blue",
+     20,
+     50,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-wrap-shorts-6-with-reflective-logo-true-blue",
+     "shorts"
+    ],
+    [
+     "softmotion™ flared pants | coal",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-flared-bottoms-with-grey-logo-coal",
+     "flares"
+    ],
+    [
+     "softmotion™ straight leg pants | coal",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-straight-leg-bottoms-with-grey-logo-coal",
+     "pants"
+    ],
+    [
+     "softmotion™ scoop back flared all in one long | black",
+     38.4,
+     96,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-scoop-back-flared-all-in-one-long-with-grey-logo-black",
+     "bodysuit"
+    ],
+    [
+     "softmotion™ straight leg pants | dark khaki",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-straight-leg-bottoms-with-grey-logo-dark-khaki",
+     "pants"
+    ],
+    [
+     "softmotion™ straight leg pants | fiery red",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-straight-leg-bottoms-with-grey-logo-fiery-red",
+     "pants"
+    ],
+    [
+     "softmotion™ scoop back bralette | dark khaki",
+     21,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-scoop-back-bralette-with-grey-logo-dark-khaki",
+     "sports bra"
+    ],
+    [
+     "softmotion™ scoop back bralette | fiery red",
+     21,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-scoop-back-bralette-with-grey-logo-fiery-red",
+     "sports bra"
+    ],
+    [
+     "softmotion™ racer back tank top with built in bra shelf | fiery red",
+     26,
+     52,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-racer-back-vest-with-built-in-bra-shelf-with-grey-logo-fiery-red",
+     "sports bra"
+    ],
+    [
+     "softmotion™ scoop back bralette | velvet mocha",
+     21,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-scoop-back-bralette-with-grey-logo-velvet-mocha",
+     "sports bra"
+    ],
+    [
+     "softmotion™ racer back mid tank top with built in bra shelf | citrus green",
+     25,
+     50,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-racer-back-mid-vest-with-built-in-bra-shelf-with-grey-logo-citrus-green",
+     "sports bra"
+    ],
+    [
+     "softmotion™ racer back tank top with built in bra shelf | velvet mocha",
+     26,
+     52,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-racer-back-vest-with-built-in-bra-shelf-with-grey-logo-velvet-mocha",
+     "sports bra"
+    ],
+    [
+     "softmotion™ racer back mid tank top with built in bra shelf | velvet mocha",
+     25,
+     50,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-racer-back-mid-vest-with-built-in-bra-shelf-with-grey-logo-velvet-mocha",
+     "sports bra"
+    ],
+    [
+     "softmotion™ racer back mid tank top with built in bra shelf | fiery red",
+     25,
+     50,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-racer-back-mid-vest-with-built-in-bra-shelf-with-grey-logo-fiery-red",
+     "sports bra"
+    ],
+    [
+     "softmotion™ mid jacket | chalk pink",
+     30,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-chalk-pink",
+     "top"
+    ],
+    [
+     "softmotion™ mid jacket | black",
+     30,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-black",
+     "top"
+    ],
+    [
+     "softmotion™ mid jacket | coal",
+     24,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-coal",
+     "top"
+    ],
+    [
+     "softmotion™ mid jacket | white",
+     30,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-white",
+     "top"
+    ],
+    [
+     "softmotion™ mid jacket | dark khaki",
+     30,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-dark-khaki",
+     "top"
+    ],
+    [
+     "softmotion™ mid jacket | fiery red",
+     30,
+     60,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-mid-jacket-with-grey-logo-fiery-red",
+     "top"
+    ],
+    [
+     "softmotion™ high waisted shorts 6\" | velvet mocha",
+     26,
+     52,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-waisted-shorts-6-with-grey-logo-velvet-mocha",
+     "shorts"
+    ],
+    [
+     "softmotion™ high waisted shorts 6\" | fiery red",
+     26,
+     52,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-waisted-shorts-6-with-grey-logo-fiery-red",
+     "shorts"
+    ],
+    [
+     "softmotion™ high waisted leggings | dark khaki",
+     31,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-waisted-leggings-with-grey-logo-dark-khaki",
+     "leggings"
+    ],
+    [
+     "softmotion™ flared pants | dark khaki",
+     33,
+     66,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-flared-bottoms-with-grey-logo-dark-khaki",
+     "flares"
+    ],
+    [
+     "mellow™ motion crew neck top | light velvet mocha",
+     15.2,
+     38,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-top-light-velvet-mocha",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck top | dark khaki",
+     15.2,
+     38,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-top-dark-khaki",
+     "top"
+    ],
+    [
+     "oversized girlfriend washed t-shirt | true blue",
+     22.5,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/oversized-girlfriend-washed-t-shirt-true-blue",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck mid top | chalk pink",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-mid-top-chalk-pink",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck long sleeve top | light velvet mocha",
+     16.8,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-long-sleeve-top-light-velvet-mocha",
+     "top"
+    ],
+    [
+     "mellow™ motion crew neck long sleeve top | plum brown",
+     16.8,
+     42,
+     "eur",
+     "https://de.oneractive.com/products/mellow-motion-crew-neck-long-sleeve-top-plum-brown",
+     "top"
+    ],
+    [
+     "mid weight relaxed joggers | rosewood",
+     22,
+     55,
+     "eur",
+     "https://de.oneractive.com/products/mid-weight-relaxed-joggers-rosewood",
+     "pants"
+    ],
+    [
+     "foundations oversized crew neck sweatshirt | petal pink",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-crew-neck-sweatshirt-with-oner-embroidery-petal-pink",
+     "top"
+    ],
+    [
+     "enhancelift™ seamless leggings | velvet mocha",
+     24.8,
+     62,
+     "eur",
+     "https://de.oneractive.com/products/enhancelift-seamless-leggings-with-white-logo-velvet-mocha",
+     "leggings"
+    ],
+    [
+     "enhancelift™ seamless minimal halter neck bralette | cherry blossom pink",
+     14.4,
+     36,
+     "eur",
+     "https://de.oneractive.com/products/enhancelift-seamless-minimal-halter-neck-bralette-with-white-logo-cherry-blossom-pink",
+     "sports bra"
+    ],
+    [
+     "foundations oversized oner girlfriend hoodie | black",
+     27.2,
+     68,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-hoodie-black",
+     "top"
+    ],
+    [
+     "foundations oversized oner girlfriend straight leg joggers | true blue",
+     27.2,
+     68,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-straight-leg-joggers-true-blue",
+     "pants"
+    ],
+    [
+     "foundations oversized oner girlfriend sweatshirt | light grey marl",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-sweatshirt-light-grey-marl",
+     "top"
+    ],
+    [
+     "foundations oversized oner girlfriend sweatshirt | true blue",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-sweatshirt-true-blue",
+     "top"
+    ],
+    [
+     "foundations oversized oner girlfriend sweatshirt | black",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-sweatshirt-black",
+     "top"
+    ],
+    [
+     "cotton fitted mid tank top | true blue",
+     9.6,
+     24,
+     "eur",
+     "https://de.oneractive.com/products/cotton-fitted-mid-vest-with-grey-logo-true-blue",
+     "top"
+    ],
+    [
+     "foundations oversized oner girlfriend joggers | light grey marl",
+     26,
+     65,
+     "eur",
+     "https://de.oneractive.com/products/foundations-oversized-oner-girlfriend-joggers-light-grey-marl",
+     "pants"
+    ],
+    [
+     "softmotion™ high neck sports bra | coal",
+     18,
+     45,
+     "eur",
+     "https://de.oneractive.com/products/softmotion-high-neck-sports-bra-with-white-logo-coal",
+     "sports bra"
+    ],
+    [
+     "unifiedmove™ micro bandeau bralette | warm sand",
+     15.2,
+     38,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-micro-bandeau-bralette-warm-sand",
+     "sports bra"
+    ],
+    [
+     "unifiedmove™ micro bralette | 70% cocoa",
+     16,
+     40,
+     "eur",
+     "https://de.oneractive.com/products/unifiedmove-micro-bralette-70-cocoa",
+     "sports bra"
+    ]
+   ],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "ryderwear": {
+   "new": [
+    [
+     "nkd core bra - dusty blue",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-dusty-blue",
+     "sports bra"
+    ],
+    [
+     "nkd core bra - pine",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-pine",
+     "sports bra"
+    ],
+    [
+     "nkd core bra - grape",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-grape",
+     "sports bra"
+    ],
+    [
+     "nkd core bra - musk",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-musk",
+     "sports bra"
+    ],
+    [
+     "nkd core bra - dark slate",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-dark-slate",
+     "sports bra"
+    ],
+    [
+     "nkd core bra - jelly mint",
+     69,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-core-bra-jelly-mint",
+     "sports bra"
+    ]
+   ],
+   "gone": [
+    [
+     "ryderwear track jacket - vanilla",
+     60,
+     85,
+     "usd",
+     "https://www.ryderwear.com/products/ryderwear-track-jacket-vanilla",
+     "top"
+    ],
+    [
+     "nkd scrunch halter bra - dreamy blue",
+     49,
+     69,
+     "usd",
+     "https://www.ryderwear.com/products/nkd-scrunch-halter-bra-dreamy-blue",
+     "sports bra"
+    ]
+   ],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "alo": {
+   "new": [
+    [
+     "7/8 high-waist airlift legging - macadamia",
+     93,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-macadamia",
+     "leggings"
+    ],
+    [
+     "ribbed adore tank - warm butter",
+     68,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w2866r-ribbed-adore-tank-warm-butter",
+     "top"
+    ],
+    [
+     "airbrush splendor dress - satsuma breeze",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w8346r-airbrush-splendor-dress-satsuma-breeze",
+     "other"
+    ],
+    [
+     "sway on the go jacket - black",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w31104r-sway-on-the-go-jacket-black",
+     "top"
+    ],
+    [
+     "double or nothing tennis skirt - vintage pink",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w6574r-double-or-nothing-tennis-skirt-vintage-pink",
+     "skort"
+    ],
+    [
+     "glacier puffer - winter frost",
+     288,
+     288,
+     "usd",
+     "https://www.aloyoga.com/products/w4609r-glacier-puffer-winter-frost",
+     "other"
+    ],
+    [
+     "high-waist dreamscape trouser (long) - brownstone",
+     118,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w51263r-high-waist-dreamscape-trouser-long-brownstone",
+     "pants"
+    ],
+    [
+     "ribbed sweater knit highline cropped tank - bluestone/white",
+     94,
+     118,
+     "usd",
+     "https://www.aloyoga.com/products/w2796r-ribbed-sweater-knit-highline-c-bluestone-white",
+     "top"
+    ],
+    [
+     "airlift winter warm hooded runner - steel grey",
+     82,
+     118,
+     "usd",
+     "https://www.aloyoga.com/products/w3735r-airlift-winter-warm-hooded-runner-steel-grey",
+     "top"
+    ],
+    [
+     "high-waist airlift legging - alo blue",
+     134,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-alo-blue",
+     "leggings"
+    ],
+    [
+     "high-waist airlift legging - chartreuse",
+     59,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-chartreuse",
+     "leggings"
+    ],
+    [
+     "alo softsculpt desire tennis dress - pink marshmallow",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w8396r-alo-softsculpt-desire-tennis-dress-pink-marshmallow",
+     "other"
+    ],
+    [
+     "high-waist voyager trouser - black",
+     168,
+     168,
+     "usd",
+     "https://www.aloyoga.com/products/w54156r-high-waist-voyager-trouser-black",
+     "pants"
+    ],
+    [
+     "7/8 high-waist airlift legging - smoky quartz",
+     93,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-smoky-quartz",
+     "leggings"
+    ],
+    [
+     "high-waist voyager trouser - pink quartz",
+     117,
+     168,
+     "usd",
+     "https://www.aloyoga.com/products/w54156r-high-waist-voyager-trouser-pink-quartz",
+     "pants"
+    ],
+    [
+     "wool cashmere new class 1/4 zip pullover - oatmeal heather",
+     388,
+     388,
+     "usd",
+     "https://www.aloyoga.com/products/u3056r-wool-cashmere-new-class-1-4-zip-pullover-oatmeal-heather",
+     "top"
+    ],
+    [
+     "sway bootcut sweatpant - oatmeal heather",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w51304r-sway-bootcut-sweatpant-oatmeal-heather",
+     "pants"
+    ],
+    [
+     "chill short - burgundy truffle",
+     54,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/m6122r-chill-short-burgundy-truffle-womens",
+     "shorts"
+    ],
+    [
+     "cable knit winter bliss cardigan - dark heather grey",
+     178,
+     178,
+     "usd",
+     "https://www.aloyoga.com/products/w3907r-cable-knit-winter-bliss-cardigan-dark-heather-grey",
+     "other"
+    ],
+    [
+     "journey trench coat - black",
+     398,
+     398,
+     "usd",
+     "https://www.aloyoga.com/products/w4684r-journey-trench-coat-black",
+     "other"
+    ],
+    [
+     "alosoft better together tennis skirt - athletic heather grey/white",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w6491r-alosoft-better-together-tennis-skirt-athletic-heather-grey-white",
+     "skort"
+    ],
+    [
+     "seamless chosen tank - white",
+     54,
+     54,
+     "usd",
+     "https://www.aloyoga.com/products/w2741r-seamless-chosen-tank-white",
+     "top"
+    ],
+    [
+     "alosoft head start dress - black",
+     64,
+     108,
+     "usd",
+     "https://www.aloyoga.com/products/w8261r-alosoft-head-start-dress-black",
+     "other"
+    ],
+    [
+     "4\" alosoft high-waist heart throb short - seashell blue heather/white",
+     58,
+     84,
+     "usd",
+     "https://www.aloyoga.com/products/w6518r-alosoft-heart-throb-short-seashell-blue-heather-white",
+     "shorts"
+    ],
+    [
+     "3\" airlift polka dot high-waist short - espresso/white",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w6706r-airlift-polka-dot-3-high-waist-short-espresso-white",
+     "shorts"
+    ],
+    [
+     "7\" crinkle nylon excursion cargo short - black",
+     68,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/m6144r-7-crinkle-nylon-excursion-cargo-short-black-womens",
+     "shorts"
+    ],
+    [
+     "alo softsculpt bra tank - black",
+     64,
+     64,
+     "usd",
+     "https://www.aloyoga.com/products/w9614r-soft-sculpt-bra-tank-black",
+     "sports bra"
+    ],
+    [
+     "airlift high-waist sleek capri - navy",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w54396r-airlift-high-waist-sleek-capri-navy",
+     "leggings"
+    ],
+    [
+     "alo softsculpt shoreline capri - black",
+     124,
+     124,
+     "usd",
+     "https://www.aloyoga.com/products/w54358r-alo-softsculpt-shoreline-capri-black",
+     "leggings"
+    ],
+    [
+     "alobreezy wide leg pant (long) - navy",
+     158,
+     158,
+     "usd",
+     "https://www.aloyoga.com/products/w54163r-breezy-wide-leg-pant-navy",
+     "pants"
+    ],
+    [
+     "on point moto jacket - black",
+     168,
+     168,
+     "usd",
+     "https://www.aloyoga.com/products/w4520r-on-point-moto-jacket-black",
+     "top"
+    ]
+   ],
+   "gone": [
+    [
+     "charmed tennis dress - magenta crush",
+     70,
+     118,
+     "usd",
+     "https://www.aloyoga.com/products/w8141r-charmed-tennis-dress-magenta-crush",
+     "other"
+    ],
+    [
+     "cropped timeless tee - espresso",
+     64,
+     64,
+     "usd",
+     "https://www.aloyoga.com/products/w1511r-cropped-timeless-tee-espresso",
+     "top"
+    ],
+    [
+     "mini cable sweater cardigan - navy",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w31091r-mini-cable-sweater-cardigan-navy",
+     "top"
+    ],
+    [
+     "sway full zip hoodie - navy",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-navy",
+     "top"
+    ],
+    [
+     "sweater sunlit cardigan - ivory",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w31068r-sweater-sunlit-cardigan-ivory",
+     "top"
+    ],
+    [
+     "alo softsculpt precision short sleeve top - paradise pink",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w1479r-alo-softsculpt-precision-short-sleeve-top-paradise-pink",
+     "top"
+    ],
+    [
+     "match point tennis skirt - light provence blue",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-light-provence-blue",
+     "skort"
+    ],
+    [
+     "match point tennis skirt - gravel",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-gravel",
+     "skort"
+    ],
+    [
+     "suit up trouser (long) - olive tree",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w54187r-suit-up-trouser-long-olive-tree",
+     "pants"
+    ],
+    [
+     "accolade crew neck pullover - brownstone",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-brownstone",
+     "top"
+    ],
+    [
+     "sherpa edge bomber - brownstone",
+     182,
+     228,
+     "usd",
+     "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-brownstone",
+     "other"
+    ],
+    [
+     "ribbed velour cropped mountain side jacket - navy",
+     198,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w4735r-ribbed-velour-cropped-mountain-side-jacket-navy",
+     "top"
+    ],
+    [
+     "alo softsculpt amp it up short sleeve bra - summer romance red",
+     98,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w9972r-alo-softsculpt-amp-it-up-short-sleeve-bra-summer-romance-red",
+     "sports bra"
+    ],
+    [
+     "serenity wide leg sweatpant - bluestone",
+     102,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-bluestone",
+     "pants"
+    ],
+    [
+     "alo softsculpt entice bra tank - rich bordeaux",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w91006r-alo-softsculpt-entice-bra-tank-rich-bordeaux",
+     "sports bra"
+    ],
+    [
+     "sherpa edge bomber - java brown",
+     228,
+     228,
+     "usd",
+     "https://www.aloyoga.com/products/w4530r-sherpa-edge-bomber-java-brown",
+     "other"
+    ],
+    [
+     "double take short sleeve - brownstone",
+     70,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/m1224r-double-take-short-sleeve-brownstone-womens",
+     "top"
+    ],
+    [
+     "gold rush puffer - winter frost",
+     198,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w4380r-gold-rush-puffer-winter-frost",
+     "other"
+    ],
+    [
+     "accolade 1/4 zip pullover - rich bordeaux",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/u3040rg-accolade-1-4-zip-pullover-rich-bordeaux",
+     "top"
+    ],
+    [
+     "double take hoodie - green olive",
+     102,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/m3245r-double-take-hoodie-green-olive-womens",
+     "top"
+    ],
+    [
+     "airbrush better together bra - spearmint/white",
+     61,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-spearmint-white",
+     "sports bra"
+    ],
+    [
+     "tennis club sweater knit dress - navy/ivory",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w8277r-tennis-club-sweater-knit-dress-navy-ivory",
+     "top"
+    ],
+    [
+     "ribbed modal long sleeve - oatmeal heather",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w3903r-ribbed-modal-long-sleeve-oatmeal-heather",
+     "top"
+    ],
+    [
+     "low-rise best bet skirt - warm butter",
+     98,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w6700r-low-rise-best-bet-skirt-warm-butter",
+     "skort"
+    ],
+    [
+     "goddess ribbed go-to tank - java brown",
+     68,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-java-brown",
+     "top"
+    ],
+    [
+     "sway mid-rise on the go pant - black",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w54395r-sway-mid-rise-on-the-go-pant-black",
+     "pants"
+    ],
+    [
+     "scholar knit cargo skirt - oatmeal heather",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w6408r-scholar-knit-cargo-skirt-oatmeal-heather",
+     "skort"
+    ],
+    [
+     "captivate puffer - bone",
+     248,
+     248,
+     "usd",
+     "https://www.aloyoga.com/products/w4701r-captivate-puffer-bone",
+     "other"
+    ],
+    [
+     "airlift winter warm radiant full-zip jacket - burgundy",
+     118,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w4670r-airlift-winter-warm-radiant-full-zip-burgundy",
+     "top"
+    ],
+    [
+     "cropped alobreezy full-zip cover up - navy",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w4721r-cropped-breezy-full-zip-cover-up-navy",
+     "top"
+    ],
+    [
+     "airlift mesh divine long sleeve bra - black",
+     68,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w9830r-airlift-mesh-divine-long-sleeve-bra-black",
+     "sports bra"
+    ],
+    [
+     "airlift winter warm high-waist legging - steel grey",
+     100,
+     144,
+     "usd",
+     "https://www.aloyoga.com/products/w51220r-airlift-winter-warm-high-waist-legging-steel-grey",
+     "leggings"
+    ],
+    [
+     "airlift line up bra - celestial blue",
+     78,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w9533r-airlift-line-up-bra-celestial-blue",
+     "sports bra"
+    ],
+    [
+     "sheer glow bra - taupe",
+     30,
+     44,
+     "usd",
+     "https://www.aloyoga.com/products/w9760r-sheer-glow-bra-taupe",
+     "sports bra"
+    ],
+    [
+     "sweater knit unwind long sleeve - plum kiss",
+     110,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w31030r-sweater-knit-unwind-long-sleeve-plum-kiss",
+     "top"
+    ],
+    [
+     "muse crew neck pullover - java brown heather",
+     108,
+     108,
+     "usd",
+     "https://www.aloyoga.com/products/w3950r-muse-crew-neck-pullover-java-brown-heather",
+     "top"
+    ],
+    [
+     "sway on the go jacket - white heather",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w31104r-sway-on-the-go-jacket-white-heather",
+     "top"
+    ],
+    [
+     "cable knit winter bliss short - dark heather grey",
+     98,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w6460r-cable-knit-winter-bliss-short-dark-heather-grey",
+     "shorts"
+    ],
+    [
+     "airlift high-waist sleek legging - mushroom",
+     96,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w54184r-airlift-high-waist-sleek-legging-mushroom",
+     "leggings"
+    ],
+    [
+     "aspire tank - crystal clear blue/white",
+     47,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w2675rg-aspire-tank-crystal-clear-blue-white",
+     "top"
+    ],
+    [
+     "supernatural sweater cardigan - burgundy",
+     118,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w3934r-supernatural-sweater-cardigan-burgundy",
+     "top"
+    ],
+    [
+     "opulent faux fur cropped jacket - winter frost",
+     348,
+     348,
+     "usd",
+     "https://www.aloyoga.com/products/w4564r-opulent-faux-fur-cropped-jacket-winter-frost",
+     "top"
+    ],
+    [
+     "alosoft center stage bra - winter ivy",
+     47,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w9785r-alosoft-center-stage-bra-winter-ivy",
+     "sports bra"
+    ],
+    [
+     "airbrush splendor dress - paradise pink",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w8346r-airbrush-splendor-dress-paradise-pink",
+     "other"
+    ],
+    [
+     "7/8 high-waist airlift legging - sweet pink",
+     93,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-sweet-pink",
+     "leggings"
+    ],
+    [
+     "supernatural sweater dress - macadamia",
+     138,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w8315r-supernatural-sweater-dress-macadamia",
+     "top"
+    ],
+    [
+     "sway full zip hoodie - plum kiss",
+     102,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-plum-kiss",
+     "top"
+    ],
+    [
+     "origin full-zip track jacket - navy/black",
+     198,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w4656r-origin-full-zip-track-jacket-navy-black",
+     "top"
+    ],
+    [
+     "semi-sheer delicate lounge flare pant (long) - black",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w54443r-semi-sheer-delicate-lounge-flare-pant-long-black",
+     "flares"
+    ],
+    [
+     "alo softsculpt topspin tennis dress - black",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w8375r-alo-softsculpt-topspin-tennis-dress-black",
+     "top"
+    ],
+    [
+     "game time full zip jacket - black",
+     158,
+     158,
+     "usd",
+     "https://www.aloyoga.com/products/w3956r-game-time-full-zip-jacket-black",
+     "top"
+    ],
+    [
+     "airlift intrigue bra - summer romance red",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w9557r-airlift-intrigue-bra-summer-romance-red",
+     "sports bra"
+    ],
+    [
+     "alo softsculpt no nonsense bra tank - summer romance red",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w9940r-alo-softsculpt-no-nonsense-bra-tank-summer-romance-red",
+     "sports bra"
+    ],
+    [
+     "aspire tank - dune grass/white",
+     68,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w2675rg-aspire-tank-dune-grass-white",
+     "top"
+    ],
+    [
+     "accolade full zip hoodie - gravel",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/u3041rg-accolade-full-zip-hoodie-gravel",
+     "top"
+    ],
+    [
+     "renown heavy weight hoodie - winter frost",
+     148,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/u3013r-renown-heavy-weight-hoodie-winter-frost",
+     "top"
+    ],
+    [
+     "doubles only bra tank - black",
+     58,
+     84,
+     "usd",
+     "https://www.aloyoga.com/products/w9768r-doubles-only-bra-tank-black",
+     "sports bra"
+    ],
+    [
+     "dreamscape cargo wide leg pant - black",
+     158,
+     158,
+     "usd",
+     "https://www.aloyoga.com/products/w54251r-dreamscape-cargo-wide-leg-pant-black",
+     "pants"
+    ],
+    [
+     "7/8 high-waist airlift legging - celestial blue",
+     93,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5766r-7-8-high-waist-airlift-legging-celestial-blue",
+     "leggings"
+    ],
+    [
+     "sweater sunlit cardigan - black",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w31068r-sweater-sunlit-cardigan-black",
+     "top"
+    ],
+    [
+     "seamless modal ribbed delight bralette - summer romance red",
+     68,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w9817r-seamless-modal-ribbed-delight-bralette-summer-romance-red",
+     "sports bra"
+    ],
+    [
+     "alosoft level up full zip tank - white",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w2830r-alosoft-level-up-full-zip-tank-white",
+     "top"
+    ],
+    [
+     "goddess ribbed first pick bra tank - azure blue/white",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w9960r-goddess-ribbed-first-pick-bra-tank-azure-blue-white",
+     "sports bra"
+    ],
+    [
+     "sweater knit unwind sleeveless top - ivory",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w2821r-sweater-knit-unwind-sleeveless-top-ivory",
+     "top"
+    ],
+    [
+     "airbrush lock in bra - white",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w9997r-airbrush-lock-in-bra-white",
+     "sports bra"
+    ],
+    [
+     "seamless ribbed favorite bra tank - light provence blue",
+     84,
+     84,
+     "usd",
+     "https://www.aloyoga.com/products/w9730r-seamless-ribbed-favorite-bra-tank-light-provence-blue",
+     "sports bra"
+    ],
+    [
+     "take it easy long sleeve henley pullover - white",
+     138,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/u3055r-take-it-easy-long-sleeve-henley-pullover-white",
+     "top"
+    ],
+    [
+     "cropped playmaker jacket - crystal clear blue",
+     103,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w4575r-cropped-playmaker-jacket-crystal-clear-blue",
+     "top"
+    ],
+    [
+     "origin full-zip track jacket - ivory",
+     198,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w4656r-origin-full-zip-track-jacket-ivory",
+     "top"
+    ],
+    [
+     "goddess ribbed cropped racerback tank - black",
+     74,
+     74,
+     "usd",
+     "https://www.aloyoga.com/products/w9565r-goddess-ribbed-cropped-racerback-tank-black",
+     "top"
+    ],
+    [
+     "high-waist dreamscape trouser (long) - macadamia",
+     103,
+     148,
+     "usd",
+     "https://www.aloyoga.com/products/w51263r-high-waist-dreamscape-trouser-macadamia",
+     "pants"
+    ],
+    [
+     "sway full zip hoodie - java brown",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w3980r-sway-full-zip-hoodie-java-brown",
+     "top"
+    ],
+    [
+     "silk blend radiance dress - black",
+     328,
+     328,
+     "usd",
+     "https://www.aloyoga.com/products/w8384p-silk-blend-radiance-dress-black",
+     "other"
+    ],
+    [
+     "show off cargo wide leg trouser (regular) - burgundy truffle",
+     110,
+     158,
+     "usd",
+     "https://www.aloyoga.com/products/w54186r-high-waist-show-off-cargo-wide-leg-trouser-regular-burgundy-truffle",
+     "pants"
+    ],
+    [
+     "socialite shacket - black",
+     198,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w4711r-socialite-shacket-black",
+     "other"
+    ],
+    [
+     "marl sweater 1/4 zip pullover - mushroom marl",
+     152,
+     218,
+     "usd",
+     "https://www.aloyoga.com/products/w3901r-marl-sweater-1-4-zip-pullover-mushroom-marl",
+     "top"
+    ],
+    [
+     "seamless high-waist two tone rib legging - gravel heather",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w54268r-seamless-high-waist-two-tone-rib-legging-gravel-heather",
+     "leggings"
+    ],
+    [
+     "seamless modal ribbed cropped short sleeve - summer romance red",
+     88,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w1475r-seamless-modal-ribbed-cropped-short-sleeve-summer-romance-red",
+     "top"
+    ],
+    [
+     "alosoft finesse full zip fitted hoodie - black",
+     128,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w31103r-alosoft-finesse-full-zip-fitted-hoodie-black",
+     "top"
+    ],
+    [
+     "mid-rise scout cargo pant - black",
+     168,
+     168,
+     "usd",
+     "https://www.aloyoga.com/products/w54277r-mid-rise-scout-cargo-pant-black",
+     "pants"
+    ],
+    [
+     "track star mini skirt - burgundy",
+     70,
+     88,
+     "usd",
+     "https://www.aloyoga.com/products/w6523r-track-star-mini-skirt-burgundy",
+     "skort"
+    ],
+    [
+     "high-waist main character wide leg trouser - black",
+     178,
+     178,
+     "usd",
+     "https://www.aloyoga.com/products/w54245r-high-waist-main-character-wide-leg-trouser-black",
+     "pants"
+    ],
+    [
+     "airlift high-waist suit up legging - bluestone/white",
+     115,
+     144,
+     "usd",
+     "https://www.aloyoga.com/products/w51428r-airlift-high-waist-suit-up-legging-bluestone-white",
+     "leggings"
+    ],
+    [
+     "high-waist airlift legging - seashell blue",
+     93,
+     134,
+     "usd",
+     "https://www.aloyoga.com/products/w5561r-high-waist-airlift-legging-seashell-blue",
+     "leggings"
+    ],
+    [
+     "sweet escape zip up hoodie - taupe",
+     82,
+     118,
+     "usd",
+     "https://www.aloyoga.com/products/w3859r-sweet-escape-zip-up-hoodie-taupe",
+     "top"
+    ],
+    [
+     "washed alosoft high-waist sunray legging - cool grey wash",
+     89,
+     128,
+     "usd",
+     "https://www.aloyoga.com/products/w54206r-washed-alosoft-high-waist-sunray-legging-cool-grey-wash",
+     "leggings"
+    ],
+    [
+     "snuggle up sweater high-waist wide leg pant - steel grey",
+     138,
+     198,
+     "usd",
+     "https://www.aloyoga.com/products/w51431r-snuggle-up-sweater-high-waist-wide-leg-pant-steel-grey",
+     "pants"
+    ],
+    [
+     "ribbed mesmerize bra tank - bold red",
+     54,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w9800r-ribbed-mesmerize-bra-tank-bold-red",
+     "sports bra"
+    ],
+    [
+     "cropped afterglow pullover - steel grey",
+     96,
+     138,
+     "usd",
+     "https://www.aloyoga.com/products/w3874r-cropped-afterglow-pullover-steel-grey",
+     "top"
+    ],
+    [
+     "airlift empower bra - spruce green",
+     68,
+     98,
+     "usd",
+     "https://www.aloyoga.com/products/w9797r-airlift-empower-bra-spruce-green",
+     "sports bra"
+    ],
+    [
+     "aspire tank - vintage pink/white",
+     68,
+     68,
+     "usd",
+     "https://www.aloyoga.com/products/w2675rg-aspire-tank-vintage-pink-white",
+     "top"
+    ],
+    [
+     "seamless two tone rib bra - gravel heather",
+     78,
+     78,
+     "usd",
+     "https://www.aloyoga.com/products/w9882r-seamless-two-tone-rib-bra-gravel-heather",
+     "sports bra"
+    ]
+   ],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "aeon": {
+   "new": [],
+   "gone": [],
+   "price_down": 2,
+   "price_up": 257,
+   "best_drop_pct": 3
+  },
+  "vitality": {
+   "new": [
+    [
+     "test",
+     0,
+     0,
+     "usd",
+     "https://shopvitality.com/products/test",
+     "other"
+    ]
+   ],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "yeoreo": {
+   "new": [
+    [
+     "yeoreo livody 37\" straight leggings",
+     37.99,
+     39.99,
+     "usd",
+     "https://www.yeoreo.com/products/yeoreo-livody-37-straight-leggings",
+     "leggings"
+    ],
+    [
+     "yeoreo korestra sliding-back halter sports bra",
+     29.99,
+     29.99,
+     "usd",
+     "https://www.yeoreo.com/products/yeoreo-korestra-sliding-back-halter-sports-bra",
+     "sports bra"
+    ],
+    [
+     "yeoreo korestra sliding-back halter tank",
+     32.99,
+     32.99,
+     "usd",
+     "https://www.yeoreo.com/products/yeoreo-korestra-sliding-back-halter-tank",
+     "top"
+    ]
+   ],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "bo tee": {
+   "new": [],
+   "gone": [
+    [
+     "waterproof belted ski salopettes in ice",
+     190,
+     190,
+     "gbp",
+     "https://boandtee.com/products/waterproof-belted-ski-salopettes-in-ice",
+     "other"
+    ]
+   ],
+   "price_down": 2,
+   "price_up": 39,
+   "best_drop_pct": 4
+  },
+  "phuture": {
+   "new": [],
+   "gone": [
+    [
+     "amara contour seamless leggings - snowfall white",
+     49.99,
+     69,
+     "usd",
+     "https://www.thephuture.com/products/amara-contour-seamless-leggings-snowfall-white",
+     "leggings"
+    ]
+   ],
+   "price_down": 0,
+   "price_up": 1,
+   "best_drop_pct": 0
+  },
+  "sfigure": {
+   "new": [
+    [
+     "the revamp zip jacket sports bra straight leg pants 3-piece set",
+     95.46,
+     95.46,
+     "usd",
+     "https://sfigure.com/products/the-revamp-zip-jacket-sports-bra-straight-leg-pants-3-piece-set",
+     "sports bra"
+    ],
+    [
+     "the revamp zip jacket straight leg pants 2-piece set",
+     68.82,
+     68.82,
+     "usd",
+     "https://sfigure.com/products/the-revamp-zip-jacket-straight-leg-pants-2-piece-set",
+     "pants"
+    ],
+    [
+     "the revamp sports bra straight leg pants 2-piece set",
+     73.26,
+     73.26,
+     "usd",
+     "https://sfigure.com/products/the-revamp-sports-bra-straight-leg-pants-2-piece-set",
+     "sports bra"
+    ],
+    [
+     "the revamp zip jacket sports bra shorts 3-piece set",
+     73.26,
+     73.26,
+     "usd",
+     "https://sfigure.com/products/the-revamp-zip-jacket-sports-bra-shorts-3-piece-set",
+     "sports bra"
+    ],
+    [
+     "the revamp zip jacket shorts 2-piece set",
+     46.62,
+     46.62,
+     "usd",
+     "https://sfigure.com/products/the-revamp-zip-jacket-shorts-2-piece-set",
+     "shorts"
+    ],
+    [
+     "the revamp sports bra shorts 2-piece set",
+     49.95,
+     49.95,
+     "usd",
+     "https://sfigure.com/products/the-revamp-sports-bra-shorts-2-piece-set",
+     "sports bra"
+    ],
+    [
+     "the revamp zip jacket",
+     29.97,
+     29.97,
+     "usd",
+     "https://sfigure.com/products/the-revamp-zip-jacket",
+     "top"
+    ],
+    [
+     "the revamp sports bra",
+     26.64,
+     26.64,
+     "usd",
+     "https://sfigure.com/products/the-revamp-sports-bra",
+     "sports bra"
+    ],
+    [
+     "the revamp straight leg pants",
+     46.62,
+     46.62,
+     "usd",
+     "https://sfigure.com/products/the-revamp-straight-leg-pants",
+     "pants"
+    ],
+    [
+     "the revamp shorts",
+     23.31,
+     23.31,
+     "usd",
+     "https://sfigure.com/products/the-revamp-shorts",
+     "shorts"
+    ]
+   ],
+   "gone": [
+    [
+     "the onyx tank top shorts 2-piece set",
+     52.17,
+     52.17,
+     "usd",
+     "https://sfigure.com/products/the-onyx-tank-top-shorts-2-piece-set",
+     "shorts"
+    ],
+    [
+     "the onyx shorts",
+     26.64,
+     26.64,
+     "usd",
+     "https://sfigure.com/products/the-onyx-shorts",
+     "shorts"
+    ],
+    [
+     "the dreamy halter crop top",
+     28.86,
+     28.86,
+     "usd",
+     "https://sfigure.com/products/the-dreamy-halter-crop-top",
+     "top"
+    ],
+    [
+     "the elle form sweatshirt",
+     53.28,
+     53.28,
+     "usd",
+     "https://sfigure.com/products/the-elle-form-sweatshirt",
+     "top"
+    ],
+    [
+     "the burst sports bra leggings 2-piece set",
+     49.95,
+     49.95,
+     "usd",
+     "https://sfigure.com/products/the-burst-sports-bra-leggings-2-piece-set",
+     "sports bra"
+    ],
+    [
+     "the burst sports bra shorts 2-piece set",
+     43.29,
+     43.29,
+     "usd",
+     "https://sfigure.com/products/the-burst-sports-bra-shorts-2-piece-set",
+     "sports bra"
+    ],
+    [
+     "the burst jacket leggings 2-piece set",
+     55.5,
+     55.5,
+     "usd",
+     "https://sfigure.com/products/the-burst-jacket-leggings-2-piece-set",
+     "leggings"
+    ]
+   ],
+   "price_down": 0,
+   "price_up": 0,
+   "best_drop_pct": 0
+  },
+  "mlp": {
+   "new": [
+    [
+     "brassière - tress",
+     64.99,
+     64.99,
+     "eur",
+     "https://marielouise-paris.com/products/brassiere-tress",
+     "sports bra"
+    ]
+   ],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 10,
+   "best_drop_pct": 0
+  },
+  "fernfitness": {
+   "new": [],
+   "gone": [],
+   "price_down": 0,
+   "price_up": 136,
+   "best_drop_pct": 0
+  },
+  "bombafit": {
+   "new": [],
+   "gone": [],
+   "price_down": 31,
+   "price_up": 1,
+   "best_drop_pct": 17
+  }
+ },
  "not_checked": {
   "dfyne": "HTTP 403",
   "alphalete": "HTTP 403",
-  "nvgtn": "HTTP 401"
+  "girlfriend": "only 72 of about 156 products returned"
  },
- "first_time": [],
+ "first_time": [
+  [
+   "nvgtn",
+   1257
+  ]
+ ],
  "totals": {
-  "new": 0,
-  "gone": 0,
-  "price_down": 0,
-  "price_up": 0
+  "new": 128,
+  "gone": 188,
+  "price_down": 285,
+  "price_up": 447
  },
  "new_brands": [],
  "last_update": {
@@ -24,8 +2692,8 @@
    "new_colours": 0,
    "new_measurements": 0,
    "new_variants": 0,
-   "changed": 39,
-   "price_changed": 39,
+   "changed": 0,
+   "price_changed": 0,
    "missing": 1907,
    "discontinued": 0
   }
