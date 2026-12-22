@@ -1,1 +1,27 @@
-[]
+[
+{
+"brand": "echt",
+"date": "2026-12-22",
+"status": "new brand: fill in the website, then it loads by itself the next morning"
+},
+{
+"brand": "tlf",
+"date": "2026-12-22",
+"status": "new brand: fill in the website, then it loads by itself the next morning"
+},
+{
+"brand": "gymking",
+"date": "2026-12-22",
+"status": "new brand: fill in the website, then it loads by itself the next morning"
+},
+{
+"brand": "womensbest",
+"date": "2026-12-22",
+"status": "new brand: fill in the website, then it loads by itself the next morning"
+},
+{
+"brand": "pcheebum",
+"date": "2026-12-22",
+"status": "full load started"
+}
+]

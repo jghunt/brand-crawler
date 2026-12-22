@@ -278,5 +278,11 @@
   "name": "RFRM Active",
   "origin": "https://eu.rfrmactive.com",
   "cur": "EUR"
+ },
+ {
+  "brand": "pcheebum",
+  "name": "pcheebum",
+  "origin": "https://www.pcheebum.com",
+  "cur": "USD"
  }
 ]
