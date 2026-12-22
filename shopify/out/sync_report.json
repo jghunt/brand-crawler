@@ -1,181 +1,286 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-22",
  "brands": {
-  "crzyoga": {
-   "found": 885,
-   "missing": 39
-  },
-  "aybl": {
-   "found": 1154,
-   "missing": 329
-  },
-  "heroismo": {
-   "found": 135,
-   "missing": 6
-  },
-  "thrivin": {
-   "found": 464,
-   "missing": 27
-  },
-  "lzloff": {
-   "found": 97
-  },
-  "dragonfly": {
-   "found": 82
-  },
-  "fleo": {
-   "found": 663,
-   "missing": 55
-  },
-  "born primitive": {
-   "found": 629,
-   "missing": 8
-  },
-  "pursue fitness": {
-   "found": 652,
-   "missing": 35
-  },
-  "bombshell": {
-   "found": 445,
-   "missing": 203
-  },
-  "aurola": {
-   "found": 89,
-   "missing": 3
-  },
-  "buffbunny": {
-   "found": 1017,
-   "missing": 141
-  },
-  "doyoueven": {
-   "found": 115
-  },
-  "oner active": {
-   "found": 2278,
-   "missing": 265
-  },
-  "ryderwear": {
-   "found": 1393,
-   "missing": 35
-  },
-  "csb": {
-   "found": 609,
-   "missing": 20
-  },
-  "kamo": {
-   "found": 233
-  },
-  "lndr": {
-   "found": 361,
-   "missing": 1
-  },
-  "teveo": {
-   "found": 2307,
-   "missing": 1
-  },
-  "alo": {
-   "found": 2611,
-   "missing": 308
-  },
-  "bellerive": {
-   "found": 103,
-   "missing": 2
-  },
-  "solbrace": {
-   "found": 126,
-   "missing": 19
-  },
-  "luveon": {
-   "found": 15
-  },
-  "aeon": {
-   "found": 514,
-   "missing": 33
-  },
-  "adanola": {
-   "found": 925,
-   "missing": 28
-  },
-  "set active": {
-   "found": 740,
-   "missing": 68
-  },
-  "splits59": {
-   "found": 684,
-   "missing": 126
-  },
-  "girlfriend": {
-   "found": 156
-  },
-  "vitality": {
-   "found": 770,
-   "missing": 17
-  },
-  "boombooty": {
-   "found": 44
-  },
-  "tala": {
-   "found": 1212,
-   "missing": 1
-  },
-  "optive": {
-   "found": 91
-  },
-  "yeoreo": {
-   "found": 209,
-   "missing": 14
-  },
-  "bo tee": {
-   "found": 961,
-   "missing": 11
-  },
-  "powerlete": {
-   "found": 159
-  },
-  "phuture": {
-   "found": 225
-  },
-  "sfigure": {
-   "found": 1006,
-   "missing": 98
-  },
-  "lympa": {
-   "found": 50
-  },
-  "mlp": {
-   "found": 142,
-   "missing": 1
-  },
-  "fernfitness": {
-   "found": 190
-  },
-  "ironfit": {
-   "found": 14
-  },
-  "bombafit": {
-   "found": 597,
-   "missing": 13
-  },
-  "rfrm": {
-   "found": 31
+  "pcheebum": {
+   "found": 0,
+   "new_collections": 52,
+   "new": 52,
+   "kept_out": 2
   }
  },
- "failed": {
-  "dfyne": "HTTP 403",
-  "alphalete": "HTTP 403",
-  "nvgtn": "HTTP 401"
- },
- "new_products": [],
+ "failed": {},
+ "new_products": [
+  [
+   "pcheebum",
+   "berry shaping scrunch butt leggings",
+   "pcheebum-berry shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "denim blue sculpting acid wash scrunch butt shorts",
+   "pcheebum-denim blue sculpting acid wash scrunch butt-shorts"
+  ],
+  [
+   "pcheebum",
+   "black polka dot bombshell set",
+   "pcheebum-black polka dot bombshell set-other"
+  ],
+  [
+   "pcheebum",
+   "cherry red shaping scrunch butt leggings",
+   "pcheebum-cherry red shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "brown polka dot bombshell set",
+   "pcheebum-brown polka dot bombshell set-other"
+  ],
+  [
+   "pcheebum",
+   "black sculpting acid wash scrunch butt leggings",
+   "pcheebum-black sculpting acid wash scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "pchee nourish face moisturizer",
+   "pcheebum-pchee nourish face moisturizer-other"
+  ],
+  [
+   "pcheebum",
+   "yellow and blue fold-over straight leg pant set",
+   "pcheebum-yellow blue fold over straight leg set-pants"
+  ],
+  [
+   "pcheebum",
+   "navy and yellow fold-over straight leg pant set",
+   "pcheebum-navy yellow fold over straight leg set-pants"
+  ],
+  [
+   "pcheebum",
+   "soft light blue v-back shaping scrunch butt shorts",
+   "pcheebum-soft light blue v back shaping scrunch butt-shorts"
+  ],
+  [
+   "pcheebum",
+   "black seamless tank and short set",
+   "pcheebum-black seamless tank set-shorts"
+  ],
+  [
+   "pcheebum",
+   "black polka dot capri set",
+   "pcheebum-black polka dot capri set-leggings"
+  ],
+  [
+   "pcheebum",
+   "brown striped capri set",
+   "pcheebum-brown striped capri set-leggings"
+  ],
+  [
+   "pcheebum",
+   "navy striped capri set",
+   "pcheebum-navy striped capri set-leggings"
+  ],
+  [
+   "pcheebum",
+   "cream polka dot capri set",
+   "pcheebum-cream polka dot capri set-leggings"
+  ],
+  [
+   "pcheebum",
+   "soft butter yellow v-back shaping scrunch butt shorts",
+   "pcheebum-soft butter yellow v back shaping scrunch butt-shorts"
+  ],
+  [
+   "pcheebum",
+   "navy polka dot bombshell set",
+   "pcheebum-navy polka dot bombshell set-other"
+  ],
+  [
+   "pcheebum",
+   "pchee taupe fold-over capris",
+   "pcheebum-pchee taupe fold over capris-leggings"
+  ],
+  [
+   "pcheebum",
+   "pchee cream fold-over capris",
+   "pcheebum-pchee cream fold over capris-leggings"
+  ],
+  [
+   "pcheebum",
+   "pchee butter yellow halter bra and straight pant set",
+   "pcheebum-pchee butter yellow halter straight set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "pchee navy halter bra and straight pant set",
+   "pcheebum-pchee navy halter straight set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "pchee red halter bra and straight pant set",
+   "pcheebum-pchee red halter straight set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "white twist sports bra",
+   "pcheebum-white twist-sports bra"
+  ],
+  [
+   "pcheebum",
+   "pchee anti-social gym rat club crop tee",
+   "pcheebum-pchee anti social gym rat club crop-top"
+  ],
+  [
+   "pcheebum",
+   "berry bombshell sports bra and shaping short set",
+   "pcheebum-berry bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "bright blue bombshell sports bra and shaping short set",
+   "pcheebum-bright blue bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "olive bombshell sports bra and shaping short set",
+   "pcheebum-olive bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "barbie pink bombshell sports bra and shaping short set",
+   "pcheebum-barbie pink bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "light pink bombshell sports bra and shaping short set",
+   "pcheebum-light pink bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "yellow bombshell sports bra and shaping short set",
+   "pcheebum-yellow bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "cherry red bombshell sports bra and shaping short set",
+   "pcheebum-cherry red bombshell shaping set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "red halter lounge pant set",
+   "pcheebum-red halter lounge set-pants"
+  ],
+  [
+   "pcheebum",
+   "pink halter lounge pant set",
+   "pcheebum-pink halter lounge set-pants"
+  ],
+  [
+   "pcheebum",
+   "butter yellow halter lounge pant set",
+   "pcheebum-butter yellow halter lounge set-pants"
+  ],
+  [
+   "pcheebum",
+   "black halter lounge pant set",
+   "pcheebum-black halter lounge set-pants"
+  ],
+  [
+   "pcheebum",
+   "stone halter lounge pant set",
+   "pcheebum-stone halter lounge set-pants"
+  ],
+  [
+   "pcheebum",
+   "light grey sculpting acid wash scrunch butt leggings",
+   "pcheebum-light grey sculpting acid wash scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "royal blue shaping scrunch butt leggings",
+   "pcheebum-royal blue shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "light pink shaping scrunch butt leggings",
+   "pcheebum-light pink shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "barbie pink shaping scrunch butt leggings",
+   "pcheebum-barbie pink shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "black bra and fold-over straight pant set",
+   "pcheebum-black fold over straight set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "soft pink bra and fold-over straight pant set",
+   "pcheebum-soft pink fold over straight set-sports bra"
+  ],
+  [
+   "pcheebum",
+   "pchee black tracksuit",
+   "pcheebum-pchee black tracksuit-other"
+  ],
+  [
+   "pcheebum",
+   "pchee red tracksuit",
+   "pcheebum-pchee red tracksuit-other"
+  ],
+  [
+   "pcheebum",
+   "white shaping scrunch butt leggings",
+   "pcheebum-white shaping scrunch butt-leggings"
+  ],
+  [
+   "pcheebum",
+   "black twist sports bra",
+   "pcheebum-black twist-sports bra"
+  ],
+  [
+   "pcheebum",
+   "pink striped baggy pants",
+   "pcheebum-pink striped baggy-pants"
+  ],
+  [
+   "pcheebum",
+   "peach perfect skin bundle",
+   "pcheebum-peach perfect skin bundle-other"
+  ],
+  [
+   "pcheebum",
+   "pchee hydrate face serum",
+   "pcheebum-pchee hydrate face serum-other"
+  ],
+  [
+   "pcheebum",
+   "pchee firm bum butter",
+   "pcheebum-pchee firm bum butter-other"
+  ],
+  [
+   "pcheebum",
+   "pchee cropped periwinkle zipper jacket",
+   "pcheebum-pchee cropped periwinkle zipper jacket-top"
+  ],
+  [
+   "pcheebum",
+   "ombré sunrise mesh top",
+   "pcheebum-ombré sunrise mesh-top"
+  ]
+ ],
  "totals": {
-  "brands_ok": 43,
-  "new_products": 0,
-  "new_collections": 0,
+  "brands_ok": 1,
+  "new_products": 52,
+  "new_collections": 52,
   "new_colours": 0,
-  "new_measurements": 0,
+  "new_measurements": 97,
   "new_variants": 0,
   "changed": 0,
   "price_changed": 0,
-  "missing": 1907,
+  "missing": 0,
   "discontinued": 0
  }
 }
