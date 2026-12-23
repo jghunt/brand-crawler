@@ -1,0 +1,13 @@
+name: staging-pull
+on: {push: {branches: [staging-new-brands]}}
+permissions: {contents: write}
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 pull.py
+      - run: |
+          git config user.name "brand-crawler bot"; git config user.email "actions@users.noreply.github.com"
+          git add raw; git commit -qm "raw feeds [skip ci]"; git push
