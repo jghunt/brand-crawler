@@ -29,6 +29,7 @@ for(const x of all){
  if(!cols.length){const m=t.match(/\s[-–—|]\s([^-–—|]+)$/); if(m && !/seam|waist|rise|back|neck|pocket|scrunch|flare|lift/i.test(m[1])) cols=[m[1].trim()];}
  if(!cols.length){const g=tags.map(t=>t.match(/^sapg::.*::(.+)$/i)).find(Boolean); if(g) cols=[g[1].trim()];}   // DFYNE keeps the colour in a tag
  if(cfg.variant_colour){const n=(x.options||[]).findIndex(o=>/colou?r/i.test(o.name))+1; if(n) cols=[...new Set(x.variants.map(v=>v['option'+n]).filter(Boolean))]}   // combined listings name every colour on each page
+ if(!cols.length && cfg.colour_tag){const g=tags.map(k=>k.match(new RegExp(cfg.colour_tag,'i'))).find(Boolean); if(g){cols=[g[1].trim()]; if(s.toLowerCase().startsWith(cols[0].toLowerCase()+' ')) s=s.slice(cols[0].length).trim()}}   // nvgtn: 'dark roast_color'
  if(!cols.length && cfg.title_colour){const m=t.match(new RegExp(cfg.title_colour,'i')); if(m){cols=[m[1].trim()]; s=s.replace(new RegExp('(^|\\s)'+cols[0].replace(/[^\w ]/g,'.').replace(/\band\b/gi,'(?:and)?').replace(/\s+/g,'\\s*')+'(?=\\s|$)','i'),' ').replace(/\s+/g,' ').trim()||ty}}
  if(cfg.size_map||cfg.size_clean) for(let i=0;i<sizes.length;i++){const k=sizes[i].trim().toLowerCase(); sizes[i]=(cfg.size_map||{})[k]||(cfg.size_clean?k.replace(new RegExp(cfg.size_clean,'i'),''):k)}
  if(cfg.lengths){const L=opt(/^length$/i).map(l=>l.trim().toLowerCase()).filter(l=>/^(short|regular|long|tall|petite)$/.test(l)); if(L.length) sizes=sizes.flatMap(z=>L.map(l=>z+' - '+l))}

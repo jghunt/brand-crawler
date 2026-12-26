@@ -277,7 +277,8 @@
   "brand": "nvgtn",
   "name": "nvgtn",
   "origin": "https://nvgtn.com",
-  "cur": "USD"
+  "cur": "USD",
+  "colour_tag": "^(.+)_color$"
  },
  {
   "brand": "echt",

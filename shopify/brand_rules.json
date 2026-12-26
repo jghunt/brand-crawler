@@ -163,5 +163,8 @@
     "top"
    ]
   ]
+ },
+ "nvgtn": {
+  "colour_tag": "^(.+)_color$"
  }
 }
