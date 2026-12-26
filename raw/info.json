@@ -1,4 +1,33 @@
 {
+ "womensbest": {
+  "meta": {
+   "name": "Women's Best - DACH",
+   "currency": "EUR",
+   "country": "AT",
+   "domain": "de.womensbest.com",
+   "url": "https://de.womensbest.com",
+   "published_products_count": 658
+  },
+  "final": "https://de.womensbest.com/products.json?limit=250&page=4",
+  "n": 658
+ },
+ "tlf_www": {
+  "meta": {
+   "name": "TLF Apparel",
+   "currency": "USD",
+   "country": "US",
+   "domain": "www.tlfapparel.com",
+   "url": "https://www.tlfapparel.com",
+   "published_products_count": 724
+  },
+  "final": "https://www.tlfapparel.com/products.json?limit=250&page=4",
+  "n": 724
+ },
+ "tlf_us": {
+  "meta_err": "<urlopen error timed out>",
+  "err": "<urlopen error timed out>",
+  "n": 0
+ },
  "echt": {
   "meta": {
    "name": "Echt Apparel",
@@ -6,50 +35,9 @@
    "country": "AU",
    "domain": "echt.com.au",
    "url": "https://echt.com.au",
-   "published_products_count": 658
+   "published_products_count": 722
   },
-  "final": "https://www.echt.com.au/products.json?limit=250&page=4",
-  "n": 658
- },
- "tlf": {
-  "meta_err": "HTTP Error 404: Not Found",
-  "err": "HTTP Error 404: Not Found",
-  "n": 0
- },
- "gymking": {
-  "meta": {
-   "name": "Gym King",
-   "currency": "GBP",
-   "country": "GB",
-   "domain": "thegymking.com",
-   "url": "https://thegymking.com",
-   "published_products_count": 1704
-  },
-  "final": "https://thegymking.com/products.json?limit=250&page=8",
-  "n": 1704
- },
- "womensbest": {
-  "meta": {
-   "name": "Women's Best - ROW",
-   "currency": "USD",
-   "country": "AT",
-   "domain": "www.womensbest.com",
-   "url": "https://www.womensbest.com",
-   "published_products_count": 664
-  },
-  "final": "https://www.womensbest.com/products.json?limit=250&page=4",
-  "n": 664
- },
- "pcheebum": {
-  "meta": {
-   "name": "Pcheebum",
-   "currency": "USD",
-   "country": "US",
-   "domain": "www.pcheebum.com",
-   "url": "https://www.pcheebum.com",
-   "published_products_count": 56
-  },
-  "final": "https://www.pcheebum.com/products.json?limit=250&page=2",
-  "n": 56
+  "final": "https://echt.com.au/products.json?limit=250&page=4",
+  "n": 722
  }
 }
