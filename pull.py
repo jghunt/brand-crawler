@@ -8,7 +8,7 @@ def get(u):
             if e.code==429: time.sleep(65); continue
             raise
     raise RuntimeError('rate limited')
-B={'echt':'https://www.echt.com.au','tlf':'https://tlfapparel.com','gymking':'https://thegymking.com','womensbest':'https://www.womensbest.com','pcheebum':'https://www.pcheebum.com'}
+B={'womensbest':'https://de.womensbest.com','tlf_www':'https://www.tlfapparel.com','tlf_us':'https://us.tlfapparel.com','echt':'https://echt.com.au'}
 os.makedirs('raw',exist_ok=True); info={}
 for b,o in B.items():
     i=info[b]={}
