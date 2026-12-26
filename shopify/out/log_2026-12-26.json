@@ -1,0 +1,38 @@
+[
+ {
+  "brand": "nvgtn",
+  "products": 1262,
+  "rows": 1259,
+  "blend": 1248
+ },
+ {
+  "brand": "echt",
+  "products": 722,
+  "rows": 593,
+  "blend": 117
+ },
+ {
+  "brand": "tlf",
+  "products": 724,
+  "rows": 231,
+  "blend": 231
+ },
+ {
+  "brand": "gymking",
+  "products": 1585,
+  "rows": 543,
+  "blend": 46
+ },
+ {
+  "brand": "womensbest",
+  "products": 658,
+  "rows": 522,
+  "blend": 521
+ },
+ {
+  "brand": "pcheebum",
+  "products": 56,
+  "rows": 50,
+  "blend": 0
+ }
+]
