@@ -1,0 +1,167 @@
+{
+ "echt": {
+  "women_type": "- *women$|^sportsbra$",
+  "size_clean": "\\s*\\(?\\d+\\)$",
+  "type_fix": [
+   [
+    "^(hoodie|sweatshirt|jacket|t-shirt|oversized tee|long sleeve|singlets|crop top)",
+    [
+     "shorts",
+     "leggings",
+     "pants",
+     "other",
+     "flares"
+    ],
+    "top"
+   ]
+  ],
+  "lengths": true
+ },
+ "gymking": {
+  "women_tag": "Womens",
+  "skip": "tumbler|earmuff|\\bbikini|swimwear",
+  "cut": "^gkw\\b",
+  "title_colour": "(?<=\\w)\\s*-\\s?([a-z][a-z /&]+)$",
+  "size_map": {
+   "6": "xs",
+   "8": "s",
+   "10": "m",
+   "12": "l",
+   "14": "xl",
+   "16": "xxl",
+   "18": "3xl",
+   "20": "4xl",
+   "6-8": "xs-s",
+   "10-12": "s-m",
+   "14-16": "l-xl",
+   "s/m": "s-m",
+   "l/xl": "l-xl"
+  },
+  "type_fix": [
+   [
+    "^(Sweatshirt|Hoodie|Jacket|Coat|Gilet|Fitness Top|Performance Top|.*Vest|.*Tee|T-Shirt|Polo.*|Tracksuit Top)$",
+    [
+     "shorts",
+     "leggings",
+     "pants",
+     "other",
+     "sports bra",
+     "flares"
+    ],
+    "top"
+   ],
+   [
+    "Yoga pant",
+    [
+     "other",
+     "top",
+     "leggings"
+    ],
+    "pants"
+   ],
+   [
+    "Trouser|Tracksuit Bottoms",
+    [
+     "other",
+     "top"
+    ],
+    "pants"
+   ],
+   [
+    "Fitness Bra",
+    [
+     "other",
+     "top"
+    ],
+    "sports bra"
+   ],
+   [
+    "Shorts",
+    [
+     "other",
+     "top"
+    ],
+    "shorts"
+   ]
+  ]
+ },
+ "womensbest": {
+  "women_tag": "product_line_fashion",
+  "skip": "vanity case|scrunchie|sportswear gift",
+  "size_clean": " length$",
+  "type_fix": [
+   [
+    "Tops|Hoodies",
+    [
+     "shorts",
+     "leggings",
+     "pants",
+     "other",
+     "sports bra",
+     "flares"
+    ],
+    "top"
+   ],
+   [
+    "Bras",
+    [
+     "top",
+     "other"
+    ],
+    "sports bra"
+   ]
+  ]
+ },
+ "pcheebum": {
+  "title_colour": "^(?:pchee )?(?:cropped )?((?:(?:soft|light|dark|bright|barbie|butter|cherry|royal|denim|baby|hot|pale) )*(?:black|white|cream|red|pink|blue|navy|yellow|berry|brown|grey|gray|olive|green|stone|taupe|burgundy|purple|periwinkle|beige|orange)(?: and (?:(?:soft|light|dark|bright|barbie|butter|cherry|royal|denim|baby|hot|pale) )*(?:black|white|cream|red|pink|blue|navy|yellow|berry|brown|grey|gray|olive|green|stone|taupe|burgundy|purple|periwinkle|beige|orange))?(?: polka dot| striped?)?)\\b",
+  "cut": "\\bpchee\\b",
+  "skip": "moisturi[sz]er|serum|butter$|bum butter|skin bundle|skincare|panties"
+ },
+ "tlf": {
+  "women_type": "^women (?!bundle)",
+  "skip": "combined listing:parent",
+  "variant_colour": true,
+  "type_fix": [
+   [
+    "LEGGINGS",
+    [
+     "pants",
+     "other",
+     "top"
+    ],
+    "leggings"
+   ],
+   [
+    "SPORTS BRAS",
+    [
+     "top",
+     "other",
+     "shorts",
+     "leggings"
+    ],
+    "sports bra"
+   ],
+   [
+    "SHORTS$",
+    [
+     "pants",
+     "other",
+     "top"
+    ],
+    "shorts"
+   ],
+   [
+    "SLEEVES|TANK|CROP TOPS|HOODIES",
+    [
+     "shorts",
+     "leggings",
+     "pants",
+     "other",
+     "sports bra",
+     "flares"
+    ],
+    "top"
+   ]
+  ]
+ }
+}

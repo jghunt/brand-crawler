@@ -16,3 +16,5 @@ State: `state/baseline/` last synced scrape, `state/misses.json` products missin
 
 CHF prices use the same exchange rates as the rest of the sheet. New collections arrive with blank construction columns.
 Update the sheets without scraping again: Actions > shopify-v2 > Run workflow > tick skip_scrape.
+
+Per-brand rules live in `brand_rules.json` (women only, products to skip, sizes, lengths, colour in the title, type fixes) and are copied into `brands.json` when a brand is first loaded. To load a brand again in full, start its last_error cell with `partial load` and run new-brands: existing rows are kept, missing ones added.

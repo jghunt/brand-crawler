@@ -13,18 +13,26 @@ function rowsFor(cfg,all){const out=[];
 for(const x of all){
  const tags=(x.tags||[]); const meta=(x.title+' '+x.product_type+' '+tags.join(' '));
  if(cfg.women_tag){ if(!tags.includes(cfg.women_tag)) continue } else if(MEN.test(meta)) continue;
+ if(cfg.women_type && !new RegExp(cfg.women_type,'i').test(x.product_type||'')) continue;
+ if(cfg.skip && new RegExp(cfg.skip,'i').test(meta)) continue;
  if(ACC.test(x.title+' '+x.product_type)) continue;
  const t=x.title, tt=t.toLowerCase(), tts=tt.replace(/short[\s-]*sleeves?/g,''), tl=meta.toLowerCase();
  let ty= /bikini/.test(tt)?(/bottom|brief|short/.test(tts)?'bikini bottom':'bikini top'): /bodysuit|jumpsuit|unitard|romper|onesie|all[\s-]in[\s-]one|catsuit/.test(tt)?'bodysuit': /\bbras?\b|bralette/.test(tt)?'sports bra': /flare/.test(tt)?'flares': /skort|skirt/.test(tt)?'skort': /short/.test(tts)?'shorts': /legging|tights|capri/.test(tt)?'leggings': /pant|jogger|trouser|sweatpant/.test(tt)?'pants': /top|tank|tee|shirt|sleeve|hoodie|sweat|crop|cami|jacket|pullover|vest|zip/.test(tt)?'top': /\bbras?\b/.test(tl)?'sports bra': /legging/.test(tl)?'leggings': /short/.test(tl)?'shorts':'other';
+ for(const [cat,bad,good] of cfg.type_fix||[]) if(new RegExp(cat,'i').test(x.product_type||'') && bad.includes(ty)) {ty=good; break}   // shop category beats a misleading title
  let s=t.replace(/\(.*?\)/g,' ').replace(/\d+([.,]\d+)?\s*(''|"|”|cm\b|inch(es)?\b|in\b)/gi,' ').replace(new RegExp('^'+cfg.name.replace(/[^\w ]/g,'.')+'\\s*','i'),'');
  if(cfg.cut) s=s.replace(new RegExp(cfg.cut,'gi'),' ');
  s=s.replace(/\s[-–—|]\s.*$/,m=>/seam|waist|rise|back|neck|pocket|scrunch|flare|lift|sculpt|v-|halter|strap/i.test(m)?' '+m:'');
  s=s.replace(/short[\s-]*sleeves?/gi,'shortsleeve').replace(NOUN,' ').replace(/shortsleeve/g,'Short Sleeve').replace(/[,|/–—]/g,' ').replace(/\s-\s/g,' ').replace(/\s+/g,' ').replace(/^[\s-]+|[\s-]+$/g,'').trim();
  if(!s) s=ty;
  const opt=n=>{const o=(x.options||[]).find(o=>n.test(o.name));return o?o.values:[]};
- let cols=opt(/colou?r|farbe|couleur|shade/i); const sizes=opt(/size|größe|taille/i);
+ let cols=opt(/colou?r|farbe|couleur|shade/i); let sizes=[...opt(/size|größe|taille/i)];
  if(!cols.length){const m=t.match(/\s[-–—|]\s([^-–—|]+)$/); if(m && !/seam|waist|rise|back|neck|pocket|scrunch|flare|lift/i.test(m[1])) cols=[m[1].trim()];}
  if(!cols.length){const g=tags.map(t=>t.match(/^sapg::.*::(.+)$/i)).find(Boolean); if(g) cols=[g[1].trim()];}   // DFYNE keeps the colour in a tag
+ if(cfg.variant_colour){const n=(x.options||[]).findIndex(o=>/colou?r/i.test(o.name))+1; if(n) cols=[...new Set(x.variants.map(v=>v['option'+n]).filter(Boolean))]}   // combined listings name every colour on each page
+ if(!cols.length && cfg.title_colour){const m=t.match(new RegExp(cfg.title_colour,'i')); if(m){cols=[m[1].trim()]; s=s.replace(new RegExp('(^|\\s)'+cols[0].replace(/[^\w ]/g,'.').replace(/\band\b/gi,'(?:and)?').replace(/\s+/g,'\\s*')+'(?=\\s|$)','i'),' ').replace(/\s+/g,' ').trim()||ty}}
+ if(cfg.size_map||cfg.size_clean) for(let i=0;i<sizes.length;i++){const k=sizes[i].trim().toLowerCase(); sizes[i]=(cfg.size_map||{})[k]||(cfg.size_clean?k.replace(new RegExp(cfg.size_clean,'i'),''):k)}
+ if(cfg.lengths){const L=opt(/^length$/i).map(l=>l.trim().toLowerCase()).filter(l=>/^(short|regular|long|tall|petite)$/.test(l)); if(L.length) sizes=sizes.flatMap(z=>L.map(l=>z+' - '+l))}
+ if(cols.length && cfg.title_colour) s=s.replace(/[\s-]+$/,'')||ty;
  const pr=x.variants.map(v=>+v.price), cmp=x.variants.map(v=>+(v.compare_at_price||0));
  const pc=Math.min(...pr), pf=Math.max(Math.max(...cmp),Math.max(...pr));
  const body=(x.body_html||'').replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/g,' ').replace(/\s+/g,' ').trim();

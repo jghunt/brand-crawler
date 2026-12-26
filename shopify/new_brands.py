@@ -32,12 +32,16 @@ def run(g, probe=probe, conf=CONF, state=s.STATE):
     br = s.Tab(g, 'brands', 'brands', ['status', 'brand_id', 'brand_name', 'website', 'currency', 'platform', 'scrape_method', 'last_error'])
     have = set(s.Tab(g, 'collections', 'collection_items', ['brand_id']).col['brand_id'])
     cfg = json.load(open(conf)); known = {s.key_brand(c['brand']) for c in cfg}
+    rules = s.load_json(s.HERE + '/brand_rules.json', {})      # per-brand filters, sizes and colours, see README
     log = s.load_json(state + '/new_brands.json', []); load = []
     for i in range(scope.n):
         raw = str(scope.col['brand_id'][i] or scope.col['brand_name'][i]).strip(); b = s.key_brand(raw)
-        if not b or str(scope.col['in_scope'][i]).upper() != 'TRUE' or b in have or b in known: continue
+        if not b or str(scope.col['in_scope'][i]).upper() != 'TRUE': continue
         name = str(scope.col['brand_name'][i] or raw).strip()
+        if name == 'not in brands tab': name = raw                       # scope shows this until the brand has a row
         row = next((k for k in range(br.n) if s.key_brand(br.col['brand_id'][k]) == b), None)
+        partial = row is not None and str(br.col['last_error'][row]).startswith('partial load')     # only some products were added by hand
+        if (b in have or b in known) and not partial: continue
         if row is None:
             row = next((k for k in range(br.n) if not br.col['brand_id'][k] and not br.col['brand_name'][k]), None)
             if row is None:
@@ -53,7 +57,7 @@ def run(g, probe=probe, conf=CONF, state=s.STATE):
         cur = str(br.col['currency'][row] or cur or '').strip()
         if not origin: note(f'new brand: no open shopify feed ({err.lower()}); needs a hand-saved feed or a browser scrape'); continue
         if not cur: note('new brand: fill in the currency, then it loads by itself the next morning'); continue
-        slug = b.replace(' ', '-'); cfg.append({'brand': slug, 'name': name, 'origin': origin, 'cur': cur.upper()})
+        slug = b.replace(' ', '-'); cfg = [c for c in cfg if c['brand'] != slug]; cfg.append({'brand': slug, 'name': str(br.col['brand_name'][row] or name), 'origin': origin, 'cur': cur.upper(), **rules.get(slug, {})})
         for h, v in (('currency', cur.lower()), ('platform', 'shopify'), ('scrape_method', 'shopify json (github actions)')):
             if not br.col[h][row]: br.set(h, row, v)
         br.set('last_error', row, ''); load.append(slug); log.append({'brand': b, 'date': s.TODAY, 'status': 'full load started'})
