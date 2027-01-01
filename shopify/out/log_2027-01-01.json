@@ -1,9 +1,9 @@
 [
  {
   "brand": "crzyoga",
-  "products": 1216,
-  "rows": 949,
-  "blend": 947
+  "products": 1227,
+  "rows": 959,
+  "blend": 957
  },
  {
   "brand": "dfyne",
@@ -11,9 +11,9 @@
  },
  {
   "brand": "aybl",
-  "products": 1933,
-  "rows": 1165,
-  "blend": 1165
+  "products": 1999,
+  "rows": 1219,
+  "blend": 1219
  },
  {
   "brand": "heroismo",
@@ -23,8 +23,8 @@
  },
  {
   "brand": "thrivin",
-  "products": 484,
-  "rows": 468,
+  "products": 491,
+  "rows": 475,
   "blend": 7
  },
  {
@@ -41,8 +41,8 @@
  },
  {
   "brand": "fleo",
-  "products": 664,
-  "rows": 658,
+  "products": 648,
+  "rows": 642,
   "blend": 2
  },
  {
@@ -69,14 +69,14 @@
  },
  {
   "brand": "aurola",
-  "products": 96,
+  "products": 95,
   "rows": 89,
-  "blend": 76
+  "blend": 77
  },
  {
   "brand": "buffbunny",
-  "products": 1107,
-  "rows": 1015,
+  "products": 1108,
+  "rows": 1016,
   "blend": 47
  },
  {
@@ -87,20 +87,20 @@
  },
  {
   "brand": "oner-active",
-  "products": 2461,
-  "rows": 2347,
+  "products": 2451,
+  "rows": 2337,
   "blend": 686
  },
  {
   "brand": "ryderwear",
-  "products": 1969,
-  "rows": 1398,
-  "blend": 1179
+  "products": 1949,
+  "rows": 1384,
+  "blend": 1167
  },
  {
   "brand": "csb",
-  "products": 603,
-  "rows": 585,
+  "products": 599,
+  "rows": 581,
   "blend": 3
  },
  {
@@ -117,14 +117,14 @@
  },
  {
   "brand": "teveo",
-  "products": 3362,
-  "rows": 3050,
-  "blend": 2986
+  "products": 3363,
+  "rows": 3051,
+  "blend": 2987
  },
  {
   "brand": "alo",
-  "products": 4392,
-  "rows": 3561,
+  "products": 4498,
+  "rows": 3663,
   "blend": 11
  },
  {
@@ -135,9 +135,9 @@
  },
  {
   "brand": "solbrace",
-  "products": 126,
-  "rows": 126,
-  "blend": 122
+  "products": 129,
+  "rows": 129,
+  "blend": 124
  },
  {
   "brand": "luveon",
@@ -147,15 +147,15 @@
  },
  {
   "brand": "aeon",
-  "products": 573,
+  "products": 575,
   "rows": 540,
   "blend": 0
  },
  {
   "brand": "adanola",
-  "products": 1096,
-  "rows": 932,
-  "blend": 709
+  "products": 1097,
+  "rows": 933,
+  "blend": 710
  },
  {
   "brand": "set-active",
@@ -165,8 +165,8 @@
  },
  {
   "brand": "splits59",
-  "products": 697,
-  "rows": 661,
+  "products": 714,
+  "rows": 683,
   "blend": 0
  },
  {
@@ -177,8 +177,8 @@
  },
  {
   "brand": "vitality",
-  "products": 917,
-  "rows": 770,
+  "products": 923,
+  "rows": 776,
   "blend": 8
  },
  {
@@ -201,15 +201,15 @@
  },
  {
   "brand": "yeoreo",
-  "products": 216,
-  "rows": 212,
-  "blend": 210
+  "products": 219,
+  "rows": 215,
+  "blend": 213
  },
  {
   "brand": "bo-tee",
-  "products": 1048,
-  "rows": 948,
-  "blend": 427
+  "products": 1041,
+  "rows": 942,
+  "blend": 407
  },
  {
   "brand": "powerlete",
@@ -225,9 +225,9 @@
  },
  {
   "brand": "sfigure",
-  "products": 1038,
-  "rows": 1015,
-  "blend": 1010
+  "products": 1025,
+  "rows": 1002,
+  "blend": 997
  },
  {
   "brand": "lympa",
@@ -279,26 +279,26 @@
  },
  {
   "brand": "tlf",
-  "products": 724,
-  "rows": 231,
-  "blend": 231
+  "products": 720,
+  "rows": 230,
+  "blend": 230
  },
  {
   "brand": "gymking",
-  "products": 1571,
-  "rows": 537,
-  "blend": 45
+  "products": 1548,
+  "rows": 526,
+  "blend": 44
  },
  {
   "brand": "womensbest",
-  "products": 658,
-  "rows": 522,
-  "blend": 521
+  "products": 656,
+  "rows": 520,
+  "blend": 519
  },
  {
   "brand": "pcheebum",
-  "products": 49,
-  "rows": 43,
+  "products": 48,
+  "rows": 42,
   "blend": 0
  }
 ]
